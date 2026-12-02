@@ -8,9 +8,10 @@
 import { useState } from "react";
 import { PhotoSubmitModal } from "./PhotoSubmitModal";
 
-// Temporarily closed: the checkbox and its text are grayed out and can't be
-// checked, so the photo upload popup can't be opened. Set to true to reopen.
-const SUBMISSIONS_OPEN = false;
+// Whether photo submissions are open. Set to false to close them temporarily:
+// the checkbox and its text gray out and can't be checked, so the photo
+// upload popup can't be opened.
+const SUBMISSIONS_OPEN = true;
 
 export function ContributorAgreement({ html, markdown }) {
   const [agreed, setAgreed] = useState(false);

@@ -3,6 +3,7 @@ import { EditableContent } from "../components/EditableContent";
 import { AdminContext } from "../services/adminContext";
 import { ContributorAgreement } from "../components/ContributorAgreement";
 import { SubmissionsReview } from "../components/SubmissionsReview";
+import { CopyrightLookup } from "../components/CopyrightLookup";
 
 // On the Submissions and permissions page, the Contributor License Agreement
 // section becomes a form that leads to the photo upload popup.
@@ -43,7 +44,9 @@ export const Copyright = ({ page, label, adminOnly = false }) => {
               dataset="home"
               specialSection={page === "copyright-submissions" ? AGREEMENT_SECTION : null}
             />
-            {/* Admin review of submitted photos lives on the admin-only info page. */}
+            {/* View copyright info: anyone can look up their own submissions by
+                email; admins also get the full review list below it. */}
+            {page === "copyright-info" && <CopyrightLookup />}
             {page === "copyright-info" && admin && <SubmissionsReview />}
           </>
         )}

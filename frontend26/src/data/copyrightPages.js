@@ -5,5 +5,6 @@
 export const COPYRIGHT_PAGES = [
   { path: "policy", page: "copyright-policy", label: "Policy and procedures" },
   { path: "submissions", page: "copyright-submissions", label: "Submissions and permissions" },
-  { path: "info", page: "copyright-info", label: "View copyright info", adminOnly: true }
+  // Public: visitors look up their own submitted photos by email (see CopyrightLookup).
+  { path: "info", page: "copyright-info", label: "View copyright info" }
 ];

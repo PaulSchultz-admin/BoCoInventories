@@ -429,6 +429,36 @@ const apiService = {
     }
   },
 
+  // markSubmissionAdded records which species a submission's photo was added
+  // to (after saveImage has added it). Admin only.
+  markSubmissionAdded: async (id, { dataset, wildlifeId, wildlifeName, imageId }) => {
+    try {
+      const response = await api.post(
+        `/api/submissions/${id}/added`,
+        { dataset, wildlife_id: wildlifeId, wildlife_name: wildlifeName, image_id: imageId },
+        { headers: authHeaders() }
+      );
+      return response.data;
+    } catch (error) {
+      handleError(error);
+    }
+  },
+
+  // lookupSubmissions returns the photo submissions made with an email address
+  // (public). The email goes in the POST body, never the URL.
+  lookupSubmissions: async email => {
+    try {
+      const response = await api.post("/api/submissions/lookup", { email });
+      return response.data;
+    } catch (error) {
+      handleError(error);
+    }
+  },
+
+  // submissionPhotoByFilenameUrl is the public URL for a photo returned by
+  // lookupSubmissions; its random filename is what grants access.
+  submissionPhotoByFilenameUrl: filename => `${BASE_URL}/api/submissions/photo/${encodeURIComponent(filename)}`,
+
   // submissionPhotoUrl is a submission's photo URL for an <img> tag, which
   // can't send headers, so the admin token rides along as a query param.
   submissionPhotoUrl: id =>

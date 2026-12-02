@@ -108,4 +108,6 @@ Content coming soon.
 VALID_PAGES = set(DEFAULT_PAGES)
 
 # Pages whose content can only be read by a logged-in admin, not just edited.
-ADMIN_ONLY_PAGES = {"copyright-info"}
+# (None right now: copyright-info was admin-only until it became the public
+# email lookup page.)
+ADMIN_ONLY_PAGES = set()
