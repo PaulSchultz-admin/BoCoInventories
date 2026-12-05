@@ -303,8 +303,33 @@ function FullscreenModal({ images, startIndex, wildlife, baseUrl, onClose, backL
   );
 }
 
+const escapeHtml = s =>
+  String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+// A stored photo credit can carry HTML, license text and a source
+// ("Joshua Smith (public domain, CC0) via iNaturalist", "Pete Lypkie, CC BY 4.0,
+// via Wikimedia Commons") or an organization co-credit ("Celeste Mazzacano/Xerces
+// Society"). photographerName keeps just the name(s). A credit that names only an
+// organization ("NPS Photo") is kept, so the photo isn't left uncredited.
+const ORG_PATTERN = /\b(society|association|NPS|USFWS|BLM|service|department|agency)\b/i;
+function photographerName(credit) {
+  if (!credit) return "";
+  const text = credit
+    .replace(/&(lt|gt|amp|quot|#39|nbsp);/g, e => ({ "&lt;": "<", "&gt;": ">", "&amp;": "&", "&quot;": '"', "&#39;": "'", "&nbsp;": " " })[e])
+    .replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1\s*>/gi, "") // script/style blocks, content included
+    .replace(/<[^>]*>/g, "") // remaining HTML tags
+    .replace(/\([^)]*\)/g, "") // parentheticals: "(public domain, CC0)", nicknames
+    .replace(/\s+via\s+.*$/i, "") // "via iNaturalist", "via Wikimedia Commons"
+    .split(",")[0] // license text follows the first comma
+    .replace(/\s+/g, " ")
+    .trim();
+  const parts = text.split("/").map(p => p.trim()).filter(Boolean);
+  const people = parts.filter(p => !ORG_PATTERN.test(p));
+  return (people.length ? people : parts).join(" / ");
+}
+
 // Generates a self-contained HTML page for printing/saving as PDF.
-function generatePrintHTML(wildlife, filteredData, fieldOrder, imageSrc) {
+function generatePrintHTML(wildlife, filteredData, fieldOrder, imageSrc, photographer) {
   const fields = fieldOrder
     .filter(key => filteredData[key])
     .map(key => {
@@ -325,7 +350,11 @@ function generatePrintHTML(wildlife, filteredData, fieldOrder, imageSrc) {
   .header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
   .name { font-size: 20px; font-weight: bold; }
   .sci { font-size: 18px; font-style: italic; }
-  .photo { max-width: 100%; max-height: 480px; width: auto; height: auto; border: 1px solid #bbb; display: block; margin: 0 auto 16px; }
+  .photo-wrap { position: relative; width: fit-content; max-width: 100%; margin: 0 auto 16px; }
+  .photo { max-width: 100%; max-height: 480px; width: auto; height: auto; border: 1px solid #bbb; display: block; }
+  /* Photographer credit overlaid on the photo's lower-left corner; color-adjust
+     keeps its dark backing when printing, where backgrounds are dropped by default. */
+  .credit { position: absolute; left: 6px; bottom: 6px; padding: 2px 6px; font: 11px Arial, sans-serif; color: #fff; background: rgba(0, 0, 0, 0.55); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .fields p { margin-bottom: 13px; font-size: 15px; line-height: 1.55; }
   @media print {
     body { background: white; padding: 0; justify-content: flex-start; }
@@ -339,7 +368,10 @@ function generatePrintHTML(wildlife, filteredData, fieldOrder, imageSrc) {
     <span class="name">${wildlife.name || ""}</span>
     <span class="sci" translate="no">${wildlife.scientific_name || ""}</span>
   </div>
-  <img class="photo" src="${imageSrc}" alt="${wildlife.name}" />
+  <div class="photo-wrap">
+    <img class="photo" src="${imageSrc}" alt="${wildlife.name}" />
+    ${photographer ? `<span class="credit">Photo: ${escapeHtml(photographer)}</span>` : ""}
+  </div>
   <div class="fields">${fields}</div>
 </div>
 </body>
@@ -348,12 +380,15 @@ function generatePrintHTML(wildlife, filteredData, fieldOrder, imageSrc) {
 
 // PrintLayoutModal shows a preview of the print card and lets the user open
 // a print/save dialog in a new window.
-function PrintLayoutModal({ wildlife, filteredData, fieldOrder, highlight, thumbnail, baseUrl, onClose }) {
+function PrintLayoutModal({ wildlife, filteredData, fieldOrder, highlight, thumbnail, images, baseUrl, onClose }) {
   const rawSrc = highlight || thumbnail;
   const imageSrc = rawSrc?.startsWith("blob:") || rawSrc?.startsWith("http") ? rawSrc : `${baseUrl}${rawSrc}`;
+  const photographer = photographerName(
+    images.find(img => img.image_path === rawSrc || img.previewUrl === rawSrc)?.copyright
+  );
 
   const handlePrint = () => {
-    const html = generatePrintHTML(wildlife, filteredData, fieldOrder, imageSrc);
+    const html = generatePrintHTML(wildlife, filteredData, fieldOrder, imageSrc, photographer);
     const win = window.open("", "_blank");
     if (!win) {
       alert("Pop-up blocked — please allow pop-ups for this site.");
@@ -391,7 +426,14 @@ function PrintLayoutModal({ wildlife, filteredData, fieldOrder, highlight, thumb
           </div>
 
           {/* Photo */}
-          <img src={imageSrc} alt={wildlife.name} className="block max-w-full mx-auto mb-4 border border-gray-300 max-h-96" />
+          <div className="relative mx-auto mb-4 w-fit max-w-full">
+            <img src={imageSrc} alt={wildlife.name} className="block max-w-full border border-gray-300 max-h-96" />
+            {photographer && (
+              <span className="absolute bottom-1.5 left-1.5 px-1.5 py-0.5 font-sans text-[11px] text-white bg-black/55">
+                Photo: {photographer}
+              </span>
+            )}
+          </div>
 
           {/* Fields */}
           <div className="space-y-2 text-sm leading-relaxed">
@@ -1069,6 +1111,7 @@ export default function WildlifeDetails() {
             fieldOrder={fieldOrder}
             highlight={highlight}
             thumbnail={thumbnail}
+            images={images}
             baseUrl={BASE_IMG_URL}
             onClose={() => setShowPrintLayout(false)}
           />
