@@ -414,7 +414,7 @@ const SEARCH_CONFIG = {
   },
   trees: {
     baseFields: ["name", "scientific_name"],
-    speciesFields: ["Plant Type", "General", "Bark/Stems", "Leaves", "Flowers/Fruit", "Habitat", "ID Hints"],
+    speciesFields: ["General", "Bark/Stems", "Leaves", "Flowers/Fruit", "Habitat", "ID Hints"],
     imageFields: ["locations", "copyrights", "comments"]
   }
 };
