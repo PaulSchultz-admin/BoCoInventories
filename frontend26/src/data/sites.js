@@ -69,6 +69,16 @@ export const sites = [
     hideBcna: true
   },
   {
+    // Placeholder logo/hero (copies of home-hero.jpg) until real images exist.
+    id: "trees",
+    path: "/trees",
+    logo: "/tree-logo.jpg",
+    heroImage: "/tree-hero.jpg",
+    label: "Trees, Shrubs & Grasses",
+    hoverBg: "hover:bg-lime-50",
+    hideBcna: true
+  },
+  {
     // Not a species dataset: its entries are parks, each with its own photos.
     // Its pages (pages/Parks.jsx, and a park's page via WildlifeDetails) have
     // no NavBar, so it has no logo of its own and stays out of the switcher.

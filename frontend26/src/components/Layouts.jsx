@@ -11,6 +11,8 @@ import { WildflowerDB } from "../pages/WildlifeDBs/WildflowerDB";
 import { LichenDB } from "../pages/WildlifeDBs/LichenDB";
 import { BatDB } from "../pages/WildlifeDBs/BatDB";
 import { RaptorDB } from "../pages/WildlifeDBs/RaptorDB";
+import { TreeDB } from "../pages/WildlifeDBs/TreeDB";
+import { TreeMoreDB } from "../pages/WildlifeDBs/TreeMoreDB";
 import { DamselflyDB } from "../pages/WildlifeDBs/DamselflyDB";
 import { ButterflyMoreDB } from "../pages/WildlifeDBs/ButterflyMoreDB";
 import { COPYRIGHT_PAGES } from "../data/copyrightPages";
@@ -164,6 +166,7 @@ export const DynamicDBRouter = () => {
     lichens: <LichenDB />,
     bats: <BatDB />,
     raptors: <RaptorDB />,
+    trees: <TreeDB />,
   };
 
   // Return the correct component, or a 404/Fallback if the category doesn't exist
@@ -182,7 +185,8 @@ export const DynamicMoreDBRouter = () => {
     butterflies: <ButterflyMoreDB list={list} />,
     dragonflies: <DamselflyDB />,
     raptors: <RaptorMoreDB />,
-    wildflowers: <WildflowerMoreDB list={list} />
+    wildflowers: <WildflowerMoreDB list={list} />,
+    trees: <TreeMoreDB list={list} />
   };
 
   return components[category] || <div className="p-10">This category has no "More" page.</div>;
