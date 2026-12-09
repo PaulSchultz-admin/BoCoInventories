@@ -69,12 +69,12 @@ export const sites = [
     hideBcna: true
   },
   {
-    // Placeholder logo/hero (copies of home-hero.jpg) until real images exist.
+    // Placeholder hero (a copy of home-hero.jpg) until a real photo exists.
     id: "trees",
     path: "/trees",
-    logo: "/tree-logo.jpg",
+    logo: "/tree-logo.png",
     heroImage: "/tree-hero.jpg",
-    label: "Trees, Shrubs & Grasses",
+    label: "Trees, Shrubs, and Grasses",
     hoverBg: "hover:bg-lime-50",
     hideBcna: true
   },

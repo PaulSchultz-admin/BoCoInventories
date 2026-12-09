@@ -9,7 +9,7 @@ export function TreeDB() {
       label="Plant"
       heroImage="/tree-hero.jpg"
       heroPosition="50% 50%"
-      title="Trees of Boulder County"
+      title="Trees, Shrubs, and Grasses of Boulder County"
       useDisplayList
       mainLabel="Trees"
       moreLists={TREE_LISTS}
