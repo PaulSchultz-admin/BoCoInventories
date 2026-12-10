@@ -12,6 +12,7 @@ import { LichenDB } from "../pages/WildlifeDBs/LichenDB";
 import { BatDB } from "../pages/WildlifeDBs/BatDB";
 import { RaptorDB } from "../pages/WildlifeDBs/RaptorDB";
 import { TreeDB } from "../pages/WildlifeDBs/TreeDB";
+import { MammalDB } from "../pages/WildlifeDBs/MammalDB";
 import { TreeMoreDB } from "../pages/WildlifeDBs/TreeMoreDB";
 import { DamselflyDB } from "../pages/WildlifeDBs/DamselflyDB";
 import { ButterflyMoreDB } from "../pages/WildlifeDBs/ButterflyMoreDB";
@@ -167,6 +168,7 @@ export const DynamicDBRouter = () => {
     bats: <BatDB />,
     raptors: <RaptorDB />,
     trees: <TreeDB />,
+    mammals: <MammalDB />,
   };
 
   // Return the correct component, or a 404/Fallback if the category doesn't exist

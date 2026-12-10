@@ -375,7 +375,7 @@ def _seed_site_content(conn):
 
 # "home" isn't a wildlife dataset: it only holds the site home page's own
 # About/Contact content (PageContent), so it has no species entries.
-EXPECTED_DATASETS = ["butterflies", "dragonflies", "wildflowers", "lichens", "bats", "raptors", "trees", "parks", "home"]
+EXPECTED_DATASETS = ["butterflies", "dragonflies", "wildflowers", "lichens", "bats", "raptors", "trees", "mammals", "parks", "home"]
 
 # Folders under data/ that aren't datasets, so they never get a dataset
 # database.db or show up as a ?dataset= option (see routes/submissions.py).

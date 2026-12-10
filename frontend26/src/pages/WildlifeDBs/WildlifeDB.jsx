@@ -416,6 +416,11 @@ const SEARCH_CONFIG = {
     baseFields: ["name", "scientific_name"],
     speciesFields: ["General", "Bark/Stems", "Leaves", "Flowers/Fruit", "Habitat", "ID Hints"],
     imageFields: ["locations", "copyrights", "comments"]
+  },
+  mammals: {
+    baseFields: ["name", "scientific_name"],
+    speciesFields: ["Description", "Habitat", "Diet", "Behavior", "Signs & Tracks", "Did you know?"],
+    imageFields: ["locations", "copyrights", "comments"]
   }
 };
 

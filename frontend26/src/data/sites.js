@@ -79,6 +79,15 @@ export const sites = [
     hideBcna: true
   },
   {
+    id: "mammals",
+    path: "/mammals",
+    logo: "/mammal-logo.png",
+    heroImage: "/mammal-hero.jpg",
+    label: "Mammals",
+    hoverBg: "hover:bg-amber-50",
+    hideBcna: true
+  },
+  {
     // Not a species dataset: its entries are parks, each with its own photos.
     // Its pages (pages/Parks.jsx, and a park's page via WildlifeDetails) have
     // no NavBar, so it has no logo of its own and stays out of the switcher.
