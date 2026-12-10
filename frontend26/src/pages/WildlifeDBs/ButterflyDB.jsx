@@ -10,7 +10,6 @@ export function ButterflyDB() {
       heroImage="/butterfly-hero.png"
       heroPosition="25% 65%"
       title="Butterflies of Boulder County"
-      extraLinks={[{ name: "Flight Calendar", path: "flight-calendar" }]}
       showFlightTimeFilter
       useDisplayList
       mainLabel="Large"

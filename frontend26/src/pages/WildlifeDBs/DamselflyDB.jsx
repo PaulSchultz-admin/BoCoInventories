@@ -11,7 +11,6 @@ export function DamselflyDB() {
       heroImage="/dragonfly-hero.JPG"
       heroPosition="0% 50%"
       title="Damselflies of Boulder County"
-      extraLinks={[{ name: "Flight Calendar", path: "flight-calendar" }]}
       showFlightTimeFilter
       flightSites={loadParkSites}
       offlineDownload

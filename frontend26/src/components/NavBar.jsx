@@ -4,7 +4,7 @@
  */
 import { useParams, Link, NavLink } from "react-router-dom";
 import { useState, useContext, useEffect } from "react";
-import { ChevronDown, ChevronRight, House, Menu, X } from "lucide-react";
+import { ChevronDown, ChevronRight, Menu, X } from "lucide-react";
 import { AdminContext } from "../services/adminContext";
 import { AdminLogin } from "./AdminLogin";
 import { sites } from "../data/sites";
@@ -115,11 +115,11 @@ export const NavBar = () => {
         <div className="hidden md:flex items-center gap-9 px-3">
           <Link
             to="/"
-            aria-label="Home"
             title="Boulder County Inventories home"
-            className="text-sand-400 transition-colors duration-300 hover:text-sand-500"
+            className="relative font-sans text-xl font-regular text-sand-400 transition-colors duration-300 hover:text-sand-500 group"
           >
-            <House size={22} strokeWidth={1.75} />
+            Home
+            <span className="absolute left-1/2 bottom-0 w-0 h-[1.5px] bg-sand-500 transition-all duration-300 group-hover:w-full group-hover:left-0" />
           </Link>
           {navLinks.map((link) => (
             <NavLink
@@ -147,10 +147,10 @@ export const NavBar = () => {
           <div className="absolute top-full left-0 right-0 bg-white border-t border-gray-200 shadow-lg z-50 md:hidden">
             <Link
               to="/"
-              className="flex items-center gap-2 px-4 py-3 text-sand-500 border-b border-gray-100"
+              className="block px-4 py-3 font-sans text-2xl text-sand-500 border-b border-gray-100"
               onClick={() => setIsMobileMenuOpen(false)}
             >
-              <House size={20} strokeWidth={1.75} /> Home
+              Home
             </Link>
             {/* Mobile Site Switcher */}
             {otherSites.length > 0 && (
