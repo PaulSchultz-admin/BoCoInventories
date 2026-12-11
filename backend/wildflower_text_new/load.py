@@ -60,6 +60,8 @@ EXCLUDE = {
     "Thistle\\DSC_3775.JPG",                            # wavy-leaved thistle
     "Thistle\\DSC_4095.JPG",                            # Canada thistle
     "oddballs\\Tenpetal Blazingstar\\IMGP5454.JPG",     # roadside scene with a person
+    "Penstemon\\One Sided\\DSC_3538.JPG",               # loose whorled clusters, not sidebells
+    "Penstemon\\One Sided\\DSC_3545.JPG",               # loose whorled clusters, not sidebells
 }
 REASSIGN = {
     "Thistle\\DSC_4217.JPG": "Carduus nutans",          # musk thistle, not mountain thistle
@@ -122,7 +124,9 @@ def write_plan_csv(species):
 def backup():
     dest = os.path.join(os.path.dirname(os.path.dirname(DATA)) if "--target" in sys.argv else BACKEND,
                         "backups", f"before-new-wildflowers-{datetime.date.today()}")
-    os.makedirs(dest, exist_ok=True)
+    if os.path.exists(dest):  # never overwrite an earlier backup from the same day
+        dest += datetime.datetime.now().strftime("-%H%M%S")
+    os.makedirs(dest)
     src = sqlite3.connect(os.path.join(DATA, "database.db"))
     dst = sqlite3.connect(os.path.join(dest, "database.db"))
     src.backup(dst)
