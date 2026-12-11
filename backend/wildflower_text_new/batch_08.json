@@ -1,0 +1,453 @@
+[
+  {
+    "name": "Wholeleaf Paintbrush",
+    "scientific_name": "Castilleja integra",
+    "photo_captions": [
+      "Wholeleaf Paintbrush"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to early August",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Erect clumps, 6-16\" tall; stems grayish-woolly",
+      "Flowers/Fruit": "Orange-red to scarlet bracts hide small greenish tubular flowers",
+      "Leaves": "Alternate, narrow, not lobed, edges often rolled under",
+      "Habitat": "Dry grasslands, ponderosa forests, rocky slopes; plains and foothills",
+      "ID Hints": "An orange-red paintbrush of dry foothills whose leaves are all undivided. Wyoming paintbrush has many lobed, thread-like leaves.",
+      "Did you know?": "Paintbrushes are partly parasitic, tapping the roots of nearby grasses and shrubs for water and nutrients."
+    }
+  },
+  {
+    "name": "Wyoming Paintbrush",
+    "scientific_name": "Castilleja linariifolia",
+    "photo_captions": [
+      "Wyoming Paintbrush"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to late August",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Erect, slender, branched, 1-3' tall",
+      "Flowers/Fruit": "Scarlet bracts; long greenish flower tubes stick out like beaks",
+      "Leaves": "Alternate, very narrow, thread-like, often split into 3 lobes",
+      "Habitat": "Sagebrush, dry slopes, open forests; foothills and montane",
+      "ID Hints": "A tall, airy red paintbrush with very narrow leaves and long flower tubes poking out past the bracts.",
+      "Did you know?": "The state flower of Wyoming. Hummingbirds are its main pollinators."
+    }
+  },
+  {
+    "name": "Western Paintbrush",
+    "scientific_name": "Castilleja occidentalis",
+    "photo_captions": [
+      "Western Paintbrush"
+    ],
+    "fields": {
+      "Bloom": "Late June to mid-August",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Low, 4-8\" tall, in small clumps; sticky-hairy",
+      "Flowers/Fruit": "Pale yellow to cream bracts, sometimes tinged pink or purple",
+      "Leaves": "Alternate, narrow, mostly not lobed",
+      "Habitat": "Alpine tundra, subalpine meadows",
+      "ID Hints": "A short, pale yellow paintbrush of the tundra. Sulphur paintbrush is taller and grows lower, in subalpine meadows.",
+      "Did you know?": "It hybridizes with rosy paintbrush, producing plants with peachy or mixed colors."
+    }
+  },
+  {
+    "name": "Alpine Paintbrush",
+    "scientific_name": "Castilleja rhexiifolia",
+    "photo_captions": [
+      "Alpine Paintbrush"
+    ],
+    "fields": {
+      "Bloom": "Early June to mid-August",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Erect clumps, 6-16\" tall",
+      "Flowers/Fruit": "Rose-pink to magenta or purple bracts",
+      "Leaves": "Alternate, lance-shaped, usually not lobed",
+      "Habitat": "Moist subalpine and alpine meadows",
+      "ID Hints": "The rose-purple paintbrush of high meadows.",
+      "Did you know?": "Also called rosy or rhexia-leaved paintbrush. Its colors mix with those of other paintbrushes where they grow together and hybridize."
+    }
+  },
+  {
+    "name": "Sulphur Paintbrush",
+    "scientific_name": "Castilleja septentrionalis",
+    "photo_captions": [
+      "Sulphur Paintbrush"
+    ],
+    "fields": {
+      "Bloom": "Late June to late August",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Erect clumps, 8-20\" tall",
+      "Flowers/Fruit": "Pale sulphur-yellow to greenish-white bracts",
+      "Leaves": "Alternate, lance-shaped, usually not lobed, 3-veined",
+      "Habitat": "Moist meadows, aspen groves, forest openings; montane and subalpine",
+      "ID Hints": "A tall, pale yellow paintbrush of mountain meadows. Western paintbrush is shorter and grows on the tundra.",
+      "Did you know?": "Also called northern paintbrush; it ranges north across Canada."
+    }
+  },
+  {
+    "name": "Downy Paintbrush",
+    "scientific_name": "Castilleja sessiliflora",
+    "photo_captions": [
+      "Downy Paintedcup",
+      "Downy Paintbrush"
+    ],
+    "fields": {
+      "Bloom": "Early May to mid-June",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Low clumps, 4-10\" tall, soft-hairy",
+      "Flowers/Fruit": "Greenish bracts; long, curved, pale yellow to pinkish flower tubes, 1 1/2-2\", stick out far beyond them",
+      "Leaves": "Alternate, gray-green, often split into 3 narrow lobes",
+      "Habitat": "Prairies, dry grasslands; plains and foothills",
+      "ID Hints": "A downy, grayish paintbrush with pale, curving flower tubes rather than bright bracts.",
+      "Did you know?": "Also called downy painted-cup; the long tubes are pollinated by hawk moths."
+    }
+  },
+  {
+    "name": "Owl Clover",
+    "scientific_name": "Orthocarpus luteus",
+    "photo_captions": [
+      "Owl Clover"
+    ],
+    "fields": {
+      "Bloom": "Mid-July to late August",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Erect, slender, 4-16\" tall, sticky-hairy",
+      "Flowers/Fruit": "Small bright yellow, 1/2\", two-lipped, peeking out between green leafy bracts in a dense spike",
+      "Leaves": "Alternate, narrow, upper ones 3-lobed",
+      "Habitat": "Meadows, grasslands, open forests; foothills and montane",
+      "ID Hints": "Looks like a small, slim paintbrush with green bracts and bright yellow flowers.",
+      "Did you know?": "Also called yellow owl's-clover. Despite the name, it is not a clover; like paintbrushes, it is partly parasitic."
+    }
+  },
+  {
+    "name": "Parry's Lousewort",
+    "scientific_name": "Pedicularis parryi",
+    "photo_captions": [
+      "Parry's Alpine Lousewort",
+      "Parry's Lousewort plant",
+      "Parry's Lousewort"
+    ],
+    "fields": {
+      "Bloom": "Late June to mid-September",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Erect, 4-12\" tall, in clumps",
+      "Flowers/Fruit": "Cream to pale yellow, 1/2\", hooded upper lip ending in a short beak; in a spike",
+      "Leaves": "Mostly basal, fern-like, divided into many toothed lobes",
+      "Habitat": "Subalpine and alpine meadows, tundra",
+      "ID Hints": "Fern-like leaves and spikes of pale yellow, beaked flowers. Little red elephants is pink-purple; sickletop lousewort is white with a curling beak.",
+      "Did you know?": "Named for Charles Parry, who collected plants in Colorado's high country. Louseworts are partly parasitic on neighboring plants."
+    }
+  },
+  {
+    "name": "Towering Lousewort",
+    "scientific_name": "Pedicularis procera",
+    "photo_captions": [
+      "Towering Lousewort"
+    ],
+    "fields": {
+      "Bloom": "Late June to mid-August",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Erect, stout, 2-4' tall",
+      "Flowers/Fruit": "Greenish-yellow with red streaks, 1-1 1/2\", hooded, in a long dense spike",
+      "Leaves": "Large, fern-like, divided into toothed segments, mostly basal",
+      "Habitat": "Moist forests, aspen groves, meadows; montane and subalpine",
+      "ID Hints": "A huge lousewort with fern-like leaves up to 1-2' long and tall spikes of streaked yellow flowers.",
+      "Did you know?": "Also called giant lousewort; it is the largest lousewort in North America."
+    }
+  },
+  {
+    "name": "Sudetic Lousewort",
+    "scientific_name": "Pedicularis sudetica",
+    "photo_captions": [
+      "Sudetic Lousewort"
+    ],
+    "fields": {
+      "Bloom": "Late June to late July",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Erect, 4-10\" tall",
+      "Flowers/Fruit": "Pink to purple, hooded flowers in a dense, often woolly spike",
+      "Leaves": "Mostly basal, fern-like, finely divided",
+      "Habitat": "Wet tundra, alpine meadows, bogs",
+      "ID Hints": "A short purple lousewort of wet tundra, with a woolly spike. Little red elephants has flowers with an obvious trunk.",
+      "Did you know?": "Found around the Arctic; Colorado populations are among the southernmost."
+    }
+  },
+  {
+    "name": "Yellow Wood Sorrel",
+    "scientific_name": "Oxalis corniculata",
+    "photo_captions": [
+      "Yellow Wood Sorrel"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to early October",
+      "family": "Oxalidaceae (Wood Sorrel)",
+      "General": "Low, creeping, rooting at the joints",
+      "Flowers/Fruit": "Small yellow, 1/3-1/2\", 5 petals; narrow, upright pods",
+      "Leaves": "Clover-like, 3 heart-shaped leaflets, often purplish",
+      "Habitat": "Lawns, gardens, sidewalks, greenhouses",
+      "ID Hints": "Shamrock-like leaves that fold up at night, often tinged purple, on creeping stems.",
+      "Did you know?": "Also called creeping wood sorrel. The leaves taste sour from oxalic acid; the ripe pods burst and fling seeds several feet."
+    }
+  },
+  {
+    "name": "Slender Yellow Woodsorrel",
+    "scientific_name": "Oxalis dillenii",
+    "photo_captions": [
+      "Slender Yellow Woodsorrel"
+    ],
+    "fields": {
+      "Bloom": "Early May to mid-July",
+      "family": "Oxalidaceae (Wood Sorrel)",
+      "General": "Erect to sprawling, 4-10\" tall, does not root at the joints",
+      "Flowers/Fruit": "Yellow, 1/3-1/2\", 5 petals; narrow, upright pods on bent-down stalks",
+      "Leaves": "Clover-like, 3 heart-shaped leaflets, green",
+      "Habitat": "Grasslands, open woods, disturbed ground, lawns",
+      "ID Hints": "Like yellow wood sorrel, but more upright and green, and its stems don't root as they spread.",
+      "Did you know?": "A native wood sorrel; the sour leaves can be nibbled in small amounts."
+    }
+  },
+  {
+    "name": "California Poppy",
+    "scientific_name": "Eschscholzia californica",
+    "photo_captions": [
+      "California Poppy"
+    ],
+    "fields": {
+      "Bloom": "Late May to early July",
+      "family": "Papaveraceae (Poppy)",
+      "General": "Erect to sprawling, 8-20\" tall, bluish-green",
+      "Flowers/Fruit": "Bright orange, 2-3\" wide, 4 satiny petals; long, slender pods",
+      "Leaves": "Finely divided, lacy, blue-green",
+      "Habitat": "Roadsides, old gardens, disturbed ground",
+      "ID Hints": "Satiny orange cups above lacy blue-green leaves; the flowers close at night and on cloudy days.",
+      "Did you know?": "The state flower of California, escaped here from gardens and wildflower seed mixes."
+    }
+  },
+  {
+    "name": "Sawsepal Penstemon",
+    "scientific_name": "Penstemon glaber",
+    "photo_captions": [
+      "Sawsepal Penstemon",
+      "Saw Sepal Penstemon"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to late July",
+      "family": "Plantaginaceae (Plantain)",
+      "General": "Erect clumps, 1-2' tall, smooth",
+      "Flowers/Fruit": "Large blue to purple, 1-1 1/2\", tubular, in dense clusters along the upper stem",
+      "Leaves": "Opposite, lance-shaped, smooth, bluish-green",
+      "Habitat": "Dry rocky slopes, roadcuts, open forests; foothills and montane",
+      "ID Hints": "Big blue tubes in crowded clusters. Look at the sepals: they have thin, papery, jagged edges.",
+      "Did you know?": "Penstemons are called beardtongues for the hairy sterile stamen lying in the throat of the flower."
+    }
+  },
+  {
+    "name": "Rydberg's Penstemon",
+    "scientific_name": "Penstemon rydbergii",
+    "photo_captions": [
+      "Rydberg's Penstemon"
+    ],
+    "fields": {
+      "Bloom": "Late June to early August",
+      "family": "Plantaginaceae (Plantain)",
+      "General": "Erect, 8-24\" tall",
+      "Flowers/Fruit": "Small blue-purple, 1/2\", in dense whorled clusters spaced along the stem",
+      "Leaves": "Opposite, lance-shaped, smooth",
+      "Habitat": "Moist meadows, aspen groves; montane and subalpine",
+      "ID Hints": "Rings of small blue-purple flowers stacked up the stem, in moist meadows.",
+      "Did you know?": "Named for Per Axel Rydberg, a Swedish-American botanist who wrote the first full flora of the Rocky Mountains."
+    }
+  },
+  {
+    "name": "Rocky Mountain Penstemon",
+    "scientific_name": "Penstemon strictus",
+    "photo_captions": [
+      "Rocky Mountain Penstemon"
+    ],
+    "fields": {
+      "Bloom": "Late May to late August",
+      "family": "Plantaginaceae (Plantain)",
+      "General": "Erect, 1-3' tall, smooth",
+      "Flowers/Fruit": "Blue-purple, 1\", tubular, mostly on one side of the stem",
+      "Leaves": "Opposite, long, narrow, smooth, dark green",
+      "Habitat": "Open forests, meadows, roadsides; foothills and montane",
+      "ID Hints": "Tall spikes of large blue-purple tubes all facing one way. Sawsepal penstemon has clusters all around the stem.",
+      "Did you know?": "Widely planted in Colorado gardens and for roadside revegetation."
+    }
+  },
+  {
+    "name": "Blue Mist Penstemon",
+    "scientific_name": "Penstemon virens",
+    "photo_captions": [
+      "Blue Mist Penstemon"
+    ],
+    "fields": {
+      "Bloom": "Late April to early July",
+      "family": "Plantaginaceae (Plantain)",
+      "General": "Low clumps, 4-12\" tall",
+      "Flowers/Fruit": "Small blue-violet, 1/2\", tubular, in clusters along the stem; sticky-glandular",
+      "Leaves": "Basal rosette of glossy, bright green, lance-shaped leaves",
+      "Habitat": "Rocky slopes, open ponderosa forests; foothills and montane",
+      "ID Hints": "Small blue penstemon flowers above mats of shiny green leaves on rocky slopes.",
+      "Did you know?": "Also called Front Range beardtongue; it grows almost only along Colorado's Front Range and nearby Wyoming."
+    }
+  },
+  {
+    "name": "Water Speedwell",
+    "scientific_name": "Veronica anagallis-aquatica",
+    "photo_captions": [
+      "Water Speedwell"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to early October",
+      "family": "Plantaginaceae (Plantain)",
+      "General": "Erect, fleshy, 1-2' tall",
+      "Flowers/Fruit": "Pale blue to lavender, 1/4\", 4 lobes with darker stripes, in slender spikes from the leaf joints",
+      "Leaves": "Opposite, lance-shaped, clasping, smooth",
+      "Habitat": "Shallow water, streams, ditches, springs",
+      "ID Hints": "Small pale blue 4-lobed flowers on fleshy plants growing in water.",
+      "Did you know?": "Also called blue water-speedwell. The young leaves are edible, like watercress, but grow in the same places as water hemlock."
+    }
+  },
+  {
+    "name": "Thyme-leaved Speedwell",
+    "scientific_name": "Veronica serpyllifolia",
+    "photo_captions": [
+      "Veronica (Plantain)"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to early August",
+      "family": "Plantaginaceae (Plantain)",
+      "General": "Low, creeping, 2-8\" tall",
+      "Flowers/Fruit": "Tiny white to pale blue, 1/4\", 4 lobes with blue stripes",
+      "Leaves": "Opposite, small, oval, smooth",
+      "Habitat": "Moist meadows, lawns, trails; foothills to subalpine",
+      "ID Hints": "Tiny pale flowers with fine blue lines, on low plants with leaves like thyme.",
+      "Did you know?": "Both native and European forms grow here."
+    }
+  },
+  {
+    "name": "Alpine Speedwell",
+    "scientific_name": "Veronica wormskjoldii",
+    "photo_captions": [
+      "Alpine Speedwell",
+      "Alpine Speedwell plants"
+    ],
+    "fields": {
+      "Bloom": "Early July to early August",
+      "family": "Plantaginaceae (Plantain)",
+      "General": "Erect, 2-10\" tall, hairy",
+      "Flowers/Fruit": "Deep blue-violet, 1/4-1/3\", 4 lobes, pale center, in a cluster at the stem tip",
+      "Leaves": "Opposite, oval, hairy",
+      "Habitat": "Moist subalpine and alpine meadows, streambanks",
+      "ID Hints": "Small, intensely blue 4-lobed flowers on short hairy stems in wet high meadows.",
+      "Did you know?": "Named for Morten Wormskjold, a Danish naturalist who collected plants in Greenland."
+    }
+  },
+  {
+    "name": "Tiny Trumpet",
+    "scientific_name": "Collomia linearis",
+    "photo_captions": [
+      "Tiny Trumpet",
+      "Tiny Trumpet Plant",
+      "Tiny Trumpet plant"
+    ],
+    "fields": {
+      "Bloom": "Late May to early August",
+      "family": "Polemoniaceae (Phlox)",
+      "General": "Erect, 4-16\" tall, slightly sticky",
+      "Flowers/Fruit": "Small pink to white trumpets, 1/2\", in a leafy cluster at the stem tip",
+      "Leaves": "Alternate, narrow, lance-shaped",
+      "Habitat": "Open slopes, roadsides, disturbed ground; foothills and montane",
+      "ID Hints": "Little pink trumpets crowded among leafy bracts at the top of a slender stem.",
+      "Did you know?": "Also called narrow-leaf mountain trumpet. The seeds become sticky when wet, helping them stick to animals."
+    }
+  },
+  {
+    "name": "Fairy Trumpet",
+    "scientific_name": "Ipomopsis aggregata",
+    "photo_captions": [
+      "Fairy Trumpet",
+      "Fairy Trumpets, white"
+    ],
+    "fields": {
+      "Bloom": "Early June to late August",
+      "family": "Polemoniaceae (Phlox)",
+      "General": "Erect, 1-3' tall; biennial",
+      "Flowers/Fruit": "Scarlet trumpets, 1-1 1/2\", with flaring pointed lobes; sometimes pink or white",
+      "Leaves": "Divided into narrow, thread-like segments; first-year rosette",
+      "Habitat": "Dry open slopes, forest openings, roadsides; foothills and montane",
+      "ID Hints": "Bright red trumpets with star-shaped tips on a tall, slender stem. The leaves smell skunky when crushed.",
+      "Did you know?": "Also called scarlet gilia or skyrocket. Hummingbirds pollinate the red flowers; later in summer some populations bloom paler, attracting hawk moths."
+    }
+  },
+  {
+    "name": "Spike Gilia",
+    "scientific_name": "Ipomopsis spicata",
+    "photo_captions": [
+      "Spike Gilia"
+    ],
+    "fields": {
+      "Bloom": "Mid-March to mid-July",
+      "family": "Polemoniaceae (Phlox)",
+      "General": "Erect, 4-12\" tall, woolly",
+      "Flowers/Fruit": "Small creamy-white, 1/3\", in a dense, woolly cylindrical spike",
+      "Leaves": "Mostly basal, divided into narrow lobes, woolly",
+      "Habitat": "Dry grasslands, rocky slopes; plains to alpine",
+      "ID Hints": "A fuzzy white spike of tiny trumpets on a short woolly plant.",
+      "Did you know?": "Also called spiked ipomopsis; it is a close relative of the red fairy trumpet."
+    }
+  },
+  {
+    "name": "Alpine Phlox",
+    "scientific_name": "Phlox condensata",
+    "photo_captions": [
+      "Alpine Phlox"
+    ],
+    "fields": {
+      "Bloom": "Early June to mid-July",
+      "family": "Polemoniaceae (Phlox)",
+      "General": "Dense cushion, 1-2\" tall",
+      "Flowers/Fruit": "White to pale blue, 1/3-1/2\", 5 lobes, nearly stemless on the cushion; fragrant",
+      "Leaves": "Tiny, needle-like, densely packed",
+      "Habitat": "Alpine tundra, fellfields, rocky ridges",
+      "ID Hints": "A tight cushion covered in white phlox flowers. Alpine sandwort is similar, but its petals are separate rather than joined into a tube.",
+      "Did you know?": "Also called dwarf phlox; cushions grow in the most wind-exposed places on the tundra."
+    }
+  },
+  {
+    "name": "Showy Jacob's Ladder",
+    "scientific_name": "Polemonium pulcherrimum",
+    "photo_captions": [
+      "Showy Jacob's Ladder"
+    ],
+    "fields": {
+      "Bloom": "Late June to early August",
+      "family": "Polemoniaceae (Phlox)",
+      "General": "Erect to sprawling, 4-12\" tall",
+      "Flowers/Fruit": "Blue to violet, 1/2\", bell-shaped, yellow throat, in loose clusters",
+      "Leaves": "Divided into many small, paired leaflets like the rungs of a ladder",
+      "Habitat": "Moist forests, rocky slopes; montane and subalpine",
+      "ID Hints": "Ladder-like leaves and blue cups with yellow centers. Sky pilot grows on the tundra, has whorled leaflets, and smells skunky.",
+      "Did you know?": "Named after the ladder to heaven in the Bible story of Jacob's dream."
+    }
+  },
+  {
+    "name": "Sky Pilot",
+    "scientific_name": "Polemonium viscosum",
+    "photo_captions": [
+      "Sky Pilot",
+      "Sky Pilot plant (polemonium)"
+    ],
+    "fields": {
+      "Bloom": "Early June to mid-July",
+      "family": "Polemoniaceae (Phlox)",
+      "General": "Clumps, 4-12\" tall, sticky",
+      "Flowers/Fruit": "Blue-violet, 3/4\", funnel-shaped, orange stamens, in dense heads",
+      "Leaves": "Mostly basal, divided into many tiny whorled leaflets",
+      "Habitat": "Alpine tundra, talus, rocky ridges",
+      "ID Hints": "Dense heads of blue-violet funnels high on the tundra; the sticky leaves smell skunky.",
+      "Did you know?": "Also called skunkweed. Near the summits, where bumblebees pollinate it, the flowers are larger and sweeter-smelling than at treeline, where flies visit more."
+    }
+  }
+]

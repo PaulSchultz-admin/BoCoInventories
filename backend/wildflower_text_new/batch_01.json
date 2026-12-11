@@ -1,0 +1,433 @@
+[
+  {
+    "name": "Monkshood",
+    "scientific_name": "Aconitum columbianum",
+    "photo_captions": [
+      "Monkshood",
+      "White Monkshood"
+    ],
+    "fields": {
+      "Bloom": "Early July to mid-August",
+      "family": "Helleboraceae (Hellebore)",
+      "General": "Erect, leafy, 2-6' tall; often in dense stands",
+      "Flowers/Fruit": "Dark blue-purple, sometimes white, 1\" long, with a hooded upper sepal; loose spikes; dry pods",
+      "Leaves": "Alternate, palmately divided into 3-5 toothed lobes, 2-6\" wide",
+      "Habitat": "Wet meadows, streambanks, aspen and spruce-fir forests",
+      "ID Hints": "The upper sepal forms a hood like a monk's cowl. Larkspurs, which often grow alongside, have a backward-pointing spur instead of a hood.",
+      "Did you know?": "All parts of the plant are highly poisonous to people and livestock. Bumblebees are its main pollinators, since they are strong enough to push into the hood."
+    }
+  },
+  {
+    "name": "Solomon's Plume, False Solomon's Seal",
+    "scientific_name": "Maianthemum racemosum",
+    "photo_captions": [
+      "Solomon's Plume",
+      "False Solomon's Seal"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to early September",
+      "family": "Asparagaceae (Asparagus)",
+      "General": "Arching, unbranched stems 1-3' long; spreads in patches",
+      "Flowers/Fruit": "Tiny creamy-white stars in a dense, feathery cluster at the stem tip; speckled berries ripen red",
+      "Leaves": "Alternate in 2 rows, oval to lance-shaped, 3-7\" long, prominent parallel veins",
+      "Habitat": "Moist shady woods, aspen groves, streamsides",
+      "ID Hints": "Star Solomon's plume (M. stellatum) has fewer, larger star-shaped flowers in an open cluster. True Solomon's seal has flowers hanging beneath the leaves rather than at the tip.",
+      "Did you know?": "Birds and small mammals eat the berries. The name \"false Solomon's seal\" separates it from true Solomon's seal (Polygonatum), which has a similar arching stem."
+    }
+  },
+  {
+    "name": "Whipple's Penstemon",
+    "scientific_name": "Penstemon whippleanus",
+    "photo_captions": [
+      "Whipple's Penstemon",
+      "Whipple Penstemon"
+    ],
+    "fields": {
+      "Bloom": "Late June to late August",
+      "family": "Plantaginaceae (Plantain)",
+      "General": "Erect, 8-24\" tall, in clumps",
+      "Flowers/Fruit": "Tubular, about 1\" long, dusky wine-purple or creamy white, sticky-hairy, in tiers along the upper stem",
+      "Leaves": "Opposite; basal leaves stalked and oval, stem leaves smaller and clasping",
+      "Habitat": "Subalpine and alpine meadows, open forests, rocky slopes",
+      "ID Hints": "Look for dull, nodding flowers in wine-purple or cream, arranged in separate tiers. The two color forms often grow together and both have a hairy, protruding lower lip.",
+      "Did you know?": "It is named for Amiel Whipple, who led an 1853 railroad survey across the Southwest that collected many plants new to science."
+    }
+  },
+  {
+    "name": "Parry's Primrose",
+    "scientific_name": "Primula parryi",
+    "photo_captions": [
+      "Parry's Primrose"
+    ],
+    "fields": {
+      "Bloom": "Late June to mid-August",
+      "family": "Primulaceae (Primrose)",
+      "General": "Erect, 6-16\" tall, with upright clumps of leaves",
+      "Flowers/Fruit": "Bright magenta, 1\" wide, 5 notched petals with a yellow eye; clustered atop a leafless stalk",
+      "Leaves": "Basal, upright, oblong, 4-12\" long, fleshy and smooth",
+      "Habitat": "Streambanks, seeps, wet rocky places; subalpine and alpine",
+      "ID Hints": "Clusters of vivid magenta flowers with yellow centers, held above lush upright leaves along cold mountain streams.",
+      "Did you know?": "The flowers have an unpleasant smell that attracts flies as pollinators. It is named for Charles Parry, a 19th-century botanist who explored the Colorado mountains."
+    }
+  },
+  {
+    "name": "Dalmatian Toadflax",
+    "scientific_name": "Linaria dalmatica",
+    "photo_captions": [
+      "Dalmatian Toadflax"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to mid-September",
+      "family": "Plantaginaceae (Plantain)",
+      "General": "Erect, waxy blue-green, 1-4' tall; spreads by creeping roots",
+      "Flowers/Fruit": "Bright yellow, snapdragon-like, 1-1 1/2\" long including a spur; orange hairs on the lower lip",
+      "Leaves": "Alternate, broadly oval to lance-shaped, clasping the stem, waxy blue-green",
+      "Habitat": "Roadsides, disturbed grasslands, open slopes",
+      "ID Hints": "Yellow snapdragon flowers on a waxy stem with broad, clasping leaves. Butter-and-eggs (L. vulgaris) is similar but has narrow, grass-like leaves.",
+      "Did you know?": "A Colorado List B noxious weed. It came from the Mediterranean as a garden ornamental; one plant can produce hundreds of thousands of seeds, and deep roots let it survive fire and drought."
+    }
+  },
+  {
+    "name": "Broadbeard Penstemon",
+    "scientific_name": "Penstemon angustifolius",
+    "photo_captions": [
+      "Broadbeard Penstemon"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to mid-June",
+      "family": "Plantaginaceae (Plantain)",
+      "General": "Erect, 6-18\" tall, smooth, waxy blue-green",
+      "Flowers/Fruit": "Sky-blue, sometimes fading pink, 3/4\" tubular, crowded on all sides of the upper stem",
+      "Leaves": "Opposite, narrow, lance-shaped, thick, waxy blue-green",
+      "Habitat": "Sandy or gravelly grasslands; plains and foothills",
+      "ID Hints": "Bright sky-blue flowers on smooth, waxy blue-green stems. Blue mist penstemon (P. virens) has deeper blue-violet flowers in sticky, glandular clusters.",
+      "Did you know?": "\"Broadbeard\" refers to the staminode, a sterile stamen inside the flower, which is tipped with a tuft of golden hairs."
+    }
+  },
+  {
+    "name": "Fendler's Sandwort",
+    "scientific_name": "Eremogone fendleri",
+    "photo_captions": [
+      "Fendler's Sandwort"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to late August",
+      "family": "Caryophyllaceae (Pink)",
+      "General": "Tufted, grass-like clumps, 4-12\" tall",
+      "Flowers/Fruit": "White, 1/2\" wide, 5 petals, reddish anthers; few on sticky stalks",
+      "Leaves": "Mostly basal, very narrow, stiff, needle-like, 1-3\" long",
+      "Habitat": "Dry rocky slopes, grasslands, open ponderosa forests; foothills to alpine",
+      "ID Hints": "Looks like a clump of grass until it blooms with starry white flowers. Alpine sandwort forms low cushions with short leaves.",
+      "Did you know?": "It is named for August Fendler, a German-born collector who gathered plants around Santa Fe in 1847."
+    }
+  },
+  {
+    "name": "Golden Smoke",
+    "scientific_name": "Corydalis aurea",
+    "photo_captions": [
+      "Golden Smoke"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to early September",
+      "family": "Papaveraceae (Poppy)",
+      "General": "Sprawling and branched, 4-16\" tall, waxy blue-green",
+      "Flowers/Fruit": "Yellow, tubular, 1/2\" long with a short spur, in clusters; slender curved pods",
+      "Leaves": "Finely divided and fern-like, blue-green",
+      "Habitat": "Disturbed soil, burns, roadsides, open forests",
+      "ID Hints": "Fern-like, blue-green foliage and spurred yellow flowers that look a little like tiny snapdragons.",
+      "Did you know?": "It often appears after fires or soil disturbance. The plant contains toxic alkaloids, and ants help spread its seeds."
+    }
+  },
+  {
+    "name": "Green Gentian, Monument Plant",
+    "scientific_name": "Frasera speciosa",
+    "photo_captions": [
+      "Green Gentian"
+    ],
+    "fields": {
+      "Bloom": "Early June to late July",
+      "family": "Gentianaceae (Gentian)",
+      "General": "Single stout stalk, 3-6' tall, from a large rosette",
+      "Flowers/Fruit": "Pale green with purple spots, 4 petals, 1-1 1/2\" wide, fringed nectar glands; many along the stalk",
+      "Leaves": "Large basal rosette of lance-shaped leaves up to 20\" long; stem leaves in whorls",
+      "Habitat": "Meadows, aspen groves, open forests; montane and subalpine",
+      "ID Hints": "A tall green spire with whorls of speckled green flowers, rising from a rosette of big leaves.",
+      "Did you know?": "Each plant lives for many years as a leafy rosette, then flowers once and dies. Whole hillsides can bloom together in the same year."
+    }
+  },
+  {
+    "name": "Sickletop Lousewort",
+    "scientific_name": "Pedicularis racemosa",
+    "photo_captions": [
+      "Sickletop Lousewort"
+    ],
+    "fields": {
+      "Bloom": "Early July to mid-August",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Clumped stems 8-20\" tall, often reddish",
+      "Flowers/Fruit": "White to pale pink, 1/2\", upper lip curved down into a sickle-shaped beak",
+      "Leaves": "Alternate, lance-shaped, finely toothed, not divided",
+      "Habitat": "Subalpine forests, especially lodgepole pine and spruce-fir",
+      "ID Hints": "Most louseworts have fern-like, divided leaves; this one has simple toothed leaves and curved, beaked white flowers.",
+      "Did you know?": "Louseworts are partial parasites that tap the roots of nearby plants. The name comes from an old belief that livestock grazing on them got lice."
+    }
+  },
+  {
+    "name": "Arctic Gentian",
+    "scientific_name": "Gentiana algida",
+    "photo_captions": [
+      "Arctic Gentian"
+    ],
+    "fields": {
+      "Bloom": "Late July to early September",
+      "family": "Gentianaceae (Gentian)",
+      "General": "Low, 2-6\" tall, clumped",
+      "Flowers/Fruit": "Large upright funnels, 1-2\" long, creamy white with purple streaks and spots",
+      "Leaves": "Narrow, mostly basal, clustered",
+      "Habitat": "Alpine tundra and moist alpine meadows",
+      "ID Hints": "Big, whitish, purple-speckled gentian flowers on the tundra late in the season.",
+      "Did you know?": "The flowers close in cloudy weather and at night. It is one of the last alpine flowers to bloom, a sign that the short tundra summer is ending."
+    }
+  },
+  {
+    "name": "Dame's Rocket",
+    "scientific_name": "Hesperis matronalis",
+    "photo_captions": [
+      "Dame's Rocket"
+    ],
+    "fields": {
+      "Bloom": "Early May to mid-June",
+      "family": "Brassicaceae (Mustard)",
+      "General": "Erect, 2-4' tall",
+      "Flowers/Fruit": "Purple, pink or white, 4 petals, 3/4\" wide, fragrant, in loose clusters; long slender pods",
+      "Leaves": "Alternate, lance-shaped, toothed, hairy",
+      "Habitat": "Streamsides, moist woods, roadsides, near gardens",
+      "ID Hints": "Easily mistaken for phlox, but dame's rocket has 4 petals (like all mustards) while phlox has 5.",
+      "Did you know?": "A Colorado List B noxious weed that escaped from gardens and is still sold in some \"wildflower\" seed mixes. Its scent is strongest in the evening."
+    }
+  },
+  {
+    "name": "Little Red Elephants, Elephant's Head",
+    "scientific_name": "Pedicularis groenlandica",
+    "photo_captions": [
+      "Little Red Elephant"
+    ],
+    "fields": {
+      "Bloom": "Early July to early August",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Erect, 8-24\" tall, often reddish-purple stems",
+      "Flowers/Fruit": "Pink-purple, 1/2\", each shaped like an elephant's head with ears and an upturned trunk; dense spike",
+      "Leaves": "Fern-like, deeply divided, mostly basal",
+      "Habitat": "Wet meadows, bogs, streambanks; montane to alpine",
+      "ID Hints": "Look closely at the spike: every flower is a tiny elephant's head.",
+      "Did you know?": "Bumblebees pollinate it by vibrating the flowers to shake out pollen. Like other louseworts, it draws some nutrients from the roots of neighboring plants."
+    }
+  },
+  {
+    "name": "Field Milkvetch",
+    "scientific_name": "Astragalus agrestis",
+    "photo_captions": [
+      "Field Milkvetch"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-June",
+      "family": "Fabaceae (Pea)",
+      "General": "Low, sprawling to erect, 4-12\" tall",
+      "Flowers/Fruit": "Purple to lavender, 1/2-3/4\", in a dense rounded head; hairy pods",
+      "Leaves": "Alternate, pinnately compound, 13-21 small leaflets",
+      "Habitat": "Moist meadows, grasslands, streambanks",
+      "ID Hints": "Dense, rounded heads of purple pea flowers on short stems, with many small leaflets.",
+      "Did you know?": "Astragalus is the largest genus of flowering plants in the world, with about 3,000 species. Like other legumes, milkvetches host root bacteria that add nitrogen to the soil."
+    }
+  },
+  {
+    "name": "Fireweed",
+    "scientific_name": "Chamaenerion angustifolium",
+    "photo_captions": [
+      "Fireweed"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to late August",
+      "family": "Onagraceae (Evening Primrose)",
+      "General": "Erect, unbranched, 2-6' tall; forms colonies",
+      "Flowers/Fruit": "Magenta-pink, 4 petals, 1\" wide, on a long spike that opens from the bottom up; slender pods release fluffy seeds",
+      "Leaves": "Alternate, narrow, willow-like; veins loop together near the edge",
+      "Habitat": "Burns, clearings, roadsides, avalanche paths; montane and subalpine",
+      "ID Hints": "Tall spikes of 4-petaled magenta flowers, often in large patches where forests have burned.",
+      "Did you know?": "It is one of the first plants to return after a fire. An old saying holds that when the flowers reach the top of the spike, summer is nearly over."
+    }
+  },
+  {
+    "name": "Scarlet Paintbrush",
+    "scientific_name": "Castilleja miniata",
+    "photo_captions": [
+      "Scarlet Paintbrush"
+    ],
+    "fields": {
+      "Bloom": "Late May to late August",
+      "family": "Orobanchaceae (Broomrape)",
+      "General": "Erect, clumped, 1-2' tall",
+      "Flowers/Fruit": "True flowers are slender greenish tubes, nearly hidden among bright scarlet bracts",
+      "Leaves": "Alternate, lance-shaped, usually not divided",
+      "Habitat": "Moist meadows, forest openings, streamsides; montane and subalpine",
+      "ID Hints": "Scarlet bracts and undivided leaves. Wyoming paintbrush has narrow, divided leaves and grows on drier slopes.",
+      "Did you know?": "The color comes from the bracts, not the petals. Paintbrushes are partial parasites, and hummingbirds are important pollinators."
+    }
+  },
+  {
+    "name": "Many-flowered Puccoon",
+    "scientific_name": "Lithospermum multiflorum",
+    "photo_captions": [
+      "Many-flowered Puccoon"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to early July",
+      "family": "Boraginaceae (Borage)",
+      "General": "Erect, clumped, 8-20\" tall",
+      "Flowers/Fruit": "Yellow, trumpet-shaped, 1/2\" long, smooth-edged petals, in nodding clusters; hard white nutlets",
+      "Leaves": "Alternate, narrow, lance-shaped, hairy",
+      "Habitat": "Open ponderosa forests, meadows; foothills and montane",
+      "ID Hints": "Fringed puccoon (L. incisum) has larger flowers with ruffled, toothed petal edges and blooms earlier in spring.",
+      "Did you know?": "The roots hold a red dye; \"puccoon\" comes from an Algonquian word for dye plants. The seeds are hard and shiny, which gives the genus its name, \"stone seed.\""
+    }
+  },
+  {
+    "name": "Death Camas",
+    "scientific_name": "Toxicoscordion venenosum",
+    "photo_captions": [
+      "Death Camas",
+      "Meadow Death Camas"
+    ],
+    "fields": {
+      "Bloom": "Early May to early June",
+      "family": "Melanthiaceae (Bunchflower)",
+      "General": "Erect, 8-24\" tall, from a bulb",
+      "Flowers/Fruit": "Creamy white, 1/4-1/2\", 6 tepals each with a yellow-green spot at the base, in a crowded spike",
+      "Leaves": "Basal, grass-like, V-shaped in cross-section, 6-12\" long",
+      "Habitat": "Grasslands, meadows, open slopes; plains to montane",
+      "ID Hints": "Mountain death camas (Anticlea elegans) has larger, more widely spaced greenish-white flowers and grows higher up. Wild onions smell of onion; death camas does not.",
+      "Did you know?": "Every part of the plant is highly poisonous. Its bulbs have been mistaken for edible camas and wild onions, and it has caused many livestock deaths, especially of sheep."
+    }
+  },
+  {
+    "name": "Orange Agoseris",
+    "scientific_name": "Agoseris aurantiaca",
+    "photo_captions": [
+      "Orange Agoseris",
+      "Orange Mountain Dandelion"
+    ],
+    "fields": {
+      "Bloom": "Early June to mid-August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 4-24\" tall, leafless stalk, milky sap",
+      "Flowers/Fruit": "Single coppery-orange head, 1\" wide, all ray flowers, often fading purplish; fluffy seedhead",
+      "Leaves": "Basal, lance-shaped, smooth-edged or with a few teeth",
+      "Habitat": "Meadows and forest openings; montane and subalpine",
+      "ID Hints": "A dandelion-like flower in an unusual burnt-orange color.",
+      "Did you know?": "Also called mountain dandelion. Unlike the common dandelion, it is native."
+    }
+  },
+  {
+    "name": "Prickly Poppy",
+    "scientific_name": "Argemone polyanthemos",
+    "photo_captions": [
+      "Prickly Poppy"
+    ],
+    "fields": {
+      "Bloom": "Early June to late August",
+      "family": "Papaveraceae (Poppy)",
+      "General": "Erect, 1-3' tall, branched, very prickly, blue-green; yellow sap",
+      "Flowers/Fruit": "White, 2-4\" wide, crinkled papery petals, many yellow stamens; spiny pod",
+      "Leaves": "Alternate, deeply lobed, spine-tipped, waxy blue-green",
+      "Habitat": "Dry plains, sandy soil, roadsides, overgrazed pastures",
+      "ID Hints": "Large white poppy flowers on a spiny, thistle-like plant.",
+      "Did you know?": "The plant is toxic, so livestock avoid it, which is why it thrives in overgrazed pastures. Despite its weedy look, it is native."
+    }
+  },
+  {
+    "name": "Alfalfa",
+    "scientific_name": "Medicago sativa",
+    "photo_captions": [
+      "Alfalfa",
+      "Wild Alfalfa"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to mid-September",
+      "family": "Fabaceae (Pea)",
+      "General": "Erect or sprawling, 1-3' tall, deep taproot",
+      "Flowers/Fruit": "Purple to blue, sometimes yellowish, 1/3\" long, in short dense clusters; spirally coiled pods",
+      "Leaves": "Alternate, 3 leaflets, toothed near the tip",
+      "Habitat": "Roadsides, field edges, ditches; plains and foothills",
+      "ID Hints": "Clover-like leaves, but the flowers are in elongated clusters rather than round heads, and the pods are coiled like springs.",
+      "Did you know?": "One of the oldest cultivated forage crops, alfalfa commonly escapes from hay fields onto roadsides."
+    }
+  },
+  {
+    "name": "Birdfoot Trefoil",
+    "scientific_name": "Lotus corniculatus",
+    "photo_captions": [
+      "Birdfoot Trefoil"
+    ],
+    "fields": {
+      "Bloom": "Late May to late August",
+      "family": "Fabaceae (Pea)",
+      "General": "Low and sprawling, stems 6-24\" long",
+      "Flowers/Fruit": "Bright yellow pea flowers, often red-tinged, 1/2\", in clusters of 3-8; slender pods spread like a bird's toes",
+      "Leaves": "Alternate, 5 leaflets: 3 at the tip and 2 at the base",
+      "Habitat": "Roadsides, lawns, moist meadows, ditches",
+      "ID Hints": "Clusters of yellow pea flowers and, later, seed pods splayed out like a bird's foot.",
+      "Did you know?": "A European plant introduced for forage and erosion control, now common along roads and trails."
+    }
+  },
+  {
+    "name": "Pygmy Bitterroot",
+    "scientific_name": "Lewisia pygmaea",
+    "photo_captions": [
+      "Pygmy Bitterroot"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to mid-July",
+      "family": "Portulacaceae (Purslane)",
+      "General": "Tiny, 1-3\" tall, from a fleshy taproot",
+      "Flowers/Fruit": "White to pink or magenta, 1/2\" wide, 6-9 petals, on short stalks",
+      "Leaves": "Basal, narrow, fleshy, longer than the flower stalks",
+      "Habitat": "Gravelly alpine tundra, moist subalpine slopes",
+      "ID Hints": "Small pink star-like flowers nestled at ground level among fleshy, grass-like leaves.",
+      "Did you know?": "The genus is named for Meriwether Lewis of the Lewis and Clark expedition. Its relative, bitterroot, is Montana's state flower."
+    }
+  },
+  {
+    "name": "Foothills Arnica",
+    "scientific_name": "Arnica fulgens",
+    "photo_captions": [
+      "Foothills Arnica"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-July",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, single-stemmed, 8-24\" tall, hairy",
+      "Flowers/Fruit": "Usually a single yellow-orange daisy head, about 2\" wide",
+      "Leaves": "Mostly basal, opposite, oblong, with 3-5 parallel veins; tufts of brown wool at the base",
+      "Habitat": "Grasslands, meadows, open ponderosa forests; foothills and montane",
+      "ID Hints": "Check the base of the plant for tufts of brown wool. Heartleaf arnica has heart-shaped leaves and grows in shady forests.",
+      "Did you know?": "Arnica creams sold for bruises are made from a European species. The plants are toxic if eaten."
+    }
+  },
+  {
+    "name": "Spotted Saxifrage",
+    "scientific_name": "Saxifraga bronchialis",
+    "photo_captions": [
+      "Spotted Saxifrage"
+    ],
+    "fields": {
+      "Bloom": "Early May to early September",
+      "family": "Saxifragaceae (Saxifrage)",
+      "General": "Low mats; flower stalks 2-6\" tall",
+      "Flowers/Fruit": "White, 1/4-1/2\", 5 petals dotted with red, orange and yellow spots",
+      "Leaves": "Crowded, stiff, needle-like, with spiny edges, forming mats",
+      "Habitat": "Rock outcrops, cliffs, talus; foothills to alpine",
+      "ID Hints": "Look closely at the small white flowers to see the colorful dots on the petals.",
+      "Did you know?": "Saxifraga means \"stone breaker,\" from the way these plants grow in rock crevices."
+    }
+  }
+]

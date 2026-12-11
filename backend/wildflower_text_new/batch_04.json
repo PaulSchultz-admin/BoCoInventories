@@ -1,0 +1,381 @@
+[
+  {
+    "name": "Alpine Milkvetch",
+    "scientific_name": "Astragalus alpinus",
+    "photo_captions": [
+      "Alpine Milkvetch"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to early August",
+      "family": "Fabaceae (Pea)",
+      "General": "Low, sprawling, 2-8\" tall",
+      "Flowers/Fruit": "Pale lavender to white, 1/3\", keel tipped deep purple, in loose clusters; hanging pods with black hairs",
+      "Leaves": "Alternate, pinnately compound, 15-25 small leaflets",
+      "Habitat": "Moist meadows, streambanks, gravel bars; subalpine and alpine",
+      "ID Hints": "Small two-toned pea flowers, pale with a dark purple tip, on a low sprawling plant in the high country.",
+      "Did you know?": "Found around the Northern Hemisphere, from the Arctic south along the high mountains."
+    }
+  },
+  {
+    "name": "Cicer Milkvetch",
+    "scientific_name": "Astragalus cicer",
+    "photo_captions": [
+      "Cicer Milkvetch"
+    ],
+    "fields": {
+      "Bloom": "Early April to early October",
+      "family": "Fabaceae (Pea)",
+      "General": "Sprawling, 1-3' long, spreading by rhizomes",
+      "Flowers/Fruit": "Pale yellow, 1/2\", in dense clusters; inflated, bladder-like pods with black hairs",
+      "Leaves": "Alternate, pinnately compound, 17-27 leaflets",
+      "Habitat": "Roadsides, reclaimed land, pastures",
+      "ID Hints": "Pale yellow pea flowers followed by puffy, papery pods.",
+      "Did you know?": "Introduced from Eurasia and planted for forage and erosion control; unlike alfalfa, it does not cause bloat in cattle."
+    }
+  },
+  {
+    "name": "Drummond's Milkvetch",
+    "scientific_name": "Astragalus drummondii",
+    "photo_captions": [
+      "Drummond's Milkvetch"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-June",
+      "family": "Fabaceae (Pea)",
+      "General": "Erect clumps, 1-2' tall, shaggy-hairy",
+      "Flowers/Fruit": "White to cream, 3/4\", in long spikes; hanging, grooved pods",
+      "Leaves": "Alternate, pinnately compound, 21-31 leaflets, hairy beneath",
+      "Habitat": "Grasslands, open slopes; plains and foothills",
+      "ID Hints": "A tall white milkvetch with long, shaggy hairs on the stems.",
+      "Did you know?": "Named for Thomas Drummond, a Scottish naturalist who collected plants in the Rocky Mountains in the 1820s."
+    }
+  },
+  {
+    "name": "Wiry Milkvetch",
+    "scientific_name": "Astragalus flexuosus",
+    "photo_captions": [
+      "Wiry Milkvetch",
+      "Limber Vetch or Wiry Milkvetch"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to late July",
+      "family": "Fabaceae (Pea)",
+      "General": "Slender, sprawling, wiry stems 8-24\" long",
+      "Flowers/Fruit": "Small, pink-purple to whitish, 1/3\", in loose spikes; narrow cylindrical pods",
+      "Leaves": "Alternate, pinnately compound, narrow, widely spaced leaflets",
+      "Habitat": "Dry grasslands, open slopes; plains and foothills",
+      "ID Hints": "A thin, wiry milkvetch with sparse, narrow leaflets and small pale flowers.",
+      "Did you know?": "Also called flexile milkvetch or limber vetch, for its bendable stems."
+    }
+  },
+  {
+    "name": "Short's Milkvetch",
+    "scientific_name": "Astragalus shortianus",
+    "photo_captions": [
+      "Short's/Missouri Milkvetch",
+      "Short's Milkvetch"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to mid-May",
+      "family": "Fabaceae (Pea)",
+      "General": "Low tufts, 2-6\" tall",
+      "Flowers/Fruit": "Purple, about 1\" long, few in a cluster; plump, curved, fleshy pods 1-2\" long",
+      "Leaves": "Silvery-hairy, pinnately compound, 7-15 leaflets",
+      "Habitat": "Grasslands, rocky foothill slopes",
+      "ID Hints": "One of the earliest purple milkvetches, with big plump pods later. Missouri milkvetch (A. missouriensis) is very similar but has smaller, flatter pods.",
+      "Did you know?": "Named for Charles Short, a 19th-century Kentucky botanist."
+    }
+  },
+  {
+    "name": "Foothills Milkvetch",
+    "scientific_name": "Astragalus tridactylicus",
+    "photo_captions": [
+      "Foothills Milkvetch"
+    ],
+    "fields": {
+      "Bloom": "Late March to early September",
+      "family": "Fabaceae (Pea)",
+      "General": "Low cushion, 1-3\" tall",
+      "Flowers/Fruit": "Pink-purple, 1/2\", a few per cluster",
+      "Leaves": "Silvery-hairy, divided into 3 narrow leaflets",
+      "Habitat": "Rocky foothill slopes, dry grasslands",
+      "ID Hints": "A tiny silvery cushion with leaves of just 3 leaflets, unusual for a milkvetch, and pink-purple flowers.",
+      "Did you know?": "Found mainly along the Front Range foothills."
+    }
+  },
+  {
+    "name": "White Prairie Clover",
+    "scientific_name": "Dalea candida",
+    "photo_captions": [
+      "White Prairie Clover"
+    ],
+    "fields": {
+      "Bloom": "Late May to early August",
+      "family": "Fabaceae (Pea)",
+      "General": "Erect, 1-2' tall",
+      "Flowers/Fruit": "Small white flowers in dense cylindrical spikes, opening from the bottom up",
+      "Leaves": "Alternate, pinnately compound, 5-9 narrow leaflets, gland-dotted",
+      "Habitat": "Prairies, grasslands; plains and foothills",
+      "ID Hints": "Like purple prairie clover, but the spikes are white and longer.",
+      "Did you know?": "A native legume with deep roots that tolerates drought; grazing animals seek it out for its high protein."
+    }
+  },
+  {
+    "name": "Perennial Sweet Pea",
+    "scientific_name": "Lathyrus latifolius",
+    "photo_captions": [
+      "Perennial Sweetpea"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to early September",
+      "family": "Fabaceae (Pea)",
+      "General": "Climbing vine, 3-6' long, with tendrils; stems winged",
+      "Flowers/Fruit": "Magenta, pink or white, 1\", in clusters of 5-15; flat pods",
+      "Leaves": "Alternate, a single pair of leaflets plus a branched tendril",
+      "Habitat": "Roadsides, fences, near old homesites",
+      "ID Hints": "Large pea flowers on a vine with flattened, winged stems and only 2 leaflets per leaf.",
+      "Did you know?": "A European garden plant that has escaped and persists for decades. Unlike the annual garden sweet pea, its flowers have no scent."
+    }
+  },
+  {
+    "name": "Black Medic",
+    "scientific_name": "Medicago lupulina",
+    "photo_captions": [
+      "Black Medic"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-September",
+      "family": "Fabaceae (Pea)",
+      "General": "Low, sprawling, stems 6-24\" long",
+      "Flowers/Fruit": "Tiny yellow flowers in small round heads, 1/4\"; coiled pods that turn black",
+      "Leaves": "Alternate, 3 leaflets, each with a tiny point at the tip",
+      "Habitat": "Lawns, roadsides, trails, disturbed ground",
+      "ID Hints": "Small yellow clover-like heads that become clusters of black seed pods.",
+      "Did you know?": "A European relative of alfalfa, common in lawns and along trails."
+    }
+  },
+  {
+    "name": "White Sweet Clover",
+    "scientific_name": "Melilotus albus",
+    "photo_captions": [
+      "Sweet Clover"
+    ],
+    "fields": {
+      "Bloom": "Late June to late September",
+      "family": "Fabaceae (Pea)",
+      "General": "Erect, bushy, 2-6' tall",
+      "Flowers/Fruit": "Small white flowers in long, slender spikes",
+      "Leaves": "Alternate, 3 toothed leaflets",
+      "Habitat": "Roadsides, ditches, fields",
+      "ID Hints": "Tall, airy plants with slender spikes of tiny white pea flowers. Yellow sweet clover is the same but yellow.",
+      "Did you know?": "Its sweet hay-like smell comes from coumarin. Cattle eating moldy sweet clover hay bled to death, and the search for the cause led to the blood-thinner warfarin."
+    }
+  },
+  {
+    "name": "Yellow Sweet Clover",
+    "scientific_name": "Melilotus officinalis",
+    "photo_captions": [
+      "Yellow Sweet Clover"
+    ],
+    "fields": {
+      "Bloom": "Late May to early September",
+      "family": "Fabaceae (Pea)",
+      "General": "Erect, bushy, 2-5' tall",
+      "Flowers/Fruit": "Small yellow flowers in long, slender spikes",
+      "Leaves": "Alternate, 3 toothed leaflets",
+      "Habitat": "Roadsides, ditches, fields; plains to montane",
+      "ID Hints": "Tall, branching plants with slender spikes of tiny yellow pea flowers and a sweet smell.",
+      "Did you know?": "Introduced from Eurasia; it is a favorite of honeybees and often lines roads in vast numbers in wet years."
+    }
+  },
+  {
+    "name": "Slender-flowered Scurfpea",
+    "scientific_name": "Pediomelum tenuiflorum",
+    "photo_captions": [
+      "Slender-flowered Scurfpea"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to mid-September",
+      "family": "Fabaceae (Pea)",
+      "General": "Bushy, branched, 1-3' tall",
+      "Flowers/Fruit": "Small blue-purple flowers, 1/4\", in loose spikes",
+      "Leaves": "Alternate, palmately divided into 3-5 leaflets, dotted with glands",
+      "Habitat": "Prairies, sandy grasslands; plains and foothills",
+      "ID Hints": "A bushy, airy plant with small purple pea flowers and leaves sprinkled with tiny dark dots.",
+      "Did you know?": "Toxic to livestock. In fall the dried plant can break off and tumble across the prairie."
+    }
+  },
+  {
+    "name": "Crown Vetch",
+    "scientific_name": "Securigera varia",
+    "photo_captions": [
+      "Crown Vetch",
+      "Crownvetch"
+    ],
+    "fields": {
+      "Bloom": "Late May to late August",
+      "family": "Fabaceae (Pea)",
+      "General": "Sprawling mats, stems 1-3' long",
+      "Flowers/Fruit": "Pink and white pea flowers in crown-like rings of 10-20",
+      "Leaves": "Alternate, pinnately compound, 11-25 small leaflets",
+      "Habitat": "Roadsides, embankments, disturbed ground",
+      "ID Hints": "Round crowns of pink-and-white pea flowers on long stalks above low, spreading mats.",
+      "Did you know?": "Introduced from Europe and planted on road cuts to control erosion; it spreads aggressively and crowds out native plants."
+    }
+  },
+  {
+    "name": "Alpine Clover",
+    "scientific_name": "Trifolium dasyphyllum",
+    "photo_captions": [
+      "Alpine Clover"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to early August",
+      "family": "Fabaceae (Pea)",
+      "General": "Low mats, 2-5\" tall",
+      "Flowers/Fruit": "Heads about 1\" wide; flowers two-toned, pink-purple and whitish",
+      "Leaves": "3 narrow, pointed leaflets",
+      "Habitat": "Alpine tundra, rocky alpine slopes",
+      "ID Hints": "Two-toned clover heads on the tundra, above narrow, pointed leaflets.",
+      "Did you know?": "Also called whiproot clover, for its long, tough taproot that anchors it against alpine winds."
+    }
+  },
+  {
+    "name": "Dwarf Clover",
+    "scientific_name": "Trifolium nanum",
+    "photo_captions": [
+      "Dwarf Clover"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to mid-July",
+      "family": "Fabaceae (Pea)",
+      "General": "Very low cushion, under 2\" tall",
+      "Flowers/Fruit": "1-4 pink-purple flowers per head, large for the plant",
+      "Leaves": "Tiny, 3 narrow leaflets",
+      "Habitat": "Alpine tundra, fellfields",
+      "ID Hints": "A tight cushion of tiny clover leaves dotted with just a few relatively big pink flowers.",
+      "Did you know?": "One of the smallest clovers; its cushion shape traps warmth and shelters it from wind."
+    }
+  },
+  {
+    "name": "Parry Clover",
+    "scientific_name": "Trifolium parryi",
+    "photo_captions": [
+      "Parry Clover"
+    ],
+    "fields": {
+      "Bloom": "Late June to early August",
+      "family": "Fabaceae (Pea)",
+      "General": "Low, 2-6\" tall",
+      "Flowers/Fruit": "Rose-purple heads about 1\" wide, with papery bracts beneath",
+      "Leaves": "3 broad, smooth leaflets",
+      "Habitat": "Moist subalpine and alpine meadows",
+      "ID Hints": "Rose-purple clover heads with a papery collar of bracts, in moist high meadows. Alpine clover has narrow, pointed leaflets.",
+      "Did you know?": "Named for Charles Parry, who botanized extensively in Colorado's mountains in the 1860s."
+    }
+  },
+  {
+    "name": "Red Clover",
+    "scientific_name": "Trifolium pratense",
+    "photo_captions": [
+      "Red Clover"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to mid-September",
+      "family": "Fabaceae (Pea)",
+      "General": "Erect to sprawling, 1-2' tall",
+      "Flowers/Fruit": "Pink to magenta heads, about 1\" wide",
+      "Leaves": "3 leaflets, often with a pale V-shaped mark",
+      "Habitat": "Fields, roadsides, meadows, ditches",
+      "ID Hints": "Large pink-magenta clover heads sitting just above a pair of leaves.",
+      "Did you know?": "Introduced from Europe as a forage crop. It is the state flower of Vermont."
+    }
+  },
+  {
+    "name": "White Clover",
+    "scientific_name": "Trifolium repens",
+    "photo_captions": [
+      "White Clover"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to late September",
+      "family": "Fabaceae (Pea)",
+      "General": "Low, creeping, rooting at the joints",
+      "Flowers/Fruit": "White to pinkish heads, about 3/4\" wide, on long stalks",
+      "Leaves": "3 leaflets on long stalks, often with a pale V-shaped mark",
+      "Habitat": "Lawns, trails, roadsides, moist meadows",
+      "ID Hints": "Round white heads on separate stalks rising from creeping stems.",
+      "Did you know?": "Four-leaf clovers are usually white clover; roughly one leaf in 5,000 has four leaflets."
+    }
+  },
+  {
+    "name": "American Vetch",
+    "scientific_name": "Vicia americana",
+    "photo_captions": [
+      "American Vetch"
+    ],
+    "fields": {
+      "Bloom": "Late April to early June",
+      "family": "Fabaceae (Pea)",
+      "General": "Climbing or sprawling, 1-3' long, with tendrils",
+      "Flowers/Fruit": "Blue-purple, 3/4\", in loose clusters of 3-9; flat pods",
+      "Leaves": "Alternate, 8-16 leaflets ending in a curling tendril",
+      "Habitat": "Meadows, open forests, thickets; plains to montane",
+      "ID Hints": "Look for the tendril at the end of each leaf. Milkvetches have no tendrils.",
+      "Did you know?": "A native vetch; deer, elk and other wildlife graze it."
+    }
+  },
+  {
+    "name": "Red-stem Filaree",
+    "scientific_name": "Erodium cicutarium",
+    "photo_captions": [
+      "Red-stem Filaree",
+      "Red-stem Filaree (Stork's Bill)"
+    ],
+    "fields": {
+      "Bloom": "Mid-January to late August",
+      "family": "Geraniaceae (Geranium)",
+      "General": "Low rosette with spreading reddish stems",
+      "Flowers/Fruit": "Pink, 1/2\" wide, 5 petals, in small clusters; fruit a long, slender beak",
+      "Leaves": "Fern-like, pinnately divided into finely cut leaflets",
+      "Habitat": "Lawns, trails, disturbed ground; plains and foothills",
+      "ID Hints": "Small pink flowers followed by long, pointed \"stork's bill\" fruits, above a lacy rosette.",
+      "Did you know?": "Each seed has a tail that coils and uncoils with changes in humidity, drilling the seed into the soil."
+    }
+  },
+  {
+    "name": "Richardson's Geranium",
+    "scientific_name": "Geranium richardsonii",
+    "photo_captions": [
+      "Richardson's Geranium"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to early August",
+      "family": "Geraniaceae (Geranium)",
+      "General": "Erect, 1-3' tall",
+      "Flowers/Fruit": "White to pale pink, 1\" wide, 5 petals with purple veins; long beaked fruit",
+      "Leaves": "Mostly basal, palmately divided into 5-7 toothed lobes",
+      "Habitat": "Moist shady forests, aspen groves, streamsides; montane and subalpine",
+      "ID Hints": "A white geranium of moist shade. The site's purple-flowered geranium grows in drier, sunnier places.",
+      "Did you know?": "Named for John Richardson, a Scottish surgeon and naturalist on Franklin's Arctic expeditions."
+    }
+  },
+  {
+    "name": "St. John's Wort",
+    "scientific_name": "Hypericum perforatum",
+    "photo_captions": [
+      "St John's Wort",
+      "St. John's Wort"
+    ],
+    "fields": {
+      "Bloom": "Early June to late August",
+      "family": "Hypericaceae (St. John's Wort)",
+      "General": "Erect, branched, 1-3' tall",
+      "Flowers/Fruit": "Yellow, 1\" wide, 5 petals with black dots along the edges, many stamens",
+      "Leaves": "Opposite, oblong, with translucent dots visible when held to the light",
+      "Habitat": "Roadsides, pastures, disturbed ground",
+      "ID Hints": "Hold a leaf up to the light to see tiny see-through dots, the \"perforations\" of its scientific name.",
+      "Did you know?": "A Colorado List C noxious weed from Europe. It blooms around St. John's Day in late June, is used as an herbal remedy, and can make livestock sensitive to sunlight."
+    }
+  }
+]

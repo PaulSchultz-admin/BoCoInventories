@@ -1,0 +1,368 @@
+[
+  {
+    "name": "Pincushion Cactus",
+    "scientific_name": "Escobaria vivipara",
+    "photo_captions": [
+      "Pincushion Cactus"
+    ],
+    "fields": {
+      "Bloom": "Mid-March to early November",
+      "family": "Cactaceae (Cactus)",
+      "General": "Small round cactus, 1-3\" tall, single or in clumps",
+      "Flowers/Fruit": "Bright magenta-pink, 1-2\" wide, many narrow petals; green, egg-shaped fruit",
+      "Leaves": "None; stem covered with knobs, each topped by a star of white spines with a few darker central spines",
+      "Habitat": "Dry grasslands, rocky soil; plains and foothills",
+      "ID Hints": "A small ball half-hidden in the grass, easy to miss until it blooms. Prickly pear has flat pads and yellow flowers.",
+      "Did you know?": "Also called spinystar. Its flowers open only in full sun and close in the afternoon."
+    }
+  },
+  {
+    "name": "Mouse-ear Chickweed",
+    "scientific_name": "Cerastium arvense",
+    "photo_captions": [
+      "Mouse-eared Chickweed",
+      "Mouse-ear Chickweed"
+    ],
+    "fields": {
+      "Bloom": "Early April to early June",
+      "family": "Caryophyllaceae (Pink)",
+      "General": "Low, in loose mats, 4-12\" tall, finely hairy",
+      "Flowers/Fruit": "White, 1/2\" wide, 5 petals each deeply notched",
+      "Leaves": "Opposite, narrow, lance-shaped, small leaf clusters at the joints",
+      "Habitat": "Grasslands, meadows, open forests; plains to alpine",
+      "ID Hints": "White flowers with 5 deeply notched petals. Sandworts have petals with no notch.",
+      "Did you know?": "Also called field chickweed. It is one of the most widespread spring flowers on the Front Range, from the plains to above treeline."
+    }
+  },
+  {
+    "name": "Alpine Sandwort",
+    "scientific_name": "Cherleria obtusiloba",
+    "photo_captions": [
+      "Alpine Sandwort",
+      "Alpine Sandwort Plant"
+    ],
+    "fields": {
+      "Bloom": "Late June to mid-September",
+      "family": "Caryophyllaceae (Pink)",
+      "General": "Dense cushion or mat, 1-2\" tall",
+      "Flowers/Fruit": "White, 1/2\" wide, 5 petals, not notched",
+      "Leaves": "Tiny, needle-like, crowded",
+      "Habitat": "Alpine tundra, fellfields, rocky slopes",
+      "ID Hints": "Mossy cushions dotted with white flowers on the tundra. Moss campion forms similar cushions but has pink flowers.",
+      "Did you know?": "Formerly Minuartia obtusiloba. Cushions grow very slowly and may be decades old."
+    }
+  },
+  {
+    "name": "Deptford Pink",
+    "scientific_name": "Dianthus armeria",
+    "photo_captions": [
+      "Deptford Pink",
+      "Deptford Pink plants"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to mid-October",
+      "family": "Caryophyllaceae (Pink)",
+      "General": "Slender, stiff, 8-24\" tall",
+      "Flowers/Fruit": "Small bright pink flowers, 1/2\", 5 toothed petals speckled with white dots",
+      "Leaves": "Opposite, narrow, grass-like",
+      "Habitat": "Roadsides, meadows, open forests",
+      "ID Hints": "Tiny hot-pink flowers with white freckles at the top of thin, wiry stems.",
+      "Did you know?": "Introduced from Europe and named after Deptford, now part of London, where it once grew abundantly."
+    }
+  },
+  {
+    "name": "James Starwort",
+    "scientific_name": "Pseudostellaria jamesiana",
+    "photo_captions": [
+      "James Starwort"
+    ],
+    "fields": {
+      "Bloom": "Early May to late June",
+      "family": "Caryophyllaceae (Pink)",
+      "General": "Sprawling or leaning on other plants, 8-24\" tall, sticky-hairy above",
+      "Flowers/Fruit": "White, 1/2\" wide, 5 petals with a shallow notch at the tip",
+      "Leaves": "Opposite, lance-shaped, 1-4\"",
+      "Habitat": "Moist shady forests, thickets, aspen groves; foothills to subalpine",
+      "ID Hints": "White starry flowers on weak, square stems in shady places. The petals have only a shallow notch, unlike mouse-ear chickweed.",
+      "Did you know?": "Also called tuber starwort for the small tubers on its roots."
+    }
+  },
+  {
+    "name": "Bouncing Bet",
+    "scientific_name": "Saponaria officinalis",
+    "photo_captions": [
+      "Common Soapwort",
+      "Bouncing Bet (noxious)"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to mid-September",
+      "family": "Caryophyllaceae (Pink)",
+      "General": "Erect, 1-3' tall, in patches",
+      "Flowers/Fruit": "Pale pink to white, 1\" wide, 5 petals, fragrant, in clusters",
+      "Leaves": "Opposite, oval to lance-shaped, 3-veined",
+      "Habitat": "Roadsides, ditches, old homesites",
+      "ID Hints": "Clusters of pale pink flowers with long tubes and slightly notched petals, often lining roads.",
+      "Did you know?": "Also called common soapwort; a European garden plant whose crushed leaves make a soapy lather. It spreads aggressively by roots and is treated as a weed."
+    }
+  },
+  {
+    "name": "Moss Campion",
+    "scientific_name": "Silene acaulis",
+    "photo_captions": [
+      "Moss Campion"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to late August",
+      "family": "Caryophyllaceae (Pink)",
+      "General": "Dense, moss-like cushion, 1-2\" tall",
+      "Flowers/Fruit": "Pink, 1/3-1/2\" wide, 5 petals, nearly stemless on the cushion",
+      "Leaves": "Tiny, narrow, packed tightly",
+      "Habitat": "Alpine tundra, fellfields, rocky ridges",
+      "ID Hints": "A bright green cushion covered in pink flowers. Alpine phlox and alpine forget-me-not form cushions too, but with white or blue flowers.",
+      "Did you know?": "A cushion may take 10 years to flower for the first time. The south side of a cushion often blooms first, where it is warmest."
+    }
+  },
+  {
+    "name": "White Campion",
+    "scientific_name": "Silene latifolia",
+    "photo_captions": [
+      "White Campion"
+    ],
+    "fields": {
+      "Bloom": "Late May to early September",
+      "family": "Caryophyllaceae (Pink)",
+      "General": "Erect, branched, 1-3' tall, hairy and sticky",
+      "Flowers/Fruit": "White, 1\" wide, 5 deeply notched petals, opening in the evening; female flowers have a swollen, striped tube",
+      "Leaves": "Opposite, oval to lance-shaped, hairy",
+      "Habitat": "Roadsides, fields, disturbed ground",
+      "ID Hints": "White flowers with deeply notched petals and an inflated, striped tube behind them. Mouse-ear chickweed is much smaller.",
+      "Did you know?": "Male and female flowers are on separate plants. The flowers are fragrant at night and are pollinated by moths."
+    }
+  },
+  {
+    "name": "Media Sandspurry",
+    "scientific_name": "Spergularia media",
+    "photo_captions": [
+      "Media Sandspurry"
+    ],
+    "fields": {
+      "Bloom": "Late April to late August",
+      "family": "Caryophyllaceae (Pink)",
+      "General": "Low, sprawling, 2-12\" long",
+      "Flowers/Fruit": "Pink to white, 1/3\", 5 petals",
+      "Leaves": "Opposite, fleshy, narrow, with papery bracts at the joints",
+      "Habitat": "Salty or alkaline soil, ditches, pond edges, roadsides",
+      "ID Hints": "A small sprawling plant with fleshy, needle-like leaves and pale pink flowers, on salty ground.",
+      "Did you know?": "Also called greater sea-spurry; it grows naturally on salt marshes and has spread along salted roads."
+    }
+  },
+  {
+    "name": "King's Crown",
+    "scientific_name": "Rhodiola integrifolia",
+    "photo_captions": [
+      "Red Stonecrop, King's Crown",
+      "Red Stonecrop or King's Crown"
+    ],
+    "fields": {
+      "Bloom": "Late June to early August",
+      "family": "Crassulaceae (Stonecrop)",
+      "General": "Erect, fleshy, 2-12\" tall, in clumps",
+      "Flowers/Fruit": "Dark red to maroon flowers in a flat-topped cluster",
+      "Leaves": "Alternate, fleshy, oval, crowded along the stem",
+      "Habitat": "Moist rocky slopes, tundra, subalpine meadows",
+      "ID Hints": "Flat-topped heads of dark red flowers on fleshy stems. Queen's crown has pink flowers in an elongated cluster.",
+      "Did you know?": "Also called western roseroot; the root smells of roses when cut. Male and female flowers are usually on separate plants."
+    }
+  },
+  {
+    "name": "Queen's Crown",
+    "scientific_name": "Rhodiola rhodantha",
+    "photo_captions": [
+      "Rose Crown, Queen's Crown",
+      "Queen's Crown",
+      "Rose Crown"
+    ],
+    "fields": {
+      "Bloom": "Mid-July to mid-August",
+      "family": "Crassulaceae (Stonecrop)",
+      "General": "Erect, fleshy, 4-16\" tall, in clumps",
+      "Flowers/Fruit": "Pink flowers in an elongated, rounded cluster",
+      "Leaves": "Alternate, fleshy, narrow, crowded along the stem",
+      "Habitat": "Wet meadows, streambanks, seeps; subalpine and alpine",
+      "ID Hints": "Pink, fleshy-stemmed plants in wet places. King's crown has dark red, flat-topped clusters and grows in drier, rockier spots.",
+      "Did you know?": "Also called rose crown; it often grows in the wettest parts of alpine meadows."
+    }
+  },
+  {
+    "name": "Pipsissewa",
+    "scientific_name": "Chimaphila umbellata",
+    "photo_captions": [
+      "Pipsissewa",
+      "Pipsissewa plant"
+    ],
+    "fields": {
+      "Bloom": "Mid-July to mid-August",
+      "family": "Ericaceae (Heath)",
+      "General": "Low, evergreen, 4-10\" tall",
+      "Flowers/Fruit": "Pink to white, waxy, nodding, 1/2\", in small clusters; fat green center",
+      "Leaves": "Whorled, leathery, glossy dark green, toothed",
+      "Habitat": "Shady conifer forests; montane",
+      "ID Hints": "Shiny, toothed evergreen leaves in whorls, topped with little waxy pink flowers.",
+      "Did you know?": "Also called prince's pine. The leaves were used in root beer and in traditional medicine."
+    }
+  },
+  {
+    "name": "Mountain Laurel",
+    "scientific_name": "Kalmia microphylla",
+    "photo_captions": [
+      "Mountain Laurel"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to late July",
+      "family": "Ericaceae (Heath)",
+      "General": "Low evergreen shrub, 4-12\" tall",
+      "Flowers/Fruit": "Pink, saucer-shaped, 1/2\", 5 lobes; stamens tucked into pockets in the petals",
+      "Leaves": "Opposite, small, leathery, edges rolled under, pale beneath",
+      "Habitat": "Bogs, wet meadows, lake shores; subalpine",
+      "ID Hints": "Bright pink saucers on a tiny shrub in boggy ground.",
+      "Did you know?": "Also called western bog laurel. Each stamen is bent back like a spring; when a bee lands it flings pollen onto the bee. The plant is poisonous."
+    }
+  },
+  {
+    "name": "Wood Nymph",
+    "scientific_name": "Moneses uniflora",
+    "photo_captions": [
+      "Wood Nymph"
+    ],
+    "fields": {
+      "Bloom": "Early July to mid-August",
+      "family": "Ericaceae (Heath)",
+      "General": "Tiny, 2-5\" tall",
+      "Flowers/Fruit": "Single nodding white flower, 1/2-3/4\" wide, 5 waxy petals, fragrant; prominent green style",
+      "Leaves": "Basal, small, round, toothed",
+      "Habitat": "Moist, mossy conifer forests; montane and subalpine",
+      "ID Hints": "A single, star-like white flower facing the ground on a short stalk. You often have to kneel to see it.",
+      "Did you know?": "Also called one-flowered wintergreen or single delight."
+    }
+  },
+  {
+    "name": "One-sided Wintergreen",
+    "scientific_name": "Orthilia secunda",
+    "photo_captions": [
+      "One-sided Wintergreen",
+      "One-sided wintergreen"
+    ],
+    "fields": {
+      "Bloom": "Early July to early September",
+      "family": "Ericaceae (Heath)",
+      "General": "Low, evergreen, 2-8\" tall",
+      "Flowers/Fruit": "Small greenish-white bells, 1/4\", all hanging from one side of an arching stalk; straight style sticks out",
+      "Leaves": "Basal and lower stem, oval, finely toothed, glossy",
+      "Habitat": "Shady conifer and aspen forests; montane and subalpine",
+      "ID Hints": "All the little bells hang from one side of a curved stalk. Other wintergreens have flowers all around the stalk.",
+      "Did you know?": "Wintergreens get part of their food from soil fungi, helping them grow in deep shade."
+    }
+  },
+  {
+    "name": "Woodland Pinedrops",
+    "scientific_name": "Pterospora andromedea",
+    "photo_captions": [
+      "Woodland Pinedrops",
+      "pinedrops, last year's and this"
+    ],
+    "fields": {
+      "Bloom": "Early May to late September",
+      "family": "Ericaceae (Heath)",
+      "General": "Erect, unbranched, sticky, red-brown stalk, 1-3' tall; no green parts",
+      "Flowers/Fruit": "Many small cream to reddish urn-shaped flowers hanging along the stalk",
+      "Leaves": "Only small brown scales near the base",
+      "Habitat": "Ponderosa pine and mixed conifer forests; foothills and montane",
+      "ID Hints": "Tall, sticky, reddish stalks with no green leaves, under pines. Old dry stalks stand for a year or more.",
+      "Did you know?": "It has no chlorophyll and gets all its food from fungi connected to the roots of nearby pines."
+    }
+  },
+  {
+    "name": "Pink Pyrola",
+    "scientific_name": "Pyrola asarifolia",
+    "photo_captions": [
+      "Pink Pyrola"
+    ],
+    "fields": {
+      "Bloom": "Late June to mid-August",
+      "family": "Ericaceae (Heath)",
+      "General": "Erect, 6-16\" tall, evergreen",
+      "Flowers/Fruit": "Pink to rose nodding bells, 1/2\", along the stalk; long, curved style",
+      "Leaves": "Basal, round to heart-shaped, leathery, glossy",
+      "Habitat": "Moist shady forests, streamsides; montane and subalpine",
+      "ID Hints": "Pink nodding flowers above a rosette of shiny, round leaves, in moist shade.",
+      "Did you know?": "Also called bog wintergreen. Pyrola means \"little pear,\" for the shape of the leaves."
+    }
+  },
+  {
+    "name": "Green-flowered Wintergreen",
+    "scientific_name": "Pyrola chlorantha",
+    "photo_captions": [
+      "Green-flowered Wintergreen",
+      "Green-flowered Wintergreen plant"
+    ],
+    "fields": {
+      "Bloom": "Late June to early August",
+      "family": "Ericaceae (Heath)",
+      "General": "Erect, 4-10\" tall, evergreen",
+      "Flowers/Fruit": "Greenish-white nodding bells, 1/3\", along the stalk; curved style",
+      "Leaves": "Basal, small, round, leathery, often shorter than their stalks",
+      "Habitat": "Dry to moist conifer forests; montane and subalpine",
+      "ID Hints": "Like pink pyrola, but the flowers are pale green-white and the leaves are smaller.",
+      "Did you know?": "Some plants have few or no leaves, relying on fungi for food."
+    }
+  },
+  {
+    "name": "Lesser Wintergreen",
+    "scientific_name": "Pyrola minor",
+    "photo_captions": [
+      "Lesser Wintergreen"
+    ],
+    "fields": {
+      "Bloom": "Late June to early August",
+      "family": "Ericaceae (Heath)",
+      "General": "Small, 2-8\" tall, evergreen",
+      "Flowers/Fruit": "White to pale pink, round, 1/4\", along the stalk; short straight style hidden inside the flower",
+      "Leaves": "Basal, round to oval, thin",
+      "Habitat": "Moist, mossy forests; subalpine",
+      "ID Hints": "The smallest wintergreen, with globe-shaped flowers whose style does not stick out.",
+      "Did you know?": "Found around the Northern Hemisphere in cool forests."
+    }
+  },
+  {
+    "name": "Snow-on-the-mountain",
+    "scientific_name": "Euphorbia marginata",
+    "photo_captions": [],
+    "fields": {
+      "Bloom": "Late June to early September",
+      "family": "Euphorbiaceae (Spurge)",
+      "General": "Erect, branched, 1-3' tall, milky sap",
+      "Flowers/Fruit": "Tiny flowers surrounded by showy white-edged bracts at the top of the plant",
+      "Leaves": "Alternate, oval, gray-green; upper leaves edged in white",
+      "Habitat": "Prairies, roadsides, disturbed ground; plains",
+      "ID Hints": "Leaves at the top of the plant are broadly edged in white, like snow on a peak.",
+      "Did you know?": "A native annual of the plains, also grown in gardens. The milky sap irritates skin and eyes."
+    }
+  },
+  {
+    "name": "Myrtle Spurge",
+    "scientific_name": "Euphorbia myrsinites",
+    "photo_captions": [
+      "Myrtle Spurge"
+    ],
+    "fields": {
+      "Bloom": "Mid-March to mid-September",
+      "family": "Euphorbiaceae (Spurge)",
+      "General": "Low, sprawling stems, 6-12\" long, milky sap",
+      "Flowers/Fruit": "Tiny flowers in chartreuse-yellow, cup-like bracts at the stem tips",
+      "Leaves": "Fleshy, blue-gray, crowded in a spiral around the stem",
+      "Habitat": "Rocky slopes, old gardens, foothills near houses",
+      "ID Hints": "Thick, blue-gray stems lined with fleshy leaves and topped with bright yellow-green flowers in spring.",
+      "Did you know?": "Also called donkey tail; a Colorado List A noxious weed that must be eradicated. Wear gloves: the sap causes skin blisters and can damage eyes."
+    }
+  }
+]

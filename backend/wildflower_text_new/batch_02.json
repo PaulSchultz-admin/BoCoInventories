@@ -1,0 +1,364 @@
+[
+  {
+    "name": "Tall False Dandelion",
+    "scientific_name": "Agoseris glauca",
+    "photo_captions": [
+      "Tall false dandelion Agoseris glauca"
+    ],
+    "fields": {
+      "Bloom": "Early April to late August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 4-24\" tall, leafless stalk, milky sap",
+      "Flowers/Fruit": "Single pale yellow head, 1-1 1/2\" wide, all ray flowers; fluffy white seedhead",
+      "Leaves": "Basal, narrow, lance-shaped, smooth or with a few teeth, often bluish",
+      "Habitat": "Meadows, grasslands, open forests; foothills to subalpine",
+      "ID Hints": "Like a tall, pale dandelion, but the leaves are narrow and mostly smooth-edged rather than deeply toothed. Orange agoseris has coppery-orange flowers.",
+      "Did you know?": "A native relative of the common dandelion; the young leaves were eaten as greens by several Native American peoples."
+    }
+  },
+  {
+    "name": "Pearly Everlasting",
+    "scientific_name": "Anaphalis margaritacea",
+    "photo_captions": [
+      "Pearly Everlasting"
+    ],
+    "fields": {
+      "Bloom": "Early July to mid-September",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 1-3' tall, white-woolly stems, in patches",
+      "Flowers/Fruit": "Flat-topped clusters of small heads, 1/4\"; papery pearly-white bracts around a yellow center",
+      "Leaves": "Alternate, narrow, lance-shaped, green above, white-woolly beneath",
+      "Habitat": "Forest openings, burns, roadsides; montane and subalpine",
+      "ID Hints": "Clusters of papery white \"buttons\" with yellow centers on woolly gray-green plants. Pussytoes are much shorter and grow in low mats.",
+      "Did you know?": "The papery bracts keep their shape when dried, which is why it is called \"everlasting\" and is used in dried arrangements."
+    }
+  },
+  {
+    "name": "Howell's Pussytoes",
+    "scientific_name": "Antennaria howellii",
+    "photo_captions": [
+      "Howell's Pussytoes"
+    ],
+    "fields": {
+      "Bloom": "Early March to mid-June",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Mat-forming with runners; flower stems 4-16\" tall",
+      "Flowers/Fruit": "Fuzzy white heads in small clusters at the stem tip",
+      "Leaves": "Basal, spoon-shaped, about 1\" long, green or grayish above, woolly beneath",
+      "Habitat": "Open forests, meadows; foothills and montane",
+      "ID Hints": "Taller than most pussytoes, with fuzzy white heads and leaves that are greener on top than underneath.",
+      "Did you know?": "Most populations are entirely female and produce seed without pollination."
+    }
+  },
+  {
+    "name": "Small-leaf Pussytoes",
+    "scientific_name": "Antennaria parvifolia",
+    "photo_captions": [
+      "Small-leaf Pussytoes"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to late August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Low gray mats spreading by runners; flower stems 1-4\" tall",
+      "Flowers/Fruit": "Fuzzy white heads, about 1/2\" wide, in small clusters",
+      "Leaves": "Basal, small, spoon-shaped, under 1\", silvery-woolly on both sides",
+      "Habitat": "Dry grasslands, open slopes, ponderosa forests; plains to montane",
+      "ID Hints": "Silvery mats of tiny woolly leaves with short stems of fuzzy white heads. Pink pussytoes has pink-tinged heads.",
+      "Did you know?": "Male and female flowers grow on separate plants. The soft clustered heads look like a cat's paw, which gives pussytoes their name."
+    }
+  },
+  {
+    "name": "Pink Pussytoes",
+    "scientific_name": "Antennaria rosea",
+    "photo_captions": [
+      "Pink Pussytoes"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to mid-July",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Low mats with runners; flower stems 2-12\" tall",
+      "Flowers/Fruit": "Fuzzy heads in tight clusters, bracts pink, rose or sometimes white",
+      "Leaves": "Basal, spoon-shaped, under 1\", grayish-woolly",
+      "Habitat": "Meadows, open forests, dry slopes; foothills to subalpine",
+      "ID Hints": "Pussytoes with pink-tinged heads. The color varies, so look closely at the papery bracts around each head.",
+      "Did you know?": "Like many pussytoes, it usually reproduces without pollination, so whole patches can be genetically identical."
+    }
+  },
+  {
+    "name": "Heartleaf Arnica",
+    "scientific_name": "Arnica cordifolia",
+    "photo_captions": [
+      "Heartleaf Arnica",
+      "Heart-leaf Arnica"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to early August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 6-20\" tall, often in patches",
+      "Flowers/Fruit": "1-3 bright yellow daisy heads, 2-3\" wide",
+      "Leaves": "Opposite, heart-shaped, toothed; basal leaves on long stalks",
+      "Habitat": "Shady forests, aspen groves; montane and subalpine",
+      "ID Hints": "Heart-shaped leaves in opposite pairs on a stem topped by large yellow daisies, usually in shade. Foothills arnica grows in open grassland and has narrow leaves.",
+      "Did you know?": "It often carpets the floor of lodgepole pine forests, spreading by underground stems. Many patches rarely flower."
+    }
+  },
+  {
+    "name": "Mountain Thistle",
+    "scientific_name": "Cirsium scopulorum",
+    "photo_captions": [
+      "Mountain Thistle"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to early September",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, stout, 1-3' tall, top often nodding",
+      "Flowers/Fruit": "Creamy-white to pale purple heads, crowded and nodding, wrapped in long cobwebby hairs",
+      "Leaves": "Alternate, deeply lobed, very spiny",
+      "Habitat": "Alpine tundra, talus, subalpine slopes",
+      "ID Hints": "A thick, woolly, nodding thistle high in the mountains. Most other native thistles grow lower and have upright heads.",
+      "Did you know?": "A native thistle of the high peaks; bumblebees and butterflies visit its flowers."
+    }
+  },
+  {
+    "name": "Cutleaf Daisy",
+    "scientific_name": "Erigeron compositus",
+    "photo_captions": [
+      "Cutleaf Daisy"
+    ],
+    "fields": {
+      "Bloom": "Late April to late July",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Low tufts, 2-6\" tall",
+      "Flowers/Fruit": "Single heads, 1/2-1\" wide, white, pink or lavender rays (sometimes none) around a yellow center",
+      "Leaves": "Mostly basal, fan-shaped, divided 2-3 times into narrow lobes, glandular-hairy",
+      "Habitat": "Rocky slopes, gravelly soil; foothills to alpine",
+      "ID Hints": "A small daisy whose basal leaves are divided into narrow, finger-like lobes. Featherleaf fleabane has leaves divided like a feather.",
+      "Did you know?": "One of the most widespread fleabanes in western North America, growing from desert foothills to the tundra."
+    }
+  },
+  {
+    "name": "Tall Fleabane",
+    "scientific_name": "Erigeron elatior",
+    "photo_captions": [
+      "Tall Fleabane"
+    ],
+    "fields": {
+      "Bloom": "Early July to mid-August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 8-20\" tall, leafy",
+      "Flowers/Fruit": "1-few heads, 1-1 1/2\" wide, many narrow pink to purple rays; bracts covered in woolly reddish hairs",
+      "Leaves": "Alternate, lance-shaped, clasping, hairy",
+      "Habitat": "Moist meadows, aspen and spruce-fir forests; subalpine",
+      "ID Hints": "Look under the flower head for shaggy, woolly bracts. Aspen daisy has smooth bracts.",
+      "Did you know?": "Fleabanes were once dried and hung in houses in the belief that they drove away fleas."
+    }
+  },
+  {
+    "name": "Subalpine Daisy",
+    "scientific_name": "Erigeron glacialis",
+    "photo_captions": [
+      "Subalpine Daisy"
+    ],
+    "fields": {
+      "Bloom": "Early July to late August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 8-24\" tall",
+      "Flowers/Fruit": "Heads 1-2\" wide, many narrow lavender to pink rays around a yellow center; bracts sticky",
+      "Leaves": "Alternate, lance-shaped, smooth; basal leaves larger",
+      "Habitat": "Moist meadows, streambanks, open forests; subalpine and alpine",
+      "ID Hints": "Large lavender daisies in high meadows, with sticky (not woolly) bracts. Aspen daisy grows lower and has more leaves along the stem.",
+      "Did you know?": "Fleabanes can be told from asters by their many, very narrow rays and bracts of nearly equal length."
+    }
+  },
+  {
+    "name": "Featherleaf Fleabane",
+    "scientific_name": "Erigeron pinnatisectus",
+    "photo_captions": [
+      "Featherleaf Fleabane"
+    ],
+    "fields": {
+      "Bloom": "Late June to mid-August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Low tufts, 2-6\" tall",
+      "Flowers/Fruit": "Single heads, about 1\" wide, lavender to purple rays around a yellow center",
+      "Leaves": "Basal, divided like a feather into narrow segments",
+      "Habitat": "Alpine tundra, rocky subalpine slopes",
+      "ID Hints": "A low purple daisy with feather-like leaves. Cutleaf daisy has fan-shaped leaves split into finger-like lobes.",
+      "Did you know?": "A plant of the southern Rocky Mountains, found mainly in Colorado and New Mexico."
+    }
+  },
+  {
+    "name": "Aspen Daisy",
+    "scientific_name": "Erigeron speciosus",
+    "photo_captions": [
+      "Aspen Fleabane",
+      "Aspen Daisy"
+    ],
+    "fields": {
+      "Bloom": "Early June to mid-August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, leafy, 1-3' tall, in clumps",
+      "Flowers/Fruit": "Several heads, 1-2\" wide, many narrow lavender to blue rays around a yellow center",
+      "Leaves": "Alternate, lance-shaped, smooth, with 3 faint veins, all along the stem",
+      "Habitat": "Aspen groves, meadows, forest openings; foothills to subalpine",
+      "ID Hints": "Leafy stems with many lavender daisies. Asters bloom later and have broader rays and overlapping bracts in several rows.",
+      "Did you know?": "Also called showy fleabane; it is one of the most common summer daisies in mountain meadows."
+    }
+  },
+  {
+    "name": "Curly-cup Gumweed",
+    "scientific_name": "Grindelia squarrosa",
+    "photo_captions": [
+      "Curly-cup Gumweed"
+    ],
+    "fields": {
+      "Bloom": "Late May to late September",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, branched, 1-3' tall",
+      "Flowers/Fruit": "Yellow daisy heads, 1\" wide; bracts sticky with tips curled back",
+      "Leaves": "Alternate, oblong, toothed, clasping, gland-dotted",
+      "Habitat": "Roadsides, overgrazed pastures, dry grasslands; plains and foothills",
+      "ID Hints": "Touch the flower heads: they are covered in sticky white resin, and the bract tips curl outward.",
+      "Did you know?": "The sticky resin protects the buds. The plant was used medicinally for coughs and poison ivy rashes, and it increases where land is overgrazed."
+    }
+  },
+  {
+    "name": "Subalpine Gumweed",
+    "scientific_name": "Grindelia subalpina",
+    "photo_captions": [
+      "Subalpine Gumweed"
+    ],
+    "fields": {
+      "Bloom": "Late May to mid-October",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect to sprawling, 8-24\" tall",
+      "Flowers/Fruit": "Yellow daisy heads, 1-1 1/2\" wide, sticky bracts with tips straight or slightly spreading",
+      "Leaves": "Alternate, lance-shaped, toothed, gland-dotted",
+      "Habitat": "Open slopes, roadsides, meadows; foothills to subalpine",
+      "ID Hints": "Like curly-cup gumweed, but the bract tips do not curl back as strongly, and it grows higher in the mountains.",
+      "Did you know?": "Found mainly along the Front Range of Colorado and Wyoming."
+    }
+  },
+  {
+    "name": "Snakeweed",
+    "scientific_name": "Gutierrezia sarothrae",
+    "photo_captions": [
+      "Snakeweed"
+    ],
+    "fields": {
+      "Bloom": "Late March to early October",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Rounded, bushy, woody at the base, 6-24\" tall",
+      "Flowers/Fruit": "Many tiny yellow heads, 1/8-1/4\", in flat-topped clusters",
+      "Leaves": "Alternate, thread-like, 1-2\" long, sticky",
+      "Habitat": "Dry grasslands, overgrazed range; plains and foothills",
+      "ID Hints": "A rounded mound covered with tiny yellow flower heads in late summer. Rabbitbrush is larger, with longer, tubular flower heads.",
+      "Did you know?": "Also called broom snakeweed. It is toxic to livestock and spreads where grasslands are overgrazed."
+    }
+  },
+  {
+    "name": "Mountain Sunflower",
+    "scientific_name": "Helianthella quinquenervis",
+    "photo_captions": [
+      "Mountain Sunflower"
+    ],
+    "fields": {
+      "Bloom": "Late June to early August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 1-4' tall",
+      "Flowers/Fruit": "Large nodding heads, 2-4\" wide, pale yellow rays around a yellow-brown center",
+      "Leaves": "Mostly opposite, lance-shaped, 5 prominent veins",
+      "Habitat": "Moist meadows, aspen groves; montane and subalpine",
+      "ID Hints": "Big pale-yellow sunflowers that face sideways or nod, with 5-veined leaves.",
+      "Did you know?": "Also called aspen sunflower or five-nerve helianthella. Ants tend its flower buds for nectar and defend them from seed-eating insects."
+    }
+  },
+  {
+    "name": "Common Sunflower",
+    "scientific_name": "Helianthus annuus",
+    "photo_captions": [
+      "Common Sunflower"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to late September",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, coarse, branched, 2-8' tall, rough-hairy",
+      "Flowers/Fruit": "Heads 3-5\" wide, bright yellow rays around a dark brown center",
+      "Leaves": "Alternate, broadly heart-shaped, toothed, rough like sandpaper",
+      "Habitat": "Roadsides, fields, disturbed ground; plains",
+      "ID Hints": "Tall, branched plants with many yellow heads and rough, heart-shaped leaves. Prairie sunflower is smaller and has narrower leaves.",
+      "Did you know?": "The wild ancestor of the cultivated sunflower. It is native to the plains and was domesticated by Native Americans thousands of years ago."
+    }
+  },
+  {
+    "name": "Golden Aster",
+    "scientific_name": "Heterotheca villosa",
+    "photo_captions": [
+      "Golden Aster",
+      "Hairy Goldenaster"
+    ],
+    "fields": {
+      "Bloom": "Late May to mid-September",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Bushy, 6-20\" tall, grayish-hairy",
+      "Flowers/Fruit": "Many yellow daisy heads, about 1\" wide",
+      "Leaves": "Alternate, oblong, grayish with dense hairs",
+      "Habitat": "Dry slopes, rocky soil, roadsides; plains to montane",
+      "ID Hints": "A gray, hairy, bushy plant covered in small yellow daisies over a long season.",
+      "Did you know?": "One of the most common late-season wildflowers on the Front Range, still blooming after most others have faded."
+    }
+  },
+  {
+    "name": "Fineleaf Hymenopappus",
+    "scientific_name": "Hymenopappus filifolius",
+    "photo_captions": [
+      "Fineleaf Hymenopappus",
+      "Fine-leaf Hymenopappus"
+    ],
+    "fields": {
+      "Bloom": "Early February to early August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 8-24\" tall, from a woolly base",
+      "Flowers/Fruit": "Small yellow button-like heads, no rays, on long stalks",
+      "Leaves": "Mostly basal, divided into thread-like segments, often woolly",
+      "Habitat": "Dry grasslands, sandy and rocky soil; plains and foothills",
+      "ID Hints": "Yellow rayless button heads held above a tuft of finely divided, thread-like leaves.",
+      "Did you know?": "Also called fineleaf woollywhite. Its roots were chewed by some Native American peoples for toothache."
+    }
+  },
+  {
+    "name": "Alpine Sunflower",
+    "scientific_name": "Hymenoxys grandiflora",
+    "photo_captions": [
+      "Alpine Sunflower"
+    ],
+    "fields": {
+      "Bloom": "Early June to early August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Low, stout, 2-12\" tall, woolly",
+      "Flowers/Fruit": "Single huge yellow heads, 3-4\" wide, facing east",
+      "Leaves": "Mostly basal, divided into narrow woolly segments",
+      "Habitat": "Alpine tundra, rocky alpine slopes",
+      "ID Hints": "An enormous yellow flower on a short, woolly plant on the tundra.",
+      "Did you know?": "Also called old-man-of-the-mountain. It grows for several years as a rosette, flowers once, and dies. The heads tend to face east, toward the morning sun."
+    }
+  },
+  {
+    "name": "Wavyleaf Dandelion",
+    "scientific_name": "Nothocalais cuspidata",
+    "photo_captions": [
+      "Wavy-leaf Dandelion",
+      "Wavyleaf Dandelion"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to late May",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 4-12\" tall, leafless stalk, milky sap",
+      "Flowers/Fruit": "Single pale yellow head, 1-2\" wide, all ray flowers; fluffy seedhead",
+      "Leaves": "Basal, long, narrow, grass-like, with wavy, white-hairy edges",
+      "Habitat": "Prairies and grasslands; plains and foothills",
+      "ID Hints": "A dandelion-like flower above long, narrow leaves with wavy, hairy margins. The common dandelion has deeply toothed leaves.",
+      "Did you know?": "Also called prairie false dandelion. It is native and blooms early, a sign of healthy, undisturbed prairie."
+    }
+  }
+]

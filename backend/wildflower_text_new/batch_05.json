@@ -1,0 +1,433 @@
+[
+  {
+    "name": "Nodding Onion",
+    "scientific_name": "Allium cernuum",
+    "photo_captions": [
+      "Wild Onion",
+      "Nodding Onion"
+    ],
+    "fields": {
+      "Bloom": "Late June to late August",
+      "family": "Amaryllidaceae (Onion)",
+      "General": "Erect, 8-20\" tall, from a bulb; smells of onion",
+      "Flowers/Fruit": "Pink to white bell-shaped flowers, 1/4\", in a drooping umbel; stalk bent like a shepherd's crook",
+      "Leaves": "Basal, grass-like, flat, soft",
+      "Habitat": "Meadows, open forests, rocky slopes; foothills to subalpine",
+      "ID Hints": "The flower cluster hangs from a sharply bent stalk. Geyer's onion holds its cluster upright. Death camas looks similar before it blooms but has no onion smell.",
+      "Did you know?": "The bulbs are edible and were widely eaten by Native American peoples, but always crush a leaf and smell it first: death camas grows in the same places."
+    }
+  },
+  {
+    "name": "Geyer's Onion",
+    "scientific_name": "Allium geyeri",
+    "photo_captions": [
+      "Geyer's Onion"
+    ],
+    "fields": {
+      "Bloom": "Late May to early August",
+      "family": "Amaryllidaceae (Onion)",
+      "General": "Erect, 6-20\" tall, from a bulb; smells of onion",
+      "Flowers/Fruit": "Pink to white, 1/4\", in an upright umbel; some plants carry small bulblets in place of flowers",
+      "Leaves": "Basal, grass-like, usually 3 per plant",
+      "Habitat": "Moist meadows, streambanks; montane and subalpine",
+      "ID Hints": "An upright pink onion of wet meadows. Nodding onion's cluster hangs from a bent stalk.",
+      "Did you know?": "Named for Charles Geyer, a German botanist who collected plants in the Rocky Mountains in the 1840s."
+    }
+  },
+  {
+    "name": "Mountain Parsley",
+    "scientific_name": "Cymopterus lemmonii",
+    "photo_captions": [
+      "Mountain Parsley"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-July",
+      "family": "Apiaceae (Parsley)",
+      "General": "Erect, 6-24\" tall",
+      "Flowers/Fruit": "Tiny yellow flowers in flat-topped compound umbels, 1-2\" wide",
+      "Leaves": "Mostly basal, pinnately divided into toothed or lobed leaflets",
+      "Habitat": "Open forests, meadows, rocky slopes; montane to alpine",
+      "ID Hints": "A yellow-flowered parsley of mountain forests. Whiskbroom parsley blooms earlier, lower down, with leaves cut into thread-like segments.",
+      "Did you know?": "Long known as Pseudocymopterus montanus, a name still used in many Colorado guides."
+    }
+  },
+  {
+    "name": "Whiskbroom Parsley",
+    "scientific_name": "Harbouria trachypleura",
+    "photo_captions": [
+      "Whiskbroom Parsley"
+    ],
+    "fields": {
+      "Bloom": "Late April to early August",
+      "family": "Apiaceae (Parsley)",
+      "General": "Erect clumps, 8-20\" tall",
+      "Flowers/Fruit": "Tiny bright yellow flowers in compound umbels, 1-2\" wide",
+      "Leaves": "Mostly basal, finely divided into thread-like segments",
+      "Habitat": "Rocky foothill slopes, ponderosa forests, grasslands",
+      "ID Hints": "Lacy, thread-like leaves under yellow umbels in spring foothills. Mountain parsley has broader, toothed leaflets.",
+      "Did you know?": "The only species in its genus, found mainly along the Front Range of Colorado and Wyoming. It is named for J. P. Harbour, who collected plants in Colorado in 1862."
+    }
+  },
+  {
+    "name": "Cow Parsnip",
+    "scientific_name": "Heracleum maximum",
+    "photo_captions": [
+      "Cow Parsnip"
+    ],
+    "fields": {
+      "Bloom": "Early May to late August",
+      "family": "Apiaceae (Parsley)",
+      "General": "Erect, stout, hollow-stemmed, 3-8' tall",
+      "Flowers/Fruit": "White flowers in huge flat umbels, 6-12\" wide",
+      "Leaves": "Very large, divided into 3 maple-like, toothed leaflets; stalks with swollen sheaths",
+      "Habitat": "Streambanks, moist meadows, aspen groves; foothills to subalpine",
+      "ID Hints": "The biggest white umbels in the mountains, above enormous maple-like leaves. Water hemlock, which is deadly, has narrow, toothed leaflets.",
+      "Did you know?": "The sap can make skin blister in sunlight. Bears and elk eat the young stems."
+    }
+  },
+  {
+    "name": "Dwarf Sweet Cicely",
+    "scientific_name": "Osmorhiza depauperata",
+    "photo_captions": [
+      "Dwarf Cicely (Parsley)",
+      "Dwarf Sweet Cicely"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-August",
+      "family": "Apiaceae (Parsley)",
+      "General": "Slender, 8-24\" tall",
+      "Flowers/Fruit": "Tiny white flowers in sparse, open umbels; fruit long and club-shaped, about 1/2\"",
+      "Leaves": "Divided twice into 3s, leaflets toothed",
+      "Habitat": "Shady forests, aspen groves; montane and subalpine",
+      "ID Hints": "An airy, inconspicuous plant of shady woods. Look for the long, narrow seeds splayed out on thin stalks.",
+      "Did you know?": "Also called blunt-fruited sweet cicely. The bristly fruits hook onto fur and clothing to spread."
+    }
+  },
+  {
+    "name": "Spreading Dogbane",
+    "scientific_name": "Apocynum androsaemifolium",
+    "photo_captions": [
+      "Spreading Dogbane"
+    ],
+    "fields": {
+      "Bloom": "Early June to mid-August",
+      "family": "Apocynaceae (Dogbane)",
+      "General": "Bushy, branched, 8-20\" tall, milky sap",
+      "Flowers/Fruit": "Pink bells, 1/4-1/2\", striped inside with deeper pink, fragrant; long, paired, slender pods",
+      "Leaves": "Opposite, oval, drooping, often reddish stems",
+      "Habitat": "Open forests, rocky slopes, roadsides; foothills and montane",
+      "ID Hints": "Small pink bells with candy-cane stripes inside, on a bushy plant whose leaves hang down.",
+      "Did you know?": "Poisonous to livestock, as the name says. Its relative Indian hemp was used for strong cordage."
+    }
+  },
+  {
+    "name": "Swamp Milkweed",
+    "scientific_name": "Asclepias incarnata",
+    "photo_captions": [
+      "Swamp Milkweed"
+    ],
+    "fields": {
+      "Bloom": "Early July to late August",
+      "family": "Asclepiadaceae (Milkweed)",
+      "General": "Erect, branched, 2-4' tall, milky sap",
+      "Flowers/Fruit": "Rose-pink flowers, 1/4\", in flat-topped clusters; slender upright pods",
+      "Leaves": "Opposite, narrow, lance-shaped, smooth",
+      "Habitat": "Wet meadows, ditches, pond and stream edges; plains",
+      "ID Hints": "A tall pink milkweed with narrow leaves, growing in wet places. Showy milkweed has broad, fuzzy leaves and larger, star-shaped flowers.",
+      "Did you know?": "A host plant for monarch caterpillars, and one of the best milkweeds for gardens."
+    }
+  },
+  {
+    "name": "Plains Milkweed",
+    "scientific_name": "Asclepias pumila",
+    "photo_captions": [
+      "Plains Milkweed"
+    ],
+    "fields": {
+      "Bloom": "Late June to late September",
+      "family": "Asclepiadaceae (Milkweed)",
+      "General": "Low, 4-12\" tall, in small colonies",
+      "Flowers/Fruit": "White to pinkish, 1/4\", in small rounded clusters; slender upright pods",
+      "Leaves": "Thread-like, crowded along the stem",
+      "Habitat": "Dry grasslands, sandy and rocky soil; plains",
+      "ID Hints": "A short milkweed with needle-like leaves; it can be mistaken for a small conifer seedling until it blooms.",
+      "Did you know?": "Also called low milkweed. Monarch caterpillars can feed on it."
+    }
+  },
+  {
+    "name": "Green Milkweed",
+    "scientific_name": "Asclepias viridiflora",
+    "photo_captions": [
+      "Green Milkweed"
+    ],
+    "fields": {
+      "Bloom": "Early June to mid-August",
+      "family": "Asclepiadaceae (Milkweed)",
+      "General": "Erect or leaning, 8-24\" tall, milky sap",
+      "Flowers/Fruit": "Pale green flowers, 1/4\", in dense ball-shaped clusters along the stem",
+      "Leaves": "Opposite, oval to lance-shaped, wavy-edged",
+      "Habitat": "Prairies, dry grasslands; plains and foothills",
+      "ID Hints": "Balls of pale green flowers tucked among the leaves, easy to overlook in the grass.",
+      "Did you know?": "Also called green comet milkweed; like other milkweeds, it feeds monarch caterpillars."
+    }
+  },
+  {
+    "name": "Grape Hyacinth",
+    "scientific_name": "Muscari neglectum",
+    "photo_captions": [
+      "Grape Hyacinth"
+    ],
+    "fields": {
+      "Bloom": "Late March to early May",
+      "family": "Asparagaceae (Asparagus)",
+      "General": "Erect, 4-8\" tall, from a bulb",
+      "Flowers/Fruit": "Small dark blue urn-shaped flowers with white rims, packed in a spike like a bunch of grapes",
+      "Leaves": "Basal, grass-like, fleshy, often lying on the ground",
+      "Habitat": "Lawns, old homesites, roadsides",
+      "ID Hints": "Tight spikes of tiny blue bells in early spring, usually near houses or old gardens.",
+      "Did you know?": "A garden bulb from the Mediterranean that has escaped. The flowers smell faintly of grapes or musk."
+    }
+  },
+  {
+    "name": "Fendler's Waterleaf",
+    "scientific_name": "Hydrophyllum fendleri",
+    "photo_captions": [
+      "Fendler's Waterleaf"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to early August",
+      "family": "Boraginaceae (Borage)",
+      "General": "Erect, leafy, 1-2' tall, hairy",
+      "Flowers/Fruit": "White to lavender bells, 1/3\", in rounded clusters; stamens stick out past the petals",
+      "Leaves": "Alternate, large, pinnately divided into toothed leaflets",
+      "Habitat": "Moist shady forests, aspen groves, streamsides; montane",
+      "ID Hints": "Fuzzy-looking balls of pale flowers among large, divided leaves in moist shade.",
+      "Did you know?": "Young leaves may look water-stained, which gave waterleaves their name."
+    }
+  },
+  {
+    "name": "Western Marbleseed",
+    "scientific_name": "Lithospermum occidentale",
+    "photo_captions": [
+      "Western Marbleseed"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to late September",
+      "family": "Boraginaceae (Borage)",
+      "General": "Erect, coarse, 1-3' tall, bristly-hairy",
+      "Flowers/Fruit": "Greenish-white tubular flowers, 1/2\", with the style sticking out; in nodding coiled clusters; hard, shiny white nutlets",
+      "Leaves": "Alternate, oval, rough-hairy, with prominent veins",
+      "Habitat": "Grasslands, open slopes; plains and foothills",
+      "ID Hints": "Hairy plants with greenish-white tubes that never seem fully open, and a long thread sticking out of each.",
+      "Did you know?": "Formerly Onosmodium; its hard, glossy seeds look like tiny marbles."
+    }
+  },
+  {
+    "name": "Silverleaf Phacelia",
+    "scientific_name": "Phacelia hastata",
+    "photo_captions": [
+      "Silverleaf Phacelia"
+    ],
+    "fields": {
+      "Bloom": "Late April to late August",
+      "family": "Boraginaceae (Borage)",
+      "General": "Sprawling to erect, 6-20\" tall, silvery-hairy",
+      "Flowers/Fruit": "Dull white to lavender, 1/4\", in coiled clusters; long stamens",
+      "Leaves": "Lance-shaped, silvery with stiff hairs, prominent veins, sometimes with 2 small lobes at the base",
+      "Habitat": "Dry rocky slopes, open forests; foothills to alpine",
+      "ID Hints": "Silvery, veiny leaves and fuzzy coils of pale flowers. Purple fringe has deep purple flowers and finely divided leaves.",
+      "Did you know?": "The flower clusters unroll like a scorpion's tail as they bloom, typical of the borage family."
+    }
+  },
+  {
+    "name": "Purple Fringe",
+    "scientific_name": "Phacelia sericea",
+    "photo_captions": [
+      "Purple Fringe"
+    ],
+    "fields": {
+      "Bloom": "Early June to early August",
+      "family": "Boraginaceae (Borage)",
+      "General": "Erect clumps, 4-16\" tall, silky-hairy",
+      "Flowers/Fruit": "Deep purple flowers in dense spikes; long stamens with orange-yellow tips give a fringed look",
+      "Leaves": "Mostly basal, silvery, pinnately divided into narrow lobes",
+      "Habitat": "Rocky slopes, roadcuts, talus; montane to alpine",
+      "ID Hints": "Fuzzy purple bottlebrush spikes with golden-tipped stamens, above silvery, finely cut leaves.",
+      "Did you know?": "Also called silky phacelia. Bumblebees are frequent visitors."
+    }
+  },
+  {
+    "name": "Common Bugloss",
+    "scientific_name": "Anchusa officinalis",
+    "photo_captions": [
+      "Common Bugloss (on Watch List)",
+      "Common Bugloss plant (on Watch List)"
+    ],
+    "fields": {
+      "Bloom": "Late May to early August",
+      "family": "Boraginaceae (Borage)",
+      "General": "Erect, coarse, 1-2' tall, bristly-hairy",
+      "Flowers/Fruit": "Deep blue-purple, 1/3\", 5 lobes with a white center, in coiled clusters",
+      "Leaves": "Alternate, lance-shaped, rough-hairy",
+      "Habitat": "Roadsides, pastures, disturbed ground",
+      "ID Hints": "Bristly plants with small, intense blue flowers like a forget-me-not's, in curling clusters.",
+      "Did you know?": "A European plant on Colorado's noxious weed list; Boulder County has worked to eradicate it. Report new patches to the county weed program."
+    }
+  },
+  {
+    "name": "Hound's Tongue",
+    "scientific_name": "Cynoglossum officinale",
+    "photo_captions": [
+      "Hounds Tongue",
+      "Houndstongue",
+      "Hound's Tongue"
+    ],
+    "fields": {
+      "Bloom": "Late April to late July",
+      "family": "Boraginaceae (Borage)",
+      "General": "Erect, 1-3' tall; biennial",
+      "Flowers/Fruit": "Dull red-purple, 1/3\", in curling clusters; nutlets covered in hooked prickles",
+      "Leaves": "Alternate, long, soft, velvety-hairy, shaped like a dog's tongue",
+      "Habitat": "Roadsides, trails, disturbed forest openings; foothills and montane",
+      "ID Hints": "Maroon flowers on a plant with long, soft gray-green leaves. Later its burrs stick to socks and dogs.",
+      "Did you know?": "A Colorado List B noxious weed from Europe. The burrs spread by hitching rides on animals and hikers, and the plant is toxic to livestock."
+    }
+  },
+  {
+    "name": "Alyssum",
+    "scientific_name": "Alyssum simplex",
+    "photo_captions": [
+      "Alyssum"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to early September",
+      "family": "Brassicaceae (Mustard)",
+      "General": "Low, branched, 2-8\" tall, grayish with star-shaped hairs",
+      "Flowers/Fruit": "Tiny pale yellow flowers fading to white, 4 petals; flat round pods",
+      "Leaves": "Alternate, small, narrow, gray-hairy",
+      "Habitat": "Roadsides, trails, disturbed grasslands; plains and foothills",
+      "ID Hints": "Small, grayish annuals with tiny pale flowers and round, coin-like pods. Common in early spring along trails.",
+      "Did you know?": "Also called field alison; a Mediterranean annual that has spread widely in Front Range grasslands."
+    }
+  },
+  {
+    "name": "American Wintercress",
+    "scientific_name": "Barbarea orthoceras",
+    "photo_captions": [
+      "American Wintercress"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to late May",
+      "family": "Brassicaceae (Mustard)",
+      "General": "Erect, 8-20\" tall",
+      "Flowers/Fruit": "Bright yellow, 1/4\", 4 petals; slender upright pods",
+      "Leaves": "Basal and lower leaves divided into a few small lobes and a large rounded end lobe; upper leaves clasping",
+      "Habitat": "Streambanks, wet meadows, springs; foothills to subalpine",
+      "ID Hints": "A yellow mustard of wet places whose leaves end in a large, rounded lobe.",
+      "Did you know?": "Also called American yellowrocket. The green leaves stay through winter, giving the name wintercress."
+    }
+  },
+  {
+    "name": "Drummond's Rock Cress",
+    "scientific_name": "Boechera angustifolia",
+    "photo_captions": [
+      "Drummond's Rock Cress",
+      "Drummond's Rock Cress Plant"
+    ],
+    "fields": {
+      "Bloom": "Early January to early August",
+      "family": "Brassicaceae (Mustard)",
+      "General": "Erect, stiff, 1-3' tall",
+      "Flowers/Fruit": "White to pale pink, 1/3\", 4 petals; long slender pods held straight up against the stem",
+      "Leaves": "Basal rosette; stem leaves arrow-shaped and clasping",
+      "Habitat": "Open forests, meadows, rocky slopes; foothills to subalpine",
+      "ID Hints": "A tall, slim mustard whose long pods stand straight up, pressed against the stem.",
+      "Did you know?": "Rock cresses are an important food plant for the caterpillars of some white butterflies."
+    }
+  },
+  {
+    "name": "Blue Mustard",
+    "scientific_name": "Chorispora tenella",
+    "photo_captions": [
+      "Blue Mustard"
+    ],
+    "fields": {
+      "Bloom": "Early April to late May",
+      "family": "Brassicaceae (Mustard)",
+      "General": "Branched, 4-16\" tall, sticky-glandular",
+      "Flowers/Fruit": "Purple to lavender, 1/2\", 4 petals; curved pods with a long beak",
+      "Leaves": "Alternate, wavy-toothed, lance-shaped",
+      "Habitat": "Fields, roadsides, disturbed ground; plains",
+      "ID Hints": "The only common purple mustard of early spring fields. The plant has a strong, unpleasant smell.",
+      "Did you know?": "Also called crossflower; introduced from Asia. It can carpet fields purple in April, and cows that eat it give bitter milk."
+    }
+  },
+  {
+    "name": "Whitetop",
+    "scientific_name": "Lepidium draba",
+    "photo_captions": [
+      "Whitetops (Cardaria draba)"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to early June",
+      "family": "Brassicaceae (Mustard)",
+      "General": "Erect, 8-24\" tall, in dense patches from spreading roots",
+      "Flowers/Fruit": "Tiny white flowers, 4 petals, in flat-topped clusters; small heart-shaped pods",
+      "Leaves": "Alternate, gray-green, toothed, clasping the stem with arrow-shaped bases",
+      "Habitat": "Roadsides, ditches, fields, disturbed ground",
+      "ID Hints": "Dense patches of flat-topped white flower clusters in late spring, with clasping gray-green leaves.",
+      "Did you know?": "Also called hoary cress; a Colorado List B noxious weed from Eurasia. Its deep, creeping roots make it very hard to remove."
+    }
+  },
+  {
+    "name": "Fendler's Pennycress",
+    "scientific_name": "Noccaea fendleri",
+    "photo_captions": [
+      "Fendler's Pennycress"
+    ],
+    "fields": {
+      "Bloom": "Late March to mid-July",
+      "family": "Brassicaceae (Mustard)",
+      "General": "Low, 2-8\" tall",
+      "Flowers/Fruit": "White, sometimes purple-tinged, 1/4\", 4 petals, in a rounded cluster; flat, notched pods",
+      "Leaves": "Basal rosette of spoon-shaped leaves; stem leaves small, clasping",
+      "Habitat": "Open forests, meadows; foothills to alpine",
+      "ID Hints": "A small white mustard blooming soon after snowmelt. Field pennycress is a weed with much larger round pods.",
+      "Did you know?": "Also called wild candytuft. It is one of the first flowers to bloom as snow melts in the mountains."
+    }
+  },
+  {
+    "name": "Jim Hill Mustard",
+    "scientific_name": "Sisymbrium altissimum",
+    "photo_captions": [
+      "Jim Hill Mustard"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-September",
+      "family": "Brassicaceae (Mustard)",
+      "General": "Erect, much-branched, 2-4' tall",
+      "Flowers/Fruit": "Pale yellow, 1/3\", 4 petals; very long, thin, stiff pods, 2-4\"",
+      "Leaves": "Lower leaves deeply divided into narrow lobes; upper leaves thread-like",
+      "Habitat": "Roadsides, fields, disturbed ground",
+      "ID Hints": "A tall, branching yellow mustard with needle-like pods sticking out in all directions.",
+      "Did you know?": "Also called tall tumblemustard; it dries and breaks off to tumble like a tumbleweed. It is named for railroad builder James J. Hill, whose trains were said to spread its seeds."
+    }
+  },
+  {
+    "name": "Field Pennycress",
+    "scientific_name": "Thlaspi arvense",
+    "photo_captions": [
+      "Field Pennycress"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-August",
+      "family": "Brassicaceae (Mustard)",
+      "General": "Erect, 4-20\" tall",
+      "Flowers/Fruit": "Tiny white flowers, 4 petals; flat, round, winged pods, about 1/2\", notched at the top",
+      "Leaves": "Alternate, oblong, clasping the stem",
+      "Habitat": "Fields, roadsides, disturbed ground",
+      "ID Hints": "Look for the round, flat pods like pennies along the stem. Crushed leaves smell like garlic.",
+      "Did you know?": "Introduced from Eurasia; its oily seeds are being developed as a biofuel crop."
+    }
+  }
+]

@@ -1,0 +1,384 @@
+[
+  {
+    "name": "Parry Gentian",
+    "scientific_name": "Gentiana parryi",
+    "photo_captions": [
+      "Parry Gentian",
+      "Parry Gentian plant"
+    ],
+    "fields": {
+      "Bloom": "Early August to mid-September",
+      "family": "Gentianaceae (Gentian)",
+      "General": "Erect or leaning, 4-12\" tall",
+      "Flowers/Fruit": "Deep blue, bottle-shaped, 1-2\", in clusters at the stem tip; pleated folds between the 5 lobes",
+      "Leaves": "Opposite, oval, smooth, clasping, often with a thin pale edge",
+      "Habitat": "Subalpine meadows, forest openings, tundra edges",
+      "ID Hints": "Big, deep-blue, goblet-shaped flowers in late summer. Arctic gentian is white with purple streaks.",
+      "Did you know?": "The flowers open only in sunshine and close tightly when clouds cover the sun, protecting the pollen."
+    }
+  },
+  {
+    "name": "Blue-eyed Grass",
+    "scientific_name": "Sisyrinchium montanum",
+    "photo_captions": [
+      "Blue-eyed Grass",
+      "Blue Eyed Grass"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to mid-July",
+      "family": "Iridaceae (Iris)",
+      "General": "Grass-like tufts, 4-16\" tall; stems flat and winged",
+      "Flowers/Fruit": "Blue-violet, 1/2-3/4\" wide, 6 tepals with a tiny point, yellow center; round capsule",
+      "Leaves": "Narrow, grass-like, flat",
+      "Habitat": "Moist meadows, streambanks; plains to montane",
+      "ID Hints": "Looks like grass until it blooms. Feel the flattened, two-edged stem.",
+      "Did you know?": "Not a grass but a small iris. Each flower lasts only one day."
+    }
+  },
+  {
+    "name": "Horehound",
+    "scientific_name": "Marrubium vulgare",
+    "photo_captions": [
+      "Horehound"
+    ],
+    "fields": {
+      "Bloom": "Early March to early November",
+      "family": "Lamiaceae (Mint)",
+      "General": "Bushy, 1-2' tall, white-woolly; square stems",
+      "Flowers/Fruit": "Small white flowers in dense whorls along the stem; calyx with hooked teeth that become burrs",
+      "Leaves": "Opposite, round to oval, wrinkled, scalloped, woolly gray-green",
+      "Habitat": "Roadsides, corrals, disturbed ground; plains and foothills",
+      "ID Hints": "Woolly, wrinkled gray leaves on square stems, with balls of tiny white flowers at each pair of leaves.",
+      "Did you know?": "Introduced from Europe as a medicinal plant; horehound candy and cough drops are made from it."
+    }
+  },
+  {
+    "name": "Field Mint",
+    "scientific_name": "Mentha arvensis",
+    "photo_captions": [
+      "Field Mint"
+    ],
+    "fields": {
+      "Bloom": "Late June to mid-September",
+      "family": "Lamiaceae (Mint)",
+      "General": "Erect, 8-24\" tall; square stems; strong mint smell",
+      "Flowers/Fruit": "Small lavender to white flowers in dense whorls where leaves join the stem",
+      "Leaves": "Opposite, lance-shaped to oval, toothed",
+      "Habitat": "Streambanks, wet meadows, ditches; plains to montane",
+      "ID Hints": "Crush a leaf: the minty smell is unmistakable. Flowers are tucked at the leaf joints, not at the top of the stem.",
+      "Did you know?": "Also called wild mint or corn mint. The native North American form, sometimes treated as Mentha canadensis, was used for tea by many Native American peoples."
+    }
+  },
+  {
+    "name": "Bergamot",
+    "scientific_name": "Monarda fistulosa",
+    "photo_captions": [
+      "Bergamot",
+      "Bergamot, Bee Balm"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to early August",
+      "family": "Lamiaceae (Mint)",
+      "General": "Erect, 1-3' tall, in clumps; square stems",
+      "Flowers/Fruit": "Lavender tubular flowers, 1\", in a ragged round head 1-3\" wide",
+      "Leaves": "Opposite, lance-shaped, toothed, aromatic",
+      "Habitat": "Meadows, open forests, ditches; plains to montane",
+      "ID Hints": "Shaggy lavender pompoms on square stems, smelling of oregano.",
+      "Did you know?": "Also called wild bergamot or bee balm. Its leaves were used as a medicine and seasoning, and bumblebees and hummingbirds visit the flowers."
+    }
+  },
+  {
+    "name": "Catnip",
+    "scientific_name": "Nepeta cataria",
+    "photo_captions": [
+      "Catnip (Mint family)",
+      "Catnip"
+    ],
+    "fields": {
+      "Bloom": "Late April to early October",
+      "family": "Lamiaceae (Mint)",
+      "General": "Erect, branched, 1-3' tall, gray-downy; square stems",
+      "Flowers/Fruit": "Small white flowers with purple spots, in dense spikes at stem tips",
+      "Leaves": "Opposite, heart-shaped, scalloped, gray-green, fuzzy",
+      "Habitat": "Roadsides, old homesites, streambanks, disturbed ground",
+      "ID Hints": "A fuzzy gray mint with spikes of purple-spotted white flowers and a strong, musky smell.",
+      "Did you know?": "Introduced from Europe. Its oil, nepetalactone, excites many cats and also repels mosquitoes."
+    }
+  },
+  {
+    "name": "Self-heal",
+    "scientific_name": "Prunella vulgaris",
+    "photo_captions": [
+      "Self-heal"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to late August",
+      "family": "Lamiaceae (Mint)",
+      "General": "Low to erect, 4-12\" tall; square stems",
+      "Flowers/Fruit": "Purple hooded flowers, 1/2\", in a dense, squarish spike with green-purple bracts",
+      "Leaves": "Opposite, oval to lance-shaped, little or no smell",
+      "Habitat": "Moist meadows, streambanks, trails, lawns; foothills and montane",
+      "ID Hints": "A compact, squarish head of purple hooded flowers, usually only a few open at once.",
+      "Did you know?": "Long used to treat wounds, as its name says. Both native and European forms grow here."
+    }
+  },
+  {
+    "name": "Tenpetal Blazingstar",
+    "scientific_name": "Mentzelia decapetala",
+    "photo_captions": [
+      "Tenpetal Blazingstar, Mentzelia decapetala"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to early September",
+      "family": "Loasaceae (Blazingstar)",
+      "General": "Erect, stout, 1-3' tall, whitish stems",
+      "Flowers/Fruit": "Creamy white, 3-5\" wide, 10 pointed petals, a mass of stamens; open in the evening",
+      "Leaves": "Alternate, lance-shaped, deeply toothed, rough with barbed hairs",
+      "Habitat": "Dry slopes, shale and clay banks, roadcuts; plains and foothills",
+      "ID Hints": "Huge creamy star-shaped flowers that open at dusk. Leaves cling to clothing like Velcro.",
+      "Did you know?": "Also called ten-petal stickleaf. The flowers are pollinated by night-flying moths and close the next morning."
+    }
+  },
+  {
+    "name": "Common Mallow",
+    "scientific_name": "Malva sylvestris",
+    "photo_captions": [
+      "Common Mallow",
+      "Common Mallow (Mallow)"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-August",
+      "family": "Malvaceae (Mallow)",
+      "General": "Erect to sprawling, 1-3' tall",
+      "Flowers/Fruit": "Pink-purple, 1-2\" wide, 5 notched petals with dark purple veins; fruit a flat ring like a wheel of cheese",
+      "Leaves": "Alternate, round, with 5-7 shallow lobes, toothed",
+      "Habitat": "Roadsides, old homesites, disturbed ground",
+      "ID Hints": "Showy pink-purple flowers with dark stripes. Copper mallow is orange and grows low in grasslands.",
+      "Did you know?": "Also called high mallow; a European plant grown in gardens and for medicine. The leaves and flowers are edible."
+    }
+  },
+  {
+    "name": "Mountain Death Camas",
+    "scientific_name": "Anticlea elegans",
+    "photo_captions": [
+      "Mountain Death Camas Anticlea elegans",
+      "Mountain Death Camas"
+    ],
+    "fields": {
+      "Bloom": "Early July to early August",
+      "family": "Melanthiaceae (Bunchflower)",
+      "General": "Erect, 8-24\" tall, from a bulb",
+      "Flowers/Fruit": "Greenish-white, star-shaped, 3/4\" wide, 6 tepals each with a green, heart-shaped gland near the base; in a loose spike",
+      "Leaves": "Mostly basal, grass-like, bluish-green, V-shaped in section",
+      "Habitat": "Moist meadows, open forests, tundra; montane to alpine",
+      "ID Hints": "Larger, fewer and more open flowers than foothills death camas, with a green heart on each tepal. No onion smell.",
+      "Did you know?": "Also called elegant death camas. All parts are poisonous, though it is less toxic than foothills death camas."
+    }
+  },
+  {
+    "name": "Willowherb",
+    "scientific_name": "Epilobium ciliatum",
+    "photo_captions": [
+      "Willowherb"
+    ],
+    "fields": {
+      "Bloom": "Late June to mid-September",
+      "family": "Onagraceae (Evening Primrose)",
+      "General": "Erect, 1-3' tall",
+      "Flowers/Fruit": "Small pink to white, 1/4\", 4 notched petals; long thin pods that split to release seeds with white fluff",
+      "Leaves": "Opposite, lance-shaped, finely toothed",
+      "Habitat": "Streambanks, wet meadows, seeps, ditches; plains to subalpine",
+      "ID Hints": "Tiny pink flowers at the tips of long, slender pods. Fireweed has much larger flowers in tall spikes.",
+      "Did you know?": "Also called fringed willowherb. A single plant can release thousands of seeds that drift on the wind."
+    }
+  },
+  {
+    "name": "Hornemann's Willowherb",
+    "scientific_name": "Epilobium hornemannii",
+    "photo_captions": [
+      "Hornemann's Willowherb Plant"
+    ],
+    "fields": {
+      "Bloom": "Early July to mid-August",
+      "family": "Onagraceae (Evening Primrose)",
+      "General": "Low to erect, 4-12\" tall",
+      "Flowers/Fruit": "Pink to purple, 1/3\", 4 notched petals; long slender pods",
+      "Leaves": "Opposite, oval, smooth or finely toothed",
+      "Habitat": "Wet meadows, seeps, streambanks; subalpine and alpine",
+      "ID Hints": "A short willowherb of wet high-mountain places, with relatively larger, brighter pink flowers.",
+      "Did you know?": "Named for Jens Hornemann, a Danish botanist who studied the plants of Greenland."
+    }
+  },
+  {
+    "name": "Common Evening Primrose",
+    "scientific_name": "Oenothera biennis",
+    "photo_captions": [
+      "Common Evening Primrose"
+    ],
+    "fields": {
+      "Bloom": "Late April to early October",
+      "family": "Onagraceae (Evening Primrose)",
+      "General": "Erect, stout, 2-5' tall; biennial",
+      "Flowers/Fruit": "Yellow, 1-2\" wide, 4 petals, X-shaped stigma; open in the evening",
+      "Leaves": "Alternate, lance-shaped, slightly toothed; first-year rosette",
+      "Habitat": "Roadsides, ditches, streambanks, disturbed ground",
+      "ID Hints": "Tall stems with yellow 4-petalled flowers that open at dusk. Look for the cross-shaped stigma in the center.",
+      "Did you know?": "Each flower lasts one night. Evening primrose oil is pressed from the seeds."
+    }
+  },
+  {
+    "name": "Tufted Evening Primrose",
+    "scientific_name": "Oenothera cespitosa",
+    "photo_captions": [
+      "Tufted Evening Primrose"
+    ],
+    "fields": {
+      "Bloom": "Late April to late June",
+      "family": "Onagraceae (Evening Primrose)",
+      "General": "Stemless rosette, 4-8\" tall",
+      "Flowers/Fruit": "White, 2-4\" wide, 4 heart-shaped petals, turning pink as they wither; fragrant; open in the evening",
+      "Leaves": "Basal, lance-shaped, wavy-toothed",
+      "Habitat": "Dry slopes, roadcuts, shale and clay; plains and foothills",
+      "ID Hints": "Large white flowers sitting right on a rosette of leaves. Cutleaf evening primrose has stems and deeply cut leaves.",
+      "Did you know?": "Also called fragrant evening primrose. Hawk moths visit at dusk, and by the next morning the flower has turned pink."
+    }
+  },
+  {
+    "name": "Cutleaf Evening Primrose",
+    "scientific_name": "Oenothera coronopifolia",
+    "photo_captions": [
+      "Cutleaf Evening Primrose"
+    ],
+    "fields": {
+      "Bloom": "Early June to mid-June",
+      "family": "Onagraceae (Evening Primrose)",
+      "General": "Erect, 4-12\" tall, spreading by roots",
+      "Flowers/Fruit": "White, 1\" wide, 4 petals, turning pink with age; open in the evening",
+      "Leaves": "Alternate, narrow, deeply cut into comb-like lobes",
+      "Habitat": "Grasslands, sandy soil, roadsides; plains to montane",
+      "ID Hints": "Small white primroses on leafy stems with comb-like leaves. Tufted evening primrose has no stem and much bigger flowers.",
+      "Did you know?": "Also called crownleaf evening primrose. It spreads by underground roots and forms small colonies."
+    }
+  },
+  {
+    "name": "Velvetweed",
+    "scientific_name": "Oenothera curtiflora",
+    "photo_captions": [
+      "Velvetweed (Guara)"
+    ],
+    "fields": {
+      "Bloom": "Late May to early September",
+      "family": "Onagraceae (Evening Primrose)",
+      "General": "Erect, 2-6' tall, softly hairy",
+      "Flowers/Fruit": "Tiny pink to white flowers, 1/4\", at the tips of long, wand-like spikes",
+      "Leaves": "Alternate, lance-shaped, velvety",
+      "Habitat": "Roadsides, fields, disturbed ground; plains",
+      "ID Hints": "Tall, velvety plants with long, thin spikes and only a few tiny flowers open at the tips. Scarlet gaura is much shorter, with bigger flowers.",
+      "Did you know?": "Formerly Gaura parviflora or G. mollis. It is a native annual that often invades fields."
+    }
+  },
+  {
+    "name": "Howard's Evening Primrose",
+    "scientific_name": "Oenothera howardii",
+    "photo_captions": [
+      "Howard's Evening Primrose"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-June",
+      "family": "Onagraceae (Evening Primrose)",
+      "General": "Low, nearly stemless, 2-6\" tall",
+      "Flowers/Fruit": "Large yellow, 2-4\" wide, 4 petals, aging to orange or red; open in the evening; large winged pods",
+      "Leaves": "Basal, lance-shaped, toothed",
+      "Habitat": "Shale and limestone slopes, roadcuts; plains and foothills",
+      "ID Hints": "Big yellow flowers on low, stemless plants on bare shale. Spent flowers turn orange-red.",
+      "Did you know?": "Found mainly in Colorado and nearby states, often on barren, chalky soil few other plants tolerate."
+    }
+  },
+  {
+    "name": "Yellow Sundrops",
+    "scientific_name": "Oenothera serrulata",
+    "photo_captions": [
+      "Yellow Sundrops"
+    ],
+    "fields": {
+      "Bloom": "Late May to late July",
+      "family": "Onagraceae (Evening Primrose)",
+      "General": "Bushy, woody at the base, 6-16\" tall",
+      "Flowers/Fruit": "Bright yellow, 1\" wide, 4 crinkled petals; open in the morning",
+      "Leaves": "Alternate, narrow, finely toothed",
+      "Habitat": "Dry grasslands, rocky slopes; plains and foothills",
+      "ID Hints": "A small bushy plant with many small yellow primroses that open by day. Common evening primrose is much taller.",
+      "Did you know?": "Formerly Calylophus serrulatus. Unlike most evening primroses, it blooms in the daytime."
+    }
+  },
+  {
+    "name": "Calypso Orchid",
+    "scientific_name": "Calypso bulbosa",
+    "photo_captions": [
+      "Calypso Orchid"
+    ],
+    "fields": {
+      "Bloom": "Early June to early July",
+      "family": "Orchidaceae (Orchid)",
+      "General": "Tiny, 2-6\" tall, from a corm",
+      "Flowers/Fruit": "Single pink flower, 1-1 1/2\", with a slipper-shaped lip marked with purple stripes, white hairs and a yellow beard",
+      "Leaves": "A single oval, pleated leaf at the base",
+      "Habitat": "Moist, shady, undisturbed conifer forests; montane and subalpine",
+      "ID Hints": "A small pink orchid with a slipper-like lip, alone on a short stalk in deep forest shade.",
+      "Did you know?": "Also called fairy slipper. It needs special soil fungi to grow and seldom survives being dug up. It offers no nectar and is pollinated by bumblebees fooled by its looks."
+    }
+  },
+  {
+    "name": "Spotted Coralroot",
+    "scientific_name": "Corallorhiza maculata",
+    "photo_captions": [
+      "Spotted Coralroot",
+      "spotted coralroot"
+    ],
+    "fields": {
+      "Bloom": "Late May to late July",
+      "family": "Orchidaceae (Orchid)",
+      "General": "Erect, 8-20\" tall, red-brown to yellowish stalk; no green leaves",
+      "Flowers/Fruit": "10-30 small flowers, 1/2\"; reddish sepals and a white lip spotted with purple",
+      "Leaves": "Only sheathing scales on the stem",
+      "Habitat": "Shady conifer and aspen forests; foothills to subalpine",
+      "ID Hints": "Reddish, leafless stalks in the forest with tiny orchids whose white lips have purple spots. Yellow coralroot is smaller and pale greenish-yellow.",
+      "Did you know?": "It has no chlorophyll and gets all its food from soil fungi. Its roots branch like coral."
+    }
+  },
+  {
+    "name": "Yellow Coralroot",
+    "scientific_name": "Corallorhiza trifida",
+    "photo_captions": [
+      "Yellow Coralroot"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to early July",
+      "family": "Orchidaceae (Orchid)",
+      "General": "Small, 4-10\" tall, yellowish-green stalk; no leaves",
+      "Flowers/Fruit": "3-15 small yellow-green flowers, 1/4\", with a white lip sometimes faintly spotted",
+      "Leaves": "Only sheathing scales on the stem",
+      "Habitat": "Moist shady forests, streamsides; montane and subalpine",
+      "ID Hints": "A small, pale greenish coralroot, usually earlier than spotted coralroot.",
+      "Did you know?": "Also called northern or early coralroot. It has a little chlorophyll, but gets most of its food from fungi."
+    }
+  },
+  {
+    "name": "White Bog Orchid",
+    "scientific_name": "Platanthera dilatata",
+    "photo_captions": [
+      "White Bog Orchid",
+      "White Bog Orchid plant"
+    ],
+    "fields": {
+      "Bloom": "Late June to mid-August",
+      "family": "Orchidaceae (Orchid)",
+      "General": "Erect, leafy, 8-30\" tall",
+      "Flowers/Fruit": "Many small pure white flowers in a dense spike, each with a spur; spicy, clove-like scent",
+      "Leaves": "Alternate, lance-shaped, clasping, smaller up the stem",
+      "Habitat": "Wet meadows, bogs, streambanks, seeps; montane and subalpine",
+      "ID Hints": "Spikes of white orchids in wet places. Smell them: the fragrance is strong and spicy.",
+      "Did you know?": "Also called bog candles; the scent attracts moths and butterflies, which reach the nectar at the bottom of the spur."
+    }
+  }
+]

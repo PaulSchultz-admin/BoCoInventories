@@ -1,0 +1,510 @@
+[
+  {
+    "name": "Alpine Sorrel",
+    "scientific_name": "Oxyria digyna",
+    "photo_captions": [
+      "Alpine Sorrel",
+      "Mountain Sorrel"
+    ],
+    "fields": {
+      "Bloom": "Early July to late August",
+      "family": "Polygonaceae (Buckwheat)",
+      "General": "Clumps, 4-12\" tall",
+      "Flowers/Fruit": "Tiny greenish to red flowers in dense spikes; flat, round, red-winged seeds",
+      "Leaves": "Basal, round to kidney-shaped, fleshy, on long stalks",
+      "Habitat": "Moist rocks, talus, snowmelt streams; subalpine and alpine",
+      "ID Hints": "Round, kidney-shaped leaves tucked among rocks, with spikes of rosy-red seeds later in summer.",
+      "Did you know?": "Also called mountain sorrel. The leaves are tart, rich in vitamin C, and were eaten by Arctic peoples and early explorers to prevent scurvy."
+    }
+  },
+  {
+    "name": "Water Smartweed",
+    "scientific_name": "Persicaria amphibia",
+    "photo_captions": [
+      "Water Smartweed (Buckwheat)"
+    ],
+    "fields": {
+      "Bloom": "Early June to early September",
+      "family": "Polygonaceae (Buckwheat)",
+      "General": "Floating in water or creeping on muddy shores",
+      "Flowers/Fruit": "Bright pink, tiny, in dense, oval spikes about 1\" long, held above the water",
+      "Leaves": "Alternate, oblong, smooth and floating in water, hairy on land; sheath at each joint",
+      "Habitat": "Ponds, lakes, slow streams, wet shores; plains to montane",
+      "ID Hints": "Bright pink spikes rising from floating leaves on ponds.",
+      "Did you know?": "Its leaf shape and hairiness change depending on whether it grows in water or on land, which is why it is called \"amphibia.\""
+    }
+  },
+  {
+    "name": "Sheep Sorrel",
+    "scientific_name": "Rumex acetosella",
+    "photo_captions": [
+      "Sheep Sorrel"
+    ],
+    "fields": {
+      "Bloom": "Early April to mid-August",
+      "family": "Polygonaceae (Buckwheat)",
+      "General": "Erect, slender, 4-16\" tall, spreading by roots",
+      "Flowers/Fruit": "Tiny reddish or yellowish flowers in branched spikes; whole patches look rusty-red",
+      "Leaves": "Arrowhead-shaped with two flaring lobes at the base",
+      "Habitat": "Disturbed soil, trails, meadows, burns; foothills to subalpine",
+      "ID Hints": "Arrowhead-shaped leaves and red flower spikes forming reddish patches.",
+      "Did you know?": "A European plant; the sour leaves are edible in small amounts, like the related garden sorrel."
+    }
+  },
+  {
+    "name": "Curly Dock",
+    "scientific_name": "Rumex crispus",
+    "photo_captions": [
+      "Curly Dock"
+    ],
+    "fields": {
+      "Bloom": "Late April to early September",
+      "family": "Polygonaceae (Buckwheat)",
+      "General": "Erect, 2-4' tall, from a taproot",
+      "Flowers/Fruit": "Tiny greenish flowers in dense, branched spikes turning rusty-brown; 3-winged seeds",
+      "Leaves": "Long, lance-shaped, with very wavy, curled edges",
+      "Habitat": "Ditches, pastures, roadsides, wet disturbed ground",
+      "ID Hints": "Long, wavy-edged leaves and tall rusty-brown seed stalks that stand into winter.",
+      "Did you know?": "Introduced from Europe. Its leaves were rubbed on nettle stings as a folk remedy."
+    }
+  },
+  {
+    "name": "Red Baneberry",
+    "scientific_name": "Actaea rubra",
+    "photo_captions": [
+      "Red Baneberry"
+    ],
+    "fields": {
+      "Bloom": "Late May to mid-August",
+      "family": "Helleboraceae (Hellebore)",
+      "General": "Bushy, 1-3' tall",
+      "Flowers/Fruit": "Small white flowers in a fluffy, rounded cluster; shiny red or white berries",
+      "Leaves": "Large, divided 2-3 times into toothed leaflets",
+      "Habitat": "Moist shady forests, streamsides; montane and subalpine",
+      "ID Hints": "Fluffy white flower clusters in spring, then glossy red (sometimes white) berries above lacy leaves.",
+      "Did you know?": "All parts, especially the berries, are poisonous to people. Birds eat the berries without harm."
+    }
+  },
+  {
+    "name": "Meadow Anemone",
+    "scientific_name": "Anemonastrum canadense",
+    "photo_captions": [
+      "Meadow Anemone",
+      "Canada Anemone"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to early August",
+      "family": "Ranunculaceae (Buttercup)",
+      "General": "Erect, 8-24\" tall, in colonies",
+      "Flowers/Fruit": "White, 1-1 1/2\" wide, 5 petal-like sepals, yellow center",
+      "Leaves": "Deeply divided into 3-5 toothed lobes; stem leaves in a whorl below the flower",
+      "Habitat": "Moist meadows, ditches, streambanks; plains to montane",
+      "ID Hints": "Large white flowers above a ring of deeply cut leaves, in moist ground. Candle anemone has greenish flowers and long cylindrical seedheads.",
+      "Did you know?": "Also called Canada anemone; it spreads by rhizomes to form large patches."
+    }
+  },
+  {
+    "name": "Candle Anemone",
+    "scientific_name": "Anemone cylindrica",
+    "photo_captions": [
+      "Candle Anemone"
+    ],
+    "fields": {
+      "Bloom": "Early June to mid-September",
+      "family": "Ranunculaceae (Buttercup)",
+      "General": "Erect, 1-2' tall",
+      "Flowers/Fruit": "Greenish-white, 3/4\", 5 sepals, on long stalks; seedhead a cylinder 1\" long that becomes cottony",
+      "Leaves": "Deeply divided into narrow, toothed lobes; stem leaves in a whorl",
+      "Habitat": "Grasslands, open forests; plains and foothills",
+      "ID Hints": "Look for the candle-shaped seedheads standing up on long stalks; they turn to fluff in fall.",
+      "Did you know?": "Also called thimbleweed. The cottony seeds were used as tinder."
+    }
+  },
+  {
+    "name": "Cutleaf Anemone",
+    "scientific_name": "Anemone multifida",
+    "photo_captions": [
+      "Cutleaf Anemone, Windflower",
+      "Pacific Anemone",
+      "Cut-leaf Anemone"
+    ],
+    "fields": {
+      "Bloom": "Early June to late July",
+      "family": "Ranunculaceae (Buttercup)",
+      "General": "Erect clumps, 6-16\" tall, silky-hairy",
+      "Flowers/Fruit": "Cream, yellowish or red to purple, 3/4\", 5-9 sepals; round, woolly seedhead",
+      "Leaves": "Finely divided into narrow lobes; stem leaves in a whorl",
+      "Habitat": "Rocky slopes, meadows, open forests; foothills to alpine",
+      "ID Hints": "A small anemone with silky, finely cut leaves and variable flower color; the outside of the sepals is often red.",
+      "Did you know?": "Also called Pacific anemone or windflower. The fluffy seeds blow away in the wind."
+    }
+  },
+  {
+    "name": "Subalpine Larkspur",
+    "scientific_name": "Delphinium barbeyi",
+    "photo_captions": [
+      "Subalpine Larkspur"
+    ],
+    "fields": {
+      "Bloom": "Late May to mid-August",
+      "family": "Helleboraceae (Hellebore)",
+      "General": "Erect, leafy, 3-6' tall, in dense clumps",
+      "Flowers/Fruit": "Deep purple-blue, 1\", with a backward spur, crowded in a thick spike",
+      "Leaves": "Large, palmately divided into 5-7 toothed lobes",
+      "Habitat": "Moist meadows, streambanks, avalanche chutes; subalpine",
+      "ID Hints": "Tall, dense stands of dark purple spurred flowers in wet subalpine meadows. Monkshood has a hood rather than a spur.",
+      "Did you know?": "One of the most poisonous plants to cattle in the West, though sheep can eat it. Hummingbirds and bumblebees are its pollinators."
+    }
+  },
+  {
+    "name": "Geyer's Larkspur",
+    "scientific_name": "Delphinium geyeri",
+    "photo_captions": [
+      "Geyer's Larkspur"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-July",
+      "family": "Helleboraceae (Hellebore)",
+      "General": "Erect, 1-2' tall, grayish-hairy",
+      "Flowers/Fruit": "Bright blue, 1\", with a long spur, in a dense spike",
+      "Leaves": "Mostly basal, finely divided into narrow lobes, gray-green",
+      "Habitat": "Dry grasslands, prairies; plains and foothills",
+      "ID Hints": "Deep blue spurred flowers on gray-green plants in dry grasslands. Carolina larkspur is paler blue to white.",
+      "Did you know?": "Also called plains larkspur. It is a major cause of cattle poisoning on the high plains."
+    }
+  },
+  {
+    "name": "Nelson Larkspur",
+    "scientific_name": "Delphinium nuttallianum",
+    "photo_captions": [
+      "Nelson Larkspur",
+      "Nelson's Larkspur"
+    ],
+    "fields": {
+      "Bloom": "Late April to late June",
+      "family": "Helleboraceae (Hellebore)",
+      "General": "Low, 4-16\" tall, few leaves",
+      "Flowers/Fruit": "Deep blue-purple, 1\", with a long spur, a few in a loose cluster",
+      "Leaves": "Mostly basal, round, divided into narrow fingers",
+      "Habitat": "Grasslands, open ponderosa forests; foothills and montane",
+      "ID Hints": "A short larkspur with only a few large blue flowers, blooming early in spring.",
+      "Did you know?": "Also called upland larkspur. It dies back to its tuber by midsummer."
+    }
+  },
+  {
+    "name": "Fendler Meadowrue",
+    "scientific_name": "Thalictrum fendleri",
+    "photo_captions": [
+      "Fendler Meadowrue",
+      "Fendler Meadowrue with insect"
+    ],
+    "fields": {
+      "Bloom": "Late April to late September",
+      "family": "Ranunculaceae (Buttercup)",
+      "General": "Erect, airy, 1-3' tall",
+      "Flowers/Fruit": "No petals; male flowers have dangling yellowish to purple stamens, female flowers have small purplish pistils",
+      "Leaves": "Divided several times into small, rounded, lobed leaflets, like columbine leaves",
+      "Habitat": "Moist forests, aspen groves, streamsides; foothills to subalpine",
+      "ID Hints": "Lacy, columbine-like leaves and drooping tassels of stamens. Male and female flowers grow on separate plants.",
+      "Did you know?": "Meadowrues are pollinated by wind, so they don't need showy petals."
+    }
+  },
+  {
+    "name": "Globeflower",
+    "scientific_name": "Trollius albiflorus",
+    "photo_captions": [
+      "Globe Flowers",
+      "Globeflower",
+      "Globe flowers"
+    ],
+    "fields": {
+      "Bloom": "Early June to late July",
+      "family": "Helleboraceae (Hellebore)",
+      "General": "Erect, 6-16\" tall",
+      "Flowers/Fruit": "Creamy white, 1-2\" wide, 5-9 sepals, many yellow stamens",
+      "Leaves": "Palmately divided into 5 deeply toothed lobes",
+      "Habitat": "Wet meadows, streambanks, near melting snow; subalpine and alpine",
+      "ID Hints": "Creamy white cups in wet places right after snowmelt. Marsh marigold looks similar but has round, undivided leaves.",
+      "Did you know?": "Also called white globeflower. It is poisonous, and livestock avoid it."
+    }
+  },
+  {
+    "name": "Yellow Avens",
+    "scientific_name": "Geum aleppicum",
+    "photo_captions": [
+      "Yellow Avens (geum)"
+    ],
+    "fields": {
+      "Bloom": "Late April to early August",
+      "family": "Rosaceae (Rose)",
+      "General": "Erect, branched, 1-3' tall, hairy",
+      "Flowers/Fruit": "Yellow, 3/4\", 5 petals; round bristly seedhead with hooked styles",
+      "Leaves": "Pinnately divided, irregular leaflets, the end one largest",
+      "Habitat": "Streambanks, moist meadows, thickets; foothills and montane",
+      "ID Hints": "Small yellow rose-like flowers followed by burr-like seedheads. Large-leaved avens has a much larger, rounder end leaflet.",
+      "Did you know?": "The hooked seeds catch on fur and clothing."
+    }
+  },
+  {
+    "name": "Large-leaf Avens",
+    "scientific_name": "Geum macrophyllum",
+    "photo_captions": [
+      "Large-leaf Avens"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to mid-August",
+      "family": "Rosaceae (Rose)",
+      "General": "Erect, 1-3' tall, hairy",
+      "Flowers/Fruit": "Yellow, 1/2\", 5 petals; round bristly seedhead with hooked styles",
+      "Leaves": "Basal leaves with a very large, round, lobed end leaflet and a few small side leaflets",
+      "Habitat": "Moist forests, streambanks; montane and subalpine",
+      "ID Hints": "Look at the basal leaves: one big round leaflet at the end with tiny ones below.",
+      "Did you know?": "The roots smell faintly of cloves, like other avens."
+    }
+  },
+  {
+    "name": "Blue Leaf Cinquefoil",
+    "scientific_name": "Potentilla glaucophylla",
+    "photo_captions": [
+      "Blue Leaf Cinquefoil"
+    ],
+    "fields": {
+      "Bloom": "Early June to late August",
+      "family": "Rosaceae (Rose)",
+      "General": "Low, spreading, 4-12\" tall",
+      "Flowers/Fruit": "Yellow, 3/4\", 5 heart-shaped petals",
+      "Leaves": "Palmately divided into 5-7 toothed, bluish-green leaflets",
+      "Habitat": "Meadows, open forests, tundra; montane to alpine",
+      "ID Hints": "A cinquefoil with smooth, blue-green, hand-shaped leaves. Most other mountain cinquefoils have hairy or pinnate leaves.",
+      "Did you know?": "Formerly Potentilla diversifolia. \"Cinquefoil\" means five leaves."
+    }
+  },
+  {
+    "name": "Northern Bedstraw",
+    "scientific_name": "Galium boreale",
+    "photo_captions": [
+      "Northern Bedstraw"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to late July",
+      "family": "Rubiaceae (Madder)",
+      "General": "Erect, 1-2' tall, square stems, in patches",
+      "Flowers/Fruit": "Tiny white, 4 petals, in dense, showy clusters at the top; fragrant",
+      "Leaves": "Whorls of 4 narrow, 3-veined leaves",
+      "Habitat": "Meadows, open forests, roadsides; foothills to subalpine",
+      "ID Hints": "Frothy white flower clusters above stems with leaves in groups of 4.",
+      "Did you know?": "Dried bedstraw smells of hay and was once used to stuff mattresses. The roots give a red dye."
+    }
+  },
+  {
+    "name": "Bastard Toadflax",
+    "scientific_name": "Comandra umbellata",
+    "photo_captions": [
+      "Bastard Toadflax",
+      "Bastard Toadflax Plant"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to early July",
+      "family": "Santalaceae (Sandalwood)",
+      "General": "Erect, 4-12\" tall, in patches",
+      "Flowers/Fruit": "Small greenish-white to pinkish, 1/4\", 5 pointed lobes, in flat-topped clusters; round fruit",
+      "Leaves": "Alternate, narrow, oval, bluish-green",
+      "Habitat": "Grasslands, open forests, rocky slopes; plains to montane",
+      "ID Hints": "Small, starry white flowers in clusters on bluish-leaved plants in dry grassland.",
+      "Did you know?": "A partial parasite on the roots of other plants; it also hosts a rust fungus that damages pines."
+    }
+  },
+  {
+    "name": "Bracted Alumroot",
+    "scientific_name": "Heuchera bracteata",
+    "photo_captions": [
+      "Bracted Alumroot"
+    ],
+    "fields": {
+      "Bloom": "Early March to late August",
+      "family": "Saxifragaceae (Saxifrage)",
+      "General": "Clumps, 4-10\" tall",
+      "Flowers/Fruit": "Small greenish-cream bells, 1/4\", crowded on one side of the stalk",
+      "Leaves": "Basal, round, lobed and toothed, on long stalks",
+      "Habitat": "Rock crevices, cliffs; foothills to subalpine",
+      "ID Hints": "Tufts of round, lobed leaves in rock cracks, with one-sided spikes of greenish bells.",
+      "Did you know?": "Found almost only in Colorado and southern Wyoming. Alumroots were used as an astringent to stop bleeding."
+    }
+  },
+  {
+    "name": "Brook Saxifrage",
+    "scientific_name": "Micranthes odontoloma",
+    "photo_captions": [
+      "Brook Saxifrage"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to mid-August",
+      "family": "Saxifragaceae (Saxifrage)",
+      "General": "Erect, 8-20\" tall, leafless flower stalk",
+      "Flowers/Fruit": "Small white, 1/4\", 5 rounded petals, in an open, branched cluster; red-purple centers",
+      "Leaves": "Basal, round, coarsely scalloped, on long stalks",
+      "Habitat": "Streambanks, seeps, wet rocks; montane and subalpine",
+      "ID Hints": "Round, scalloped leaves at the water's edge with airy sprays of tiny white flowers.",
+      "Did you know?": "Saxifrage means \"rock-breaker\", for the many species that grow in rock crevices."
+    }
+  },
+  {
+    "name": "Snowball Saxifrage",
+    "scientific_name": "Micranthes rhomboidea",
+    "photo_captions": [
+      "Snowball Saxifrage"
+    ],
+    "fields": {
+      "Bloom": "Early April to mid-July",
+      "family": "Saxifragaceae (Saxifrage)",
+      "General": "Erect, 2-12\" tall, leafless, sticky-hairy stalk",
+      "Flowers/Fruit": "Small white flowers packed in a tight, round ball at the top",
+      "Leaves": "Basal rosette of diamond-shaped, toothed leaves",
+      "Habitat": "Moist meadows, rocky slopes; foothills to alpine",
+      "ID Hints": "A white ball of tiny flowers on a single stalk above a rosette of diamond-shaped leaves.",
+      "Did you know?": "Also called diamondleaf saxifrage. It is one of the first flowers after snowmelt, often blooming at the edges of snowbanks."
+    }
+  },
+  {
+    "name": "Moth Mullein",
+    "scientific_name": "Verbascum blattaria",
+    "photo_captions": [
+      "Moth Mullein"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to mid-September",
+      "family": "Scrophulariaceae (Figwort)",
+      "General": "Erect, slender, 1-4' tall, smooth",
+      "Flowers/Fruit": "Yellow or white, 1\", 5 lobes; stamens covered with purple hairs; on short stalks along the stem",
+      "Leaves": "Alternate, toothed, clasping, smooth (not woolly)",
+      "Habitat": "Roadsides, fields, disturbed ground",
+      "ID Hints": "Flat yellow or white flowers with fuzzy purple stamens on a slender stem. Great mullein is thick and woolly.",
+      "Did you know?": "A Colorado List B noxious weed from Eurasia. The fuzzy stamens look like a moth's antennae."
+    }
+  },
+  {
+    "name": "Mullein",
+    "scientific_name": "Verbascum thapsus",
+    "photo_captions": [
+      "Mullein",
+      "Mullein and tick"
+    ],
+    "fields": {
+      "Bloom": "Mid-March to late September",
+      "family": "Scrophulariaceae (Figwort)",
+      "General": "Erect, stout, 2-7' tall, very woolly; biennial",
+      "Flowers/Fruit": "Yellow, 3/4\", 5 lobes, crowded on a thick spike, a few open at a time",
+      "Leaves": "Large, soft, gray-green, flannel-like; first-year rosette on the ground",
+      "Habitat": "Roadsides, burns, disturbed ground; plains to montane",
+      "ID Hints": "A flannel-soft rosette the first year, then a tall woolly spike with yellow flowers; dead stalks stand all winter.",
+      "Did you know?": "A Colorado List C noxious weed from Europe. The soft leaves have been used as lamp wicks and, informally, as trail toilet paper."
+    }
+  },
+  {
+    "name": "Purple Groundcherry",
+    "scientific_name": "Quincula lobata",
+    "photo_captions": [
+      "Purple Groundcherry",
+      "Purple Ground Cherry"
+    ],
+    "fields": {
+      "Bloom": "Late April to late June",
+      "family": "Solanaceae (Nightshade)",
+      "General": "Low, sprawling, 4-8\" tall",
+      "Flowers/Fruit": "Purple to violet, flat, star-shaped, 3/4\", yellow-white center; small berry in a papery husk",
+      "Leaves": "Alternate, lance-shaped, wavy-lobed",
+      "Habitat": "Dry grasslands, sandy soil, roadsides; plains",
+      "ID Hints": "Flat purple stars at ground level, with lobed leaves. Other groundcherries have yellow, nodding bells.",
+      "Did you know?": "Also called Chinese lantern of the plains. The fruit sits in a lantern-like husk like a tomatillo, a close relative."
+    }
+  },
+  {
+    "name": "Wild Verbena",
+    "scientific_name": "Glandularia bipinnatifida",
+    "photo_captions": [
+      "Wild Verbena"
+    ],
+    "fields": {
+      "Bloom": "Early May to early August",
+      "family": "Verbenaceae (Vervain)",
+      "General": "Low, sprawling, 4-12\" tall, hairy",
+      "Flowers/Fruit": "Pink-purple, 1/2\", 5 notched lobes, in flat, rounded clusters",
+      "Leaves": "Opposite, deeply divided twice into narrow lobes",
+      "Habitat": "Grasslands, roadsides, sandy soil; plains and foothills",
+      "ID Hints": "Flat-topped clusters of bright pink-purple flowers above finely cut leaves.",
+      "Did you know?": "Also called Dakota mock vervain; it is popular with butterflies."
+    }
+  },
+  {
+    "name": "Wedge-leaf Frogfruit",
+    "scientific_name": "Phyla cuneifolia",
+    "photo_captions": [
+      "Wedge-leaf Fogfruit"
+    ],
+    "fields": {
+      "Bloom": "Early June to late August",
+      "family": "Verbenaceae (Vervain)",
+      "General": "Low, creeping, rooting at the joints",
+      "Flowers/Fruit": "Tiny white to pink flowers in a small round head that lengthens with age, on long stalks",
+      "Leaves": "Opposite, wedge-shaped, toothed near the tip",
+      "Habitat": "Moist ground, pond and stream edges, ditches; plains",
+      "ID Hints": "Creeping mats with little button-like heads of white-pink flowers on stalks.",
+      "Did you know?": "Frogfruits like the muddy shores of ponds where frogs live, which may explain the name."
+    }
+  },
+  {
+    "name": "Prostrate Vervain",
+    "scientific_name": "Verbena bracteata",
+    "photo_captions": [
+      "Prostrate Vervain",
+      "Prostrate Vervain Plant"
+    ],
+    "fields": {
+      "Bloom": "Early June to early September",
+      "family": "Verbenaceae (Vervain)",
+      "General": "Low, sprawling mats, stems 4-20\" long, hairy",
+      "Flowers/Fruit": "Tiny blue to purple flowers, 1/8\", almost hidden among long, stiff bracts in thick spikes",
+      "Leaves": "Opposite, deeply lobed, coarsely toothed",
+      "Habitat": "Trails, roadsides, disturbed ground; plains and foothills",
+      "ID Hints": "Flat mats with bristly spikes where a few tiny blue flowers peek out between the bracts.",
+      "Did you know?": "Also called bigbract verbena; it thrives on trampled ground."
+    }
+  },
+  {
+    "name": "Mountain Blue Violet",
+    "scientific_name": "Viola adunca",
+    "photo_captions": [
+      "Mountain Blue Violet",
+      "Hooked Spur Violet",
+      "Blue Violet"
+    ],
+    "fields": {
+      "Bloom": "Late April to early August",
+      "family": "Violaceae (Violet)",
+      "General": "Low, 2-6\" tall",
+      "Flowers/Fruit": "Blue-violet, 1/2\", white throat with purple veins; spur hooked at the tip",
+      "Leaves": "Oval to heart-shaped, finely scalloped",
+      "Habitat": "Meadows, forests, streambanks; foothills to subalpine",
+      "ID Hints": "The common blue violet of the mountains; the spur on the back of the flower curves like a hook.",
+      "Did you know?": "Also called hookedspur violet. It is the main food plant for the caterpillars of several fritillary butterflies."
+    }
+  },
+  {
+    "name": "Canada Violet",
+    "scientific_name": "Viola canadensis",
+    "photo_captions": [
+      "Canada Violet",
+      "Canada Violet plant"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-July",
+      "family": "Violaceae (Violet)",
+      "General": "Erect, leafy, 4-16\" tall",
+      "Flowers/Fruit": "White, 3/4\", yellow center with purple lines; backs of the petals purple-tinged",
+      "Leaves": "Heart-shaped, toothed, pointed",
+      "Habitat": "Moist shady forests, streamsides; foothills to subalpine",
+      "ID Hints": "A tall white violet on leafy stems in moist shade. Turn a flower over to see its purple back.",
+      "Did you know?": "The flowers are lightly fragrant, and its seeds are spread by ants."
+    }
+  }
+]

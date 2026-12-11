@@ -1,0 +1,344 @@
+[
+  {
+    "name": "Black-eyed Susan",
+    "scientific_name": "Rudbeckia hirta",
+    "photo_captions": [
+      "Black-eyed Susan"
+    ],
+    "fields": {
+      "Bloom": "Late June to early October",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 1-3' tall, rough-hairy",
+      "Flowers/Fruit": "Heads 2-3\" wide, golden-yellow rays around a domed dark brown center",
+      "Leaves": "Alternate, lance-shaped to oval, rough-hairy, not divided",
+      "Habitat": "Meadows, forest openings, roadsides; foothills and montane",
+      "ID Hints": "Golden rays around a dark, button-like center. Tall coneflower has a greenish-yellow center and deeply divided leaves.",
+      "Did you know?": "Usually a biennial: a rosette the first year, flowers the second. It is the state flower of Maryland."
+    }
+  },
+  {
+    "name": "Tall Coneflower",
+    "scientific_name": "Rudbeckia laciniata",
+    "photo_captions": [
+      "Tall Coneflower",
+      "Cutleaf Coneflower"
+    ],
+    "fields": {
+      "Bloom": "Late April to early September",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, branched, 3-8' tall, in dense stands",
+      "Flowers/Fruit": "Heads 2-4\" wide, drooping yellow rays around a greenish-yellow cone",
+      "Leaves": "Alternate, large, deeply divided into 3-7 toothed lobes",
+      "Habitat": "Streambanks, moist woods, ditches; foothills and montane",
+      "ID Hints": "A tall streamside plant with drooping yellow rays and a green-yellow cone. Black-eyed Susan is shorter, with a dark center and undivided leaves.",
+      "Did you know?": "Also called cutleaf coneflower. A double-flowered form, \"golden glow,\" is an old-fashioned garden plant."
+    }
+  },
+  {
+    "name": "Desert Ragwort",
+    "scientific_name": "Senecio eremophilus",
+    "photo_captions": [
+      "Desert Ragwort (Senecio Eremophilus)"
+    ],
+    "fields": {
+      "Bloom": "Late June to late August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, leafy, 1-3' tall, often in clumps",
+      "Flowers/Fruit": "Many yellow heads, 1/2-3/4\" wide, about 8 rays; bracts black-tipped",
+      "Leaves": "Alternate, deeply cut into narrow, toothed lobes",
+      "Habitat": "Forest openings, roadsides, disturbed soil; montane",
+      "ID Hints": "Leafy stems with deeply cut leaves and many small yellow heads; look for black tips on the bracts.",
+      "Did you know?": "Also called cutleaf groundsel. Like many groundsels, it contains alkaloids that are toxic to livestock."
+    }
+  },
+  {
+    "name": "Broom Groundsel",
+    "scientific_name": "Senecio spartioides",
+    "photo_captions": [
+      "Broom Groundsel"
+    ],
+    "fields": {
+      "Bloom": "Mid-August to mid-October",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Bushy, many stems from a woody base, 1-3' tall",
+      "Flowers/Fruit": "Yellow heads about 1\" wide, about 8 rays, in loose clusters",
+      "Leaves": "Alternate, narrow, thread-like to linear",
+      "Habitat": "Dry sandy or rocky slopes, roadsides; plains and foothills",
+      "ID Hints": "A broom-like bush of thin leaves topped with yellow daisies late in the season. Snakeweed has much smaller heads.",
+      "Did you know?": "Livestock usually avoid it because of its toxic alkaloids, so it can increase on heavily grazed land."
+    }
+  },
+  {
+    "name": "Arrowleaf Senecio",
+    "scientific_name": "Senecio triangularis",
+    "photo_captions": [
+      "Arrowleaf Senecio"
+    ],
+    "fields": {
+      "Bloom": "Early July to late August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, leafy, 2-5' tall, in clumps",
+      "Flowers/Fruit": "Flat-topped clusters of yellow heads, about 1\" wide, about 8 rays",
+      "Leaves": "Alternate, triangular to arrowhead-shaped, sharply toothed, 2-8\" long",
+      "Habitat": "Streambanks, wet meadows, springs; montane and subalpine",
+      "ID Hints": "Triangular, toothed leaves all along tall stems, in wet places.",
+      "Did you know?": "It forms lush streamside thickets together with monkshood, larkspur and cow parsnip."
+    }
+  },
+  {
+    "name": "Tall Goldenrod",
+    "scientific_name": "Solidago altissima",
+    "photo_captions": [
+      "Tall Goldenrod"
+    ],
+    "fields": {
+      "Bloom": "Mid-July to late September",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 2-6' tall, in colonies; stem hairy",
+      "Flowers/Fruit": "Many tiny yellow heads on arching branches forming a plume-like cluster",
+      "Leaves": "Alternate, lance-shaped, 3-veined, rough above, hairy beneath",
+      "Habitat": "Moist fields, ditches, streamsides; plains and foothills",
+      "ID Hints": "Run your fingers along the stem: tall goldenrod is hairy, while giant goldenrod is smooth and often purplish with a waxy coating.",
+      "Did you know?": "Goldenrod is often blamed for hay fever, but its heavy pollen is carried by insects. Ragweed, which blooms at the same time, is the real culprit."
+    }
+  },
+  {
+    "name": "Giant Goldenrod",
+    "scientific_name": "Solidago gigantea",
+    "photo_captions": [
+      "Giant Goldenrod"
+    ],
+    "fields": {
+      "Bloom": "Late May to late September",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 2-7' tall, in colonies; stem smooth, often purplish with a waxy coating",
+      "Flowers/Fruit": "Many tiny yellow heads on arching branches forming a plume-like cluster",
+      "Leaves": "Alternate, lance-shaped, toothed, 3-veined, mostly smooth",
+      "Habitat": "Streambanks, moist meadows, ditches; plains and foothills",
+      "ID Hints": "Like tall goldenrod, but the stem is smooth and waxy rather than hairy.",
+      "Did you know?": "A late-season nectar source for bees and for monarch butterflies on migration."
+    }
+  },
+  {
+    "name": "Rocky Mountain Goldenrod",
+    "scientific_name": "Solidago multiradiata",
+    "photo_captions": [
+      "Rocky Mountain Goldenrod"
+    ],
+    "fields": {
+      "Bloom": "Early July to late August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Low, 4-16\" tall",
+      "Flowers/Fruit": "Yellow heads, about 13 rays each, in a compact rounded cluster",
+      "Leaves": "Mostly basal, spoon-shaped, with hair-fringed stalks",
+      "Habitat": "Subalpine and alpine meadows, rocky slopes",
+      "ID Hints": "A short goldenrod of high meadows, with a rounded cluster rather than a plume. Check the leaf stalks for a fringe of hairs.",
+      "Did you know?": "Also called northern goldenrod; it ranges north to the Arctic."
+    }
+  },
+  {
+    "name": "Leafy-bracted Aster",
+    "scientific_name": "Symphyotrichum foliaceum",
+    "photo_captions": [
+      "Leafy-bracted Aster"
+    ],
+    "fields": {
+      "Bloom": "Mid-July to mid-September",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 8-24\" tall",
+      "Flowers/Fruit": "Heads 1-2\" wide, lavender to purple rays around a yellow center; outer bracts large and leaf-like",
+      "Leaves": "Alternate, lance-shaped to oblong, clasping the stem",
+      "Habitat": "Moist meadows, aspen groves, forest openings; montane and subalpine",
+      "ID Hints": "Look under the flower head: the outer bracts are broad and leafy. Fleabanes have narrow bracts of nearly equal length.",
+      "Did you know?": "Asters are among the last wildflowers to bloom in the mountains, often into September."
+    }
+  },
+  {
+    "name": "Hopi Tea Greenthread",
+    "scientific_name": "Thelesperma megapotamicum",
+    "photo_captions": [
+      "Hopi Tea Greenthread"
+    ],
+    "fields": {
+      "Bloom": "Mid-June to early October",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, slender, 1-3' tall",
+      "Flowers/Fruit": "Small yellow button heads, about 1/2\", no rays; bracts in 2 rows, the inner ones joined",
+      "Leaves": "Opposite, divided into thread-like segments",
+      "Habitat": "Dry grasslands, roadsides; plains and foothills",
+      "ID Hints": "Slender, nearly leafless-looking stems with thread-like leaves and small rayless yellow heads.",
+      "Did you know?": "The Hopi, Navajo and other peoples brew a tea from the stems and leaves, which is why it is also called Navajo tea."
+    }
+  },
+  {
+    "name": "Pygmy Goldenweed",
+    "scientific_name": "Tonestus pygmaeus",
+    "photo_captions": [
+      "Pygmy Goldenweed"
+    ],
+    "fields": {
+      "Bloom": "Early July to mid-August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Low tufts, 1-3\" tall",
+      "Flowers/Fruit": "Single yellow daisy heads, about 1\" wide",
+      "Leaves": "Basal, narrow, sticky-glandular",
+      "Habitat": "Rocky alpine tundra, fellfields",
+      "ID Hints": "A small yellow daisy nearly at ground level on the tundra, with sticky narrow leaves.",
+      "Did you know?": "A plant of the southern Rocky Mountains, found mainly in Colorado."
+    }
+  },
+  {
+    "name": "Townsend Daisy",
+    "scientific_name": "Townsendia hookeri",
+    "photo_captions": [
+      "Townsend Daisy",
+      "Hooker's Townsendia"
+    ],
+    "fields": {
+      "Bloom": "Early March to late April",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Stemless cushion, 1-2\" tall",
+      "Flowers/Fruit": "Heads about 1\" wide, white rays often pink beneath, yellow center, nestled among the leaves",
+      "Leaves": "Narrow, linear, grayish-hairy, crowded around the flowers",
+      "Habitat": "Dry grasslands, rocky slopes; plains and foothills",
+      "ID Hints": "Large white daisies sitting right on the ground. Easter daisy (T. exscapa) is similar; Hooker's townsendia has bracts tipped with tufts of tangled hairs.",
+      "Did you know?": "One of the first wildflowers of the year, sometimes blooming in March."
+    }
+  },
+  {
+    "name": "Western Salsify",
+    "scientific_name": "Tragopogon dubius",
+    "photo_captions": [
+      "Western Salsify"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to late August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 1-3' tall, milky sap",
+      "Flowers/Fruit": "Single pale lemon-yellow head, 1-2\" wide; pointed bracts longer than the rays; seedhead a 3-4\" ball",
+      "Leaves": "Alternate, grass-like, clasping the stem",
+      "Habitat": "Roadsides, fields, disturbed ground; plains to montane",
+      "ID Hints": "Long, pointed bracts stick out beyond the yellow rays. Meadow salsify's bracts are about as long as the rays; purple salsify is purple.",
+      "Did you know?": "Introduced from Europe. The flowers close by midday, and the seedhead looks like a giant dandelion clock."
+    }
+  },
+  {
+    "name": "Purple Salsify",
+    "scientific_name": "Tragopogon porrifolius",
+    "photo_captions": [
+      "Purple Salsify"
+    ],
+    "fields": {
+      "Bloom": "Late May to late June",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 1-3' tall, milky sap",
+      "Flowers/Fruit": "Single purple head, 1-2\" wide; pointed bracts longer than the rays; large round seedhead",
+      "Leaves": "Alternate, grass-like, clasping the stem",
+      "Habitat": "Roadsides, fields, disturbed ground; plains and foothills",
+      "ID Hints": "The only salsify with purple flowers.",
+      "Did you know?": "Grown in Europe as a root vegetable called oyster plant, for the supposed oyster flavor of its cooked roots."
+    }
+  },
+  {
+    "name": "Meadow Salsify",
+    "scientific_name": "Tragopogon pratensis",
+    "photo_captions": [
+      "Meadow Salsify"
+    ],
+    "fields": {
+      "Bloom": "Early May to early July",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 1-3' tall, milky sap",
+      "Flowers/Fruit": "Single bright yellow head, 1-2\" wide; bracts about as long as the rays or shorter; round seedhead",
+      "Leaves": "Alternate, grass-like, clasping, often curled at the tip",
+      "Habitat": "Meadows, roadsides, fields",
+      "ID Hints": "A yellow salsify whose bracts don't stick out past the rays, unlike western salsify.",
+      "Did you know?": "In England it is called Jack-go-to-bed-at-noon, because the flowers close around midday."
+    }
+  },
+  {
+    "name": "Pineapple Weed",
+    "scientific_name": "Matricaria discoidea",
+    "photo_captions": [
+      "Pineapple Weed"
+    ],
+    "fields": {
+      "Bloom": "Late April to mid-August",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Low, branched, 2-12\" tall",
+      "Flowers/Fruit": "Greenish-yellow cone-shaped heads, 1/4\", no rays",
+      "Leaves": "Alternate, finely divided into narrow segments",
+      "Habitat": "Trails, driveways, packed and trampled soil",
+      "ID Hints": "Crush a flower head: it smells like pineapple. Looks like chamomile without the white rays.",
+      "Did you know?": "A close relative of chamomile; the flower heads can be used to make a similar tea. It thrives on trampled ground where little else grows."
+    }
+  },
+  {
+    "name": "Musk Thistle",
+    "scientific_name": "Carduus nutans",
+    "photo_captions": [
+      "Musk Thistle"
+    ],
+    "fields": {
+      "Bloom": "Mid-May to mid-September",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 2-6' tall; stems with spiny wings",
+      "Flowers/Fruit": "Large nodding heads, 1 1/2-3\" wide, red-purple, ringed by broad spine-tipped bracts",
+      "Leaves": "Alternate, deeply lobed, very spiny, running down the stem",
+      "Habitat": "Pastures, roadsides, disturbed ground; plains to montane",
+      "ID Hints": "Big purple heads that nod at the top of the stem, with a collar of broad, spiny bracts. Native wavy-leaved thistle has upright heads and white-hairy leaves.",
+      "Did you know?": "A Colorado List B noxious weed from Eurasia. A single plant can produce thousands of seeds; seed-eating weevils have been released to help control it."
+    }
+  },
+  {
+    "name": "Diffuse Knapweed",
+    "scientific_name": "Centaurea diffusa",
+    "photo_captions": [
+      "Diffuse Knapweed"
+    ],
+    "fields": {
+      "Bloom": "Mid-April to late September",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, much-branched, 1-2' tall, ball-shaped",
+      "Flowers/Fruit": "Many small heads, white or sometimes pink; bracts fringed with comb-like spines and ending in a stiff spine",
+      "Leaves": "Alternate, finely divided, grayish-green",
+      "Habitat": "Roadsides, disturbed ground, overgrazed grasslands",
+      "ID Hints": "A bushy ball of small white flower heads with spiny bracts. Spotted knapweed has pink-purple flowers and dark-tipped bracts without a terminal spine.",
+      "Did you know?": "A Colorado List B noxious weed. In fall the dried plant breaks off and tumbles in the wind, scattering seed."
+    }
+  },
+  {
+    "name": "Chicory",
+    "scientific_name": "Cichorium intybus",
+    "photo_captions": [
+      "Chicory"
+    ],
+    "fields": {
+      "Bloom": "Late June to late October",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, stiff, branched, 1-4' tall, milky sap",
+      "Flowers/Fruit": "Sky-blue heads, 1-1 1/2\" wide, rays square-tipped and toothed; set directly on the stems",
+      "Leaves": "Basal leaves toothed like a dandelion; stem leaves small",
+      "Habitat": "Roadsides, fields, vacant lots",
+      "ID Hints": "Bright blue dandelion-like flowers along stiff, nearly leafless stems. The flowers usually close by early afternoon.",
+      "Did you know?": "A Colorado List C noxious weed. Its roasted roots have long been used as a coffee substitute, and endive and radicchio are cultivated forms."
+    }
+  },
+  {
+    "name": "Oxeye Daisy",
+    "scientific_name": "Leucanthemum vulgare",
+    "photo_captions": [
+      "Oxeye Daisy"
+    ],
+    "fields": {
+      "Bloom": "Late May to mid-September",
+      "family": "Asteraceae (Sunflower)",
+      "General": "Erect, 1-2' tall, spreading in patches",
+      "Flowers/Fruit": "Heads 1-2\" wide, about 20 white rays around a flat yellow center",
+      "Leaves": "Basal leaves spoon-shaped and toothed or lobed; stem leaves smaller, clasping",
+      "Habitat": "Meadows, roadsides, pastures; foothills and montane",
+      "ID Hints": "The classic white daisy. Native fleabanes have many more, much narrower rays.",
+      "Did you know?": "A Colorado List B noxious weed from Europe, often spread in wildflower seed mixes. Cattle avoid it, so it crowds out forage in mountain meadows."
+    }
+  }
+]
