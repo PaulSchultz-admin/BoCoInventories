@@ -389,7 +389,7 @@ const SEARCH_CONFIG = {
   },
   wildflowers: {
     baseFields: ["name", "scientific_name"],
-    speciesFields: ["General", "Bloom", "Flowers/Fruit", "Leaves", "Habitat", "ID Hints"],
+    speciesFields: ["General", "Bloom", "Flowers/Fruit", "Leaves", "Habitat", "ID Hints", "Did you know?"],
     imageFields: ["locations", "copyrights", "comments"]
   },
   lichens: {
