@@ -288,7 +288,7 @@ function FullscreenModal({ images, startIndex, wildlife, baseUrl, onClose, backL
         {(matchedImage?.metadata?.model || matchedImage?.metadata?.make) && (
           <p>{(matchedImage.metadata.model || matchedImage.metadata.make).trim()}</p>
         )}
-        {matchedImage?.copyright && <p>Photo: {matchedImage.copyright}</p>}
+        {matchedImage?.copyright && <p>{fullCredit(matchedImage.copyright)}</p>}
         {images.length > 1 && <p className="mt-1 text-xs text-white/60">Photo {index + 1} of {images.length}</p>}
       </div>
       {backLabel && (
@@ -326,6 +326,15 @@ function photographerName(credit) {
   const parts = text.split("/").map(p => p.trim()).filter(Boolean);
   const people = parts.filter(p => !ORG_PATTERN.test(p));
   return (people.length ? people : parts).join(" / ");
+}
+
+// fullCredit is the credit line in the full-size photo view. A photo from an
+// outside source already names it ("Joshua Smith (public domain, CC0) via
+// iNaturalist"), so its credit is shown unchanged, license included; any other
+// is credited "via BoCoInventories", like the print card.
+const OUTSIDE_SOURCE_PATTERN = /\bvia\b|\bpublic domain\b|\bCC\b/i;
+function fullCredit(credit) {
+  return OUTSIDE_SOURCE_PATTERN.test(credit) ? `Photo: ${credit}` : `${credit} via BoCoInventories`;
 }
 
 // Generates a self-contained HTML page for printing/saving as PDF.
