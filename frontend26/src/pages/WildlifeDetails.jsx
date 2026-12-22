@@ -370,7 +370,7 @@ function generatePrintHTML(wildlife, filteredData, fieldOrder, imageSrc, photogr
   </div>
   <div class="photo-wrap">
     <img class="photo" src="${imageSrc}" alt="${wildlife.name}" />
-    ${photographer ? `<span class="credit">Photo: ${escapeHtml(photographer)}</span>` : ""}
+    ${photographer ? `<span class="credit">${escapeHtml(photographer)} via BoCoInventories</span>` : ""}
   </div>
   <div class="fields">${fields}</div>
 </div>
@@ -430,7 +430,7 @@ function PrintLayoutModal({ wildlife, filteredData, fieldOrder, highlight, thumb
             <img src={imageSrc} alt={wildlife.name} className="block max-w-full border border-gray-300 max-h-96" />
             {photographer && (
               <span className="absolute bottom-1.5 left-1.5 px-1.5 py-0.5 font-sans text-[11px] text-white bg-black/55">
-                Photo: {photographer}
+                {photographer} via BoCoInventories
               </span>
             )}
           </div>
