@@ -82,14 +82,16 @@ export const HomeLayout = () => {
     document.title = "Boulder County Inventories";
   }, []);
 
-  const linkClass = "font-sans text-sm tracking-wide uppercase transition-colors text-sand-50 hover:text-sand-200 text-shadow-[1px_1px_4px_rgba(0,0,0,0.9)]";
+  // Smaller, tighter links below sm so the whole row fits a phone; it wraps
+  // rather than overflowing if it still doesn't (tiny screens, Spanish).
+  const linkClass = "font-sans text-xs sm:text-sm sm:tracking-wide uppercase transition-colors text-sand-50 hover:text-sand-200 text-shadow-[1px_1px_4px_rgba(0,0,0,0.9)]";
 
   return (
     <div className="flex flex-col min-h-screen">
       <main className="relative flex-1">
-        <nav className="absolute top-0 left-0 right-0 z-20 flex items-center justify-between px-[4%] py-5">
+        <nav className="absolute top-0 left-0 right-0 z-20 flex items-center justify-between gap-x-3 px-[4%] py-5">
           {pathname !== "/" ? <Link to="/" className={linkClass}>Home</Link> : <span />}
-          <div className="flex gap-8">
+          <div className="flex flex-wrap justify-end gap-x-3 gap-y-1 sm:gap-x-8">
             <NavLink to="/about" className={linkClass}>About</NavLink>
             <CopyrightsMenu linkClass={linkClass} />
             <NavLink to="/contact" className={linkClass}>Contact</NavLink>
@@ -105,12 +107,13 @@ export const HomeLayout = () => {
 
 // CopyrightsMenu is the home nav's Copyrights dropdown. It opens on hover
 // (desktop) or click (touch). Admin-only entries stay listed but grayed out
-// and unclickable until an admin logs in.
+// and unclickable until an admin logs in. On phones the panel is placed against
+// the nav bar instead of the button, so it can't run off the left edge.
 const CopyrightsMenu = ({ linkClass }) => {
   const { admin } = useContext(AdminContext);
   const [open, setOpen] = useState(false);
   return (
-    <div className="relative" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
+    <div className="sm:relative" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
       <button
         type="button"
         onClick={() => setOpen(o => !o)}
@@ -122,7 +125,7 @@ const CopyrightsMenu = ({ linkClass }) => {
         <ChevronDown size={14} strokeWidth={2} className={`transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
       {open && (
-        <div className="absolute right-0 pt-2 top-full w-64" role="menu">
+        <div className="absolute right-[4%] sm:right-0 sm:pt-2 top-full w-64" role="menu">
           <div className="flex flex-col p-2 bg-white border border-gray-100 shadow-lg rounded-xl">
             {COPYRIGHT_PAGES.map(c =>
               c.adminOnly && !admin ? (
