@@ -10,171 +10,9 @@ import { X, Camera, Trash, GripVertical, ChevronLeft, ChevronRight } from "lucid
 import { findGlossaryEntry, highlightGlossaryTerms } from "../utils/glossaryHighlight";
 import { GlossaryTerm } from "../components/GlossaryTerm";
 import { FILTERED_ORDER_PREFIX } from "./WildlifeDBs/WildlifeDB";
+import { ImageEditModal } from "../components/ImageEditModal";
 import { ParkInfo, ParkNotes, ParkExpected } from "../components/ParkDetails";
 import { signPhoto } from "../utils/parkLocation";
-
-// ImageEditModal shows the image upload/edit form in a modal.
-// It handles previewing a file, editing metadata, and optionally deleting the image.
-function ImageEditModal({ image, baseUrl, onClose, onSave, onDelete, currentThumbnailId }) {
-  const isExisting = !!image;
-  const [preview, setPreview] = useState(image?.image_path ? `${baseUrl}${image.image_path}` : null);
-  const [file, setFile] = useState(null);
-  // Additional files selected alongside the first, when adding new photos in bulk.
-  // They share the date/location/copyright/comment fields below.
-  const [extraFiles, setExtraFiles] = useState([]);
-  const [extraPreviews, setExtraPreviews] = useState([]);
-  const [dateTaken, setDateTaken] = useState(image?.date_taken || "");
-  const [locationTaken, setLocationTaken] = useState(image?.location_taken || "");
-  const [copyright, setCopyright] = useState(image?.copyright || "");
-  const [comment, setComment] = useState(image?.comment || "");
-  const [isThumbnail, setIsThumbnail] = useState(image?.id != null ? image.id == currentThumbnailId : false);
-
-  // handleFileChange stores the selected image file(s) and generates local preview URLs.
-  // Editing an existing image only ever replaces it with a single file.
-  const handleFileChange = e => {
-    const selected = Array.from(e.target.files || []);
-    if (selected.length === 0) return;
-    const [first, ...rest] = selected;
-    setFile(first);
-    setPreview(URL.createObjectURL(first));
-    setExtraFiles(rest);
-    setExtraPreviews(rest.map(f => URL.createObjectURL(f)));
-  };
-
-  return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60">
-      <div className="w-full max-w-sm p-6 shadow-2xl bg-pink-50 rounded-2xl">
-        <h2 className="mb-4 text-xl font-bold text-center text-pink-900">Edit Image Details</h2>
-
-        <label className="block mb-4 cursor-pointer">
-          <input
-            type="file"
-            accept="image/*"
-            multiple={!isExisting}
-            className="hidden"
-            onChange={handleFileChange}
-          />
-          {preview ? (
-            <div className="relative overflow-hidden group rounded-xl">
-              <img src={preview} className="object-cover w-full h-48 rounded-xl" />
-              <div className="absolute inset-0 flex items-center justify-center transition-opacity opacity-0 bg-black/40 group-hover:opacity-100 rounded-xl">
-                <Camera className="w-10 h-10 text-white" />
-              </div>
-            </div>
-          ) : (
-            <div className="flex items-center justify-center w-full h-48 bg-pink-100 border-4 border-pink-400 border-dashed rounded-xl">
-              <span className="text-5xl font-light text-pink-500">+</span>
-            </div>
-          )}
-        </label>
-
-        {!isExisting && extraFiles.length > 0 && (
-          <div className="flex items-center gap-2 mb-4 -mt-2 overflow-x-auto">
-            {extraPreviews.map((src, i) => (
-              <img key={i} src={src} className="flex-shrink-0 object-cover w-14 h-14 rounded-lg" />
-            ))}
-            <span className="flex-shrink-0 text-xs font-bold text-pink-600">
-              +{extraFiles.length} more selected
-            </span>
-          </div>
-        )}
-
-        <div className="mb-3">
-          <label className="block mb-1 font-bold text-pink-900">Date taken</label>
-          <input
-            type="text"
-            placeholder="MM/DD/YYYY — defaults to the photo's EXIF date taken"
-            value={dateTaken}
-            onChange={e => setDateTaken(e.target.value)}
-            className="w-full px-3 py-2 text-gray-700 border border-pink-200 rounded-lg placeholder:text-gray-300 focus:outline-none focus:border-pink-500"
-          />
-        </div>
-        <div className="mb-4">
-          <label className="block mb-1 font-bold text-pink-900">Location taken</label>
-          <input
-            type="text"
-            placeholder="City, State"
-            value={locationTaken}
-            onChange={e => setLocationTaken(e.target.value)}
-            className="w-full px-3 py-2 text-gray-700 border border-pink-200 rounded-lg placeholder:text-gray-300 focus:outline-none focus:border-pink-500"
-          />
-        </div>
-        <div className="mb-4">
-          <label className="block mb-1 font-bold text-pink-900">Photographer</label>
-          <input
-            type="text"
-            placeholder="Defaults to the photo's EXIF data, if any"
-            value={copyright}
-            onChange={e => setCopyright(e.target.value)}
-            className="w-full px-3 py-2 text-gray-700 border border-pink-200 rounded-lg placeholder:text-gray-300 focus:outline-none focus:border-pink-500"
-          />
-        </div>
-        <div className="mb-4">
-          <label className="block mb-1 font-bold text-pink-900">Comment</label>
-          <textarea
-            placeholder="Optional notes about this photo"
-            value={comment}
-            onChange={e => setComment(e.target.value)}
-            rows={2}
-            className="w-full px-3 py-2 text-gray-700 border border-pink-200 rounded-lg resize-none placeholder:text-gray-300 focus:outline-none focus:border-pink-500"
-          />
-        </div>
-
-        {/* Thumbnail Checkbox */}
-        <label className="flex items-center gap-3 mb-5 cursor-pointer" onClick={() => setIsThumbnail(prev => !prev)}>
-          <div
-            className={`w-5 h-5 rounded border-2 flex items-center justify-center transition-colors flex-shrink-0 ${
-              isThumbnail ? "bg-pink-700 border-pink-700" : "border-pink-300 bg-white"
-            }`}
-          >
-            {isThumbnail && <span className="text-xs font-bold text-white">✓</span>}
-          </div>
-          <span className="font-bold text-pink-900">Set as thumbnail</span>
-        </label>
-
-        <div className="flex items-center justify-between gap-3">
-          {/* Delete — only for existing images */}
-          {image && (
-            <button
-              onClick={() => {
-                if (window.confirm("Delete this image permanently?")) onDelete();
-              }}
-              className="px-5 py-2 text-red-600 transition-colors border border-red-300 rounded-full hover:bg-red-50"
-            >
-              Delete
-            </button>
-          )}
-          <div className="flex gap-3 ml-auto">
-            <button
-              onClick={onClose}
-              className="px-5 py-2 text-pink-700 transition-colors border border-pink-400 rounded-full hover:bg-pink-100"
-            >
-              Cancel
-            </button>
-            <button
-              onClick={() =>
-                onSave({
-                  file,
-                  extraFiles,
-                  extraPreviews,
-                  dateTaken,
-                  locationTaken,
-                  copyright,
-                  comment,
-                  isThumbnail,
-                  previewUrl: preview
-                })
-              }
-              className="px-5 py-2 text-white transition-colors bg-pink-700 rounded-full hover:bg-pink-800"
-            >
-              Save
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
 
 // FullscreenModal displays a large image preview and optionally renders
 // a watermarked version of the selected wildlife photo.
@@ -1128,6 +966,8 @@ export default function WildlifeDetails() {
         {editingImage !== null && (
           <ImageEditModal
             image={editingImage === "new" ? null : editingImage}
+            pending={pendingImages.find(p => p.tempId === editingImage.id)}
+            dataset={category}
             baseUrl={BASE_IMG_URL}
             currentThumbnailId={wildlife?.thumbnail_id}
             onClose={() => setEditingImage(null)}
@@ -1190,25 +1030,22 @@ export default function WildlifeDetails() {
                 });
 
                 // Additional photos selected alongside the first one — each becomes
-                // its own pending image, sharing the same metadata entered above.
-                if (!isExisting && data.extraFiles?.length > 0) {
-                  const extraEntries = data.extraFiles.map((extraFile, i) => {
-                    const tempId = `pending-${Date.now()}-${i}`;
-                    return {
-                      tempEntry: { id: tempId, image_path: null, previewUrl: data.extraPreviews[i], isPending: true },
-                      pendingImage: {
-                        file: extraFile,
-                        dateTaken: data.dateTaken,
-                        locationTaken: data.locationTaken,
-                        copyright: data.copyright,
-                        comment: data.comment,
-                        isThumbnail: false,
-                        tempId
-                      }
-                    };
-                  });
-                  setImages(prev => [...prev, ...extraEntries.map(e => e.tempEntry)]);
-                  setPendingImages(prev => [...prev, ...extraEntries.map(e => e.pendingImage)]);
+                // its own pending image with its own details.
+                if (!isExisting && data.extraPhotos.length > 0) {
+                  const extras = data.extraPhotos.map((photo, i) => ({
+                    ...photo,
+                    tempId: `pending-${Date.now()}-${i}`
+                  }));
+                  setImages(prev => [
+                    ...prev,
+                    ...extras.map(p => ({
+                      id: p.tempId,
+                      image_path: null,
+                      previewUrl: p.previewUrl,
+                      isPending: true
+                    }))
+                  ]);
+                  setPendingImages(prev => [...prev, ...extras]);
                 }
               } else if (
                 isExisting &&
@@ -1241,8 +1078,11 @@ export default function WildlifeDetails() {
               }
 
               // Handle thumbnail update — works for both new file and existing image
-              if (data.isThumbnail) {
-                const newThumb = data.file ? data.previewUrl : `${BASE_IMG_URL}${editingImage.image_path}`;
+              const thumbnailPhoto = [data, ...data.extraPhotos].find(p => p.isThumbnail);
+              if (thumbnailPhoto) {
+                const newThumb = thumbnailPhoto.file
+                  ? thumbnailPhoto.previewUrl
+                  : `${BASE_IMG_URL}${editingImage.image_path}`;
                 setPendingThumbnail(newThumb);
                 setThumbnail(isExisting && !data.file ? editingImage.image_path : thumbnail);
               }

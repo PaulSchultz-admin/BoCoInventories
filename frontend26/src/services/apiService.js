@@ -16,15 +16,15 @@ const handleError = error => {
   throw error;
 };
 
-// authHeaders attaches the stored admin token, required by the content routes'
-// server-side admin check (unlike the wildlife routes, which don't verify it).
+// authHeaders attaches the stored admin token, which the backend requires for
+// every request that changes something (see require_admin_for_changes there).
 const authHeaders = () => {
   const token = localStorage.getItem("admin_token");
   return token ? { Authorization: `Bearer ${token}` } : {};
 };
 
-// Every request carries the admin token when there is one, since the backend
-// refuses all of a disabled dataset's data to non-admins.
+// Every request carries the admin token when there is one: the backend needs it
+// for any change, and refuses all of a disabled dataset's data to non-admins.
 api.interceptors.request.use(config => {
   Object.entries(authHeaders()).forEach(([name, value]) => config.headers.set(name, value, false));
   return config;
@@ -193,9 +193,19 @@ const apiService = {
     }
   },
 
+  // readExif reads a photo's EXIF without saving it: {copyright, date_taken},
+  // each "" if the photo has none. Only the start of the file is sent, since
+  // that's where EXIF is stored.
+  readExif: async (imageFile, dataset = "butterflies") => {
+    const form = new FormData();
+    form.append("image_file", imageFile.slice(0, 256 * 1024, imageFile.type), imageFile.name);
+    const response = await api.post(`/api/read-exif/?dataset=${dataset}`, form);
+    return response.data;
+  },
+
   // saveImage uploads a new image for a wildlife entry, including optional metadata.
-  // If copyright is omitted, the backend uses the image's EXIF copyright tag,
-  // or leaves it blank.
+  // If dateTaken or copyright is null, the backend fills it in from the image's
+  // EXIF; an empty string is saved as blank.
   saveImage: async (
     wildlifeId,
     imageFile,
@@ -209,9 +219,9 @@ const apiService = {
       const form = new FormData();
       form.append("wildlife_id", wildlifeId);
       form.append("image_file", imageFile);
-      if (dateTaken) form.append("date_taken", dateTaken);
+      if (dateTaken !== null) form.append("date_taken", dateTaken);
       if (locationTaken) form.append("location_taken", locationTaken);
-      if (copyright) form.append("copyright", copyright);
+      if (copyright !== null) form.append("copyright", copyright);
       if (comment) form.append("comment", comment);
       const response = await api.post(`/api/add-image/?dataset=${dataset}`, form);
       return response.data;

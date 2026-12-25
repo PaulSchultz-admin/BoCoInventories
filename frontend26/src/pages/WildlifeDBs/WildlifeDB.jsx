@@ -479,6 +479,9 @@ const ALL_COMMON = "all";
 // named "More" lists (moreLists) a dataset keeps.
 const MAIN_LIST = "main";
 
+// Default for moreLists. Shared so its identity is stable between renders.
+const NO_LISTS = [];
+
 export function WildlifeDB({
   type,
   label,
@@ -493,7 +496,7 @@ export function WildlifeDB({
   moreLabel = "More",
   backLabel = "Back",
   mainLabel = "Main",
-  moreLists = [],
+  moreLists = NO_LISTS,
   moreList = null,
   listsBySize = false,
   extraLinks = [],
@@ -506,8 +509,13 @@ export function WildlifeDB({
   // A family split (moreFamilies) divides the dataset into two separate
   // groups, e.g. dragonflies vs. damselflies, rather than common vs. less
   // common. Each page then keeps its own filters and search stays on it.
-  const familySplit = Array.isArray(moreFamilies) && moreFamilies.length > 0;
-  const filterKey = familySplit && moreView ? `${type}:more` : type;
+  // Named "More" lists that carry their own families (e.g. mammals' Squirrels)
+  // are a family split into several pages, linked by the row of page selectors.
+  const familyLists = moreLists.some(l => l.families);
+  const familySplit = familyLists || (Array.isArray(moreFamilies) && moreFamilies.length > 0);
+  const splitPage = familyLists ? moreList : moreView ? "more" : null;
+  const filterKey = familySplit && splitPage ? `${type}:${splitPage}` : type;
+  const splitLabel = familyLists ? moreLists.find(l => l.key === moreList)?.label : moreView ? moreLabel : null;
   const savedFilters = loadFilterState(filterKey);
   const [search, setSearch] = useState(savedFilters?.search ?? "");
   const [allWildlife, setAllWildlife] = useState([]);
@@ -639,6 +647,10 @@ export function WildlifeDB({
     if (familySplit) {
       return wildlife.filter(w => {
         const family = (w.field_values || []).find(fv => fv.name.toLowerCase() === "family")?.value ?? "";
+        if (familyLists) {
+          const list = moreLists.find(l => l.families?.some(f => family.startsWith(f)));
+          return (list?.key ?? null) === moreList;
+        }
         const inMoreFamilies = moreFamilies.some(f => family.startsWith(f));
         return moreView ? inMoreFamilies : !inMoreFamilies;
       });
@@ -650,7 +662,7 @@ export function WildlifeDB({
       return wildlife.filter(w => ids.has(w.id));
     }
     return wildlife.filter(w => (moreView ? !effectiveCommonIds.has(w.id) : effectiveCommonIds.has(w.id)));
-  }, [wildlife, familySplit, moreFamilies, useDisplayList, moreView, moreList, namedLists, effectiveCommonIds]);
+  }, [wildlife, familySplit, familyLists, moreLists, moreFamilies, useDisplayList, moreView, moreList, namedLists, effectiveCommonIds]);
 
   // Persist filter state whenever it changes so it's there when the user comes back.
   useEffect(() => {
@@ -919,7 +931,7 @@ export function WildlifeDB({
 
             {/* A family split's link to the other page (e.g. Damselflies)
                 sits here on desktop; on mobile it's next to the Filters button. */}
-            {familySplit && (
+            {familySplit && !familyLists && (
               <NavLink
                 to={moreView ? `/${type}` : `/${type}/more`}
                 className="font-serif italic text-sand-400 text-sm text-left hover:text-sand-600 transition-colors"
@@ -969,7 +981,7 @@ export function WildlifeDB({
                     Clear all
                   </button>
                 )}
-                {familySplit && (
+                {familySplit && !familyLists && (
                   <NavLink
                     to={moreView ? `/${type}` : `/${type}/more`}
                     className="font-serif italic transition-colors text-sand-400 hover:text-sand-600"
@@ -985,7 +997,7 @@ export function WildlifeDB({
               value={search}
               onChange={e => setSearch(e.target.value)}
               placeholder={`Search ${(familySplit ? visibleWildlife : wildlife).length.toLocaleString()} ${
-                familySplit && moreView ? moreLabel.toLowerCase() : type
+                familySplit && splitLabel ? splitLabel.toLowerCase() : type
               }…`}
               className="w-full font-serif bg-white px-3 py-2.5 text-xl rounded border border-sand-200 placeholder:text-sand-200 placeholder:italic outline-none focus:ring-2 focus:ring-sand-400 focus:ring-opacity-30"
             />

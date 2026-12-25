@@ -1,5 +1,6 @@
 // MammalDB.jsx
 import { WildlifeDB } from "./WildlifeDB";
+import { MAMMAL_LISTS } from "../../data/mammalLists";
 
 export function MammalDB() {
   return (
@@ -9,6 +10,8 @@ export function MammalDB() {
       heroImage="/mammal-hero.jpg"
       heroPosition="50% 50%"
       title="Mammals of Boulder County"
+      mainLabel="Mammals"
+      moreLists={MAMMAL_LISTS}
     />
   );
 }

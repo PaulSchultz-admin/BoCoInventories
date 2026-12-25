@@ -22,7 +22,6 @@ Routes:
 from flask import Blueprint, request, jsonify
 from werkzeug.security import generate_password_hash, check_password_hash
 from collections import defaultdict
-import secrets
 import time
 import os
 from dotenv import load_dotenv
@@ -77,8 +76,7 @@ def admin_login():
     if check_password_hash(ADMIN_PASSWORD_HASH, password):
         _failed_attempts.pop(ip, None)
         admin_sessions.purge_expired()
-        token = secrets.token_hex(32)
-        admin_sessions.store_token(token)
+        token = admin_sessions.create_token()
         return jsonify({"token": token}), 200
 
     _failed_attempts[ip].append(time.time())

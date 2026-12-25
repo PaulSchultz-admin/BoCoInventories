@@ -6,13 +6,16 @@ Provides high-level functions for creating wildlife, fields, and categories.
 Primarily used for administrative tasks and API testing.
 
 Note: This module is designed to be called from external scripts or CLI tools.
-      The API endpoints it calls should be authenticated for production use.
+      Set the ADMIN_TOKEN environment variable to an admin token (from
+      /api/admin-login): the backend refuses changes without one.
 """
 
+import os
 from typing import Literal
 import requests
 
 BASE_URL = "http://127.0.0.1:5001/api"
+AUTH_HEADERS = {"Authorization": f"Bearer {os.getenv('ADMIN_TOKEN', '')}"}
 
 
 def server_running() -> bool:
@@ -52,7 +55,7 @@ def create_wildlife(name: str, scientific_name: str, category_id: int,
         Exception: If server is not running or creation fails
     """
     complain_if_server_not_running()
-    response = requests.post(f"{BASE_URL}/create-wildlife/",
+    response = requests.post(f"{BASE_URL}/create-wildlife/", headers=AUTH_HEADERS,
                              data={"name": name, "scientific_name": scientific_name, "category_id": category_id,
                                    **custom_field_values})
     if response.status_code == 201:
@@ -77,7 +80,7 @@ def create_field(name: str, type: Literal["INTEGER", "TEXT"], category_ids: list
         Exception: If server is not running or creation fails
     """
     complain_if_server_not_running()
-    response = requests.post(f"{BASE_URL}/create-field/",
+    response = requests.post(f"{BASE_URL}/create-field/", headers=AUTH_HEADERS,
                              data={"name": name, "type": type, "category_id": category_ids})
     if response.status_code == 201:
         return response.json()["field_id"]
@@ -102,7 +105,7 @@ def create_category(name: str, parent_id: int | None = None) -> int:
     data = {"name": name, "parent_id": parent_id}
     if parent_id:
         data["parent_id"] = parent_id
-    response = requests.post(f"{BASE_URL}/create-category/", data=data)
+    response = requests.post(f"{BASE_URL}/create-category/", headers=AUTH_HEADERS, data=data)
     if response.status_code == 201:
         return response.json()["category_id"]
     else:

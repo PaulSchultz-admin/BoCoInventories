@@ -162,12 +162,14 @@ def main():
     print(f"backup: {backup()}")
     sys.path.insert(0, BACKEND)
     os.chdir(BACKEND)
-    from app import create_app
+    from app import admin_sessions, create_app
     from app.routes import display_list as dl
     app = create_app({"DATASET_CONFIGS": {DATASET: {
         "name": DATASET, "db_path": os.path.join(DATA, "database.db"),
         "image_upload_folder": os.path.join(DATA, "uploaded_images")}}, "DEFAULT_DATASET": DATASET})
     client = app.test_client()
+    # The routes refuse changes without an admin token (it expires on its own).
+    client.environ_base["HTTP_AUTHORIZATION"] = f"Bearer {admin_sessions.create_token()}"
     q = f"?dataset={DATASET}"
     noxious_ids = []
     for sp in todo:

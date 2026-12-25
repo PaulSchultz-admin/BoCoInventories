@@ -14,6 +14,7 @@ so this lives in its own tiny database rather than alongside per-dataset data.
 """
 
 import os
+import secrets
 import sqlite3
 import time
 
@@ -53,6 +54,14 @@ def store_token(token: str):
     )
     conn.commit()
     conn.close()
+
+
+def create_token() -> str:
+    """Start an admin session and return its token. Called on login, and by
+    local scripts that use the API on this machine's own data."""
+    token = secrets.token_hex(32)
+    store_token(token)
+    return token
 
 
 def is_valid_token(token: str | None) -> bool:

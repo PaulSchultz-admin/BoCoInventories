@@ -106,6 +106,52 @@ def get_image(filename):
     return send_image(image_folder, filename)
 
 
+def read_exif_tags(photo):
+    """Return a photo's EXIF tags (from bytes or a binary file) as a JSON-serializable dict."""
+    img = Image(photo)
+    tags = {}
+    if img.has_exif:
+        for tag in img.list_all():
+            try:
+                tags[tag] = normalize(getattr(img, tag))
+            except Exception:
+                continue
+    return tags
+
+
+def exif_defaults(tags):
+    """The copyright and date taken a photo's own EXIF tags suggest ("" if none)."""
+    return {
+        # Some cameras fill an unset copyright tag with NUL bytes, which isn't a name.
+        "copyright": str(tags.get("copyright", "")).strip(" \x00"),
+        # "Date taken" (DateTimeOriginal), falling back to the modify-date tag
+        # if that's the only timestamp present.
+        "date_taken": exif_date_to_mmddyyyy(
+            tags.get("datetime_original") or tags.get("datetime")
+        ),
+    }
+
+
+@images_bp.route("/api/read-exif/", methods=["POST"])
+def read_exif():
+    """
+    Reads the photographer and date from a photo's EXIF without saving anything,
+    so they can be corrected before the photo is added. Requires image_file, which may be just
+    the start of the photo: EXIF sits at the front of the file.
+
+    Example output:
+    {"copyright": "", "date_taken": "06/14/2024"}
+    """
+    image_file = request.files.get("image_file")
+    if not image_file:
+        return jsonify({"error": "image_file is required"}), 400
+    try:
+        tags = read_exif_tags(image_file.read())
+    except Exception:
+        tags = {}  # not a format the exif library reads (e.g. PNG)
+    return jsonify(exif_defaults(tags)), 200
+
+
 @images_bp.route("/api/add-image/", methods=["POST"])
 def add_image():
     """
@@ -114,8 +160,8 @@ def add_image():
     """
     wildlife_id = request.form.get("wildlife_id")
     image_file = request.files.get("image_file")
-    manual_copyright = request.form.get("copyright", "").strip()
-    manual_date_taken = request.form.get("date_taken", "").strip()
+    manual_copyright = request.form.get("copyright")
+    manual_date_taken = request.form.get("date_taken")
     manual_location_taken = request.form.get("location_taken", "").strip()
     comment_value = request.form.get("comment", "").strip()
     if not wildlife_id or not image_file:
@@ -148,32 +194,19 @@ def add_image():
     with open(
         os.path.join(db_helpers.get_active_image_upload_folder(), saved_filename), "rb"
     ) as f:
-        img = Image(f)
-        exif_dict = {}
-
-        if img.has_exif:
-            for tag in img.list_all():
-                try:
-                    raw = getattr(img, tag)
-                    exif_dict[tag] = normalize(raw)
-                except Exception:
-                    continue
-
+        exif_dict = read_exif_tags(f)
         logger.debug(f"Extracted EXIF data: {json.dumps(exif_dict)}")
 
-    # Copyright defaults to a hand-entered value, then the image's EXIF
-    # copyright tag, otherwise blank (no credit is assumed).
-    # Some cameras fill an unset copyright tag with NUL bytes, which isn't a name.
-    exif_copyright = str(exif_dict.get("copyright", "")).strip(" \x00")
-    copyright_value = manual_copyright or exif_copyright
-
-    # Date taken defaults to a hand-entered value, then the image's EXIF
-    # "date taken" (DateTimeOriginal) tag, falling back to the modify-date
-    # tag if that's the only timestamp present.
-    exif_date_taken = exif_date_to_mmddyyyy(
-        exif_dict.get("datetime_original") or exif_dict.get("datetime")
+    # Copyright and date taken use whatever was sent, even if blank (someone
+    # cleared the photo's own value on purpose). Only when they're left out
+    # entirely does the photo's EXIF fill them in.
+    defaults = exif_defaults(exif_dict)
+    copyright_value = (
+        defaults["copyright"] if manual_copyright is None else manual_copyright.strip()
     )
-    date_taken_value = manual_date_taken or exif_date_taken
+    date_taken_value = (
+        defaults["date_taken"] if manual_date_taken is None else manual_date_taken.strip()
+    )
 
     # Location taken has no equivalent EXIF text tag (only raw GPS
     # coordinates), so it's simply whatever was hand-entered, if anything.

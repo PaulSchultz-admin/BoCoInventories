@@ -121,6 +121,38 @@ def create_app(test_config=None):
     )
     logger.debug("CORS enabled for all routes.")
 
+    # Every request that could change something needs a valid admin token,
+    # unless its endpoint is listed here as open to the public. New routes are
+    # therefore protected without having to remember a check of their own.
+    public_write_endpoints = {
+        "auth.admin_login",
+        "auth.admin_verify",
+        "auth.admin_logout",
+        "submissions.create_submission",
+        "submissions.lookup_submissions",
+    }
+
+    @app.before_request
+    def require_admin_for_changes():
+        if request.method in ("GET", "HEAD", "OPTIONS"):
+            return None
+        # No endpoint means no such route: let Flask answer 404/405/redirect.
+        if request.endpoint is None or request.endpoint in public_write_endpoints:
+            return None
+        auth_header = request.headers.get("Authorization", "")
+        token = auth_header[len("Bearer "):] if auth_header.startswith("Bearer ") else None
+        if admin_sessions.is_valid_token(token):
+            return None
+        return (
+            jsonify(
+                {
+                    "error": "Admin login required. If you were logged in, your login "
+                    "has expired: log in again in another tab, then retry here."
+                }
+            ),
+            401,
+        )
+
     @app.before_request
     def validate_dataset():
         dataset = request.args.get("dataset")

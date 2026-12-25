@@ -105,9 +105,9 @@ export function AddSubmissionModal({ submission, onClose, onAdded }) {
       const added = await apiService.saveImage(
         wildlifeId,
         file,
-        fields.dateTaken.trim(),
+        fields.dateTaken.trim() || null, // null: use the photo's EXIF
         fields.locationTaken.trim(),
-        fields.copyright.trim(),
+        fields.copyright.trim() || null,
         fields.comment.trim(),
         dataset
       );

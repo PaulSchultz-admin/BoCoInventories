@@ -13,6 +13,7 @@ import { BatDB } from "../pages/WildlifeDBs/BatDB";
 import { RaptorDB } from "../pages/WildlifeDBs/RaptorDB";
 import { TreeDB } from "../pages/WildlifeDBs/TreeDB";
 import { MammalDB } from "../pages/WildlifeDBs/MammalDB";
+import { MammalMoreDB } from "../pages/WildlifeDBs/MammalMoreDB";
 import { TreeMoreDB } from "../pages/WildlifeDBs/TreeMoreDB";
 import { DamselflyDB } from "../pages/WildlifeDBs/DamselflyDB";
 import { ButterflyMoreDB } from "../pages/WildlifeDBs/ButterflyMoreDB";
@@ -182,13 +183,15 @@ export const DynamicDBRouter = () => {
 // species grid linked from the main page's "More" link. Only categories that
 // opt into a split have one: a display list (raptors), a family split
 // (dragonflies, whose "More" page is Damselflies), or several named lists at
-// /more/:list (wildflowers: Spring, Alpine, ...; butterflies: Medium, Small).
+// /more/:list (wildflowers: Spring, Alpine, ...; butterflies: Medium, Small;
+// mammals: Small Mammals, Squirrels, which are split by family).
 export const DynamicMoreDBRouter = () => {
   const { category, list } = useParams();
 
   const components = {
     butterflies: <ButterflyMoreDB list={list} />,
     dragonflies: <DamselflyDB />,
+    mammals: <MammalMoreDB list={list} />,
     raptors: <RaptorMoreDB />,
     wildflowers: <WildflowerMoreDB list={list} />,
     trees: <TreeMoreDB list={list} />
