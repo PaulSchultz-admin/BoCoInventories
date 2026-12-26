@@ -1,12 +1,13 @@
 /**
- * OdonataHeatMap is the "Where and when they're seen" section at the bottom of
- * the Dragonflies Science page (pages/Info.jsx): a heat map of every
- * iNaturalist sighting of a dragonfly or damselfly in Boulder County, with the
- * Parks page's numbered park pins, a count of sightings and species near each
- * park, and a grid of sightings by week and elevation.
+ * SightingsHeatMap is the "Where and when they're seen" section at the bottom of
+ * the Dragonflies and Butterflies Science pages (pages/Info.jsx): a heat map of
+ * every iNaturalist sighting of the group in Boulder County, with the Parks
+ * page's numbered park pins, a count of sightings and species near each park,
+ * and a grid of sightings by week and elevation. HEATMAPS below holds what
+ * differs between the two.
  *
- * The sightings come from public/data/odonata-sightings.json, built by
- * backend/scripts/build_odonata_heatmap.py (rerun it to refresh). The parks
+ * The sightings come from public/data/*-sightings.json, built by
+ * backend/scripts/build_heatmaps.py (rerun it to refresh). The parks
  * load live from the parks dataset, so new parks appear on their own. Like the
  * Parks page, they're left off for visitors while Parks is disabled.
  */
@@ -18,14 +19,36 @@ import { AdminContext } from "../services/adminContext";
 import apiService from "../services/apiService";
 import { FitOnResize, BOULDER_COUNTY_BOUNDS } from "./LocationsMap";
 import { loadParks, numberedPin } from "../utils/parkLocation";
-import { NEAR_KM, kmBetween, loadOdonataSightings } from "../utils/odonataSites";
+import { NEAR_KM, kmBetween, loadSightings } from "../utils/odonataSites";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const GROUPS = [
-  ["all", "All"],
-  ["A", "Dragonflies"],
-  ["Z", "Damselflies"]
-];
+
+// By dataset id. Group letters are the ones build_heatmaps.py assigns.
+const HEATMAPS = {
+  dragonflies: {
+    file: "odonata-sightings.json",
+    noun: "dragonfly and damselfly",
+    groups: [
+      ["all", "All"],
+      ["A", "Dragonflies"],
+      ["Z", "Damselflies"]
+    ]
+  },
+  butterflies: {
+    file: "butterfly-sightings.json",
+    noun: "butterfly",
+    groups: [
+      ["all", "All"],
+      ["P", "Swallowtails & parnassians"],
+      ["W", "Whites & sulphurs"],
+      ["L", "Blues, coppers & hairstreaks"],
+      ["M", "Metalmarks"],
+      ["N", "Brush-footed"],
+      ["H", "Skippers"]
+    ]
+  }
+};
+
 const BAND_FT = 500;
 const fmt = n => n.toLocaleString();
 
@@ -96,7 +119,7 @@ function heatImage(sightings, boundary) {
       const v = grid[i];
       if (v < 0.05) continue;
       // Color on a compressed scale, so lone mountain sightings still show
-      // beside busy ponds. Opacity also follows the local count (a lone
+      // beside busy spots. Opacity also follows the local count (a lone
       // sighting peaks at 1), so the faint edges fade into the basemap.
       const t = Math.pow(v / max, 0.4), c = ramp(t);
       img.data.set([c[0], c[1], c[2], Math.round(255 * Math.min(0.9, 0.9 * t + 0.25 * Math.min(1, v)))], i * 4);
@@ -216,7 +239,8 @@ function PhenologyGrid({ sightings }) {
   );
 }
 
-export const OdonataHeatMap = () => {
+export const SightingsHeatMap = ({ dataset }) => {
+  const { file, noun, groups } = HEATMAPS[dataset];
   const navigate = useNavigate();
   const { admin } = useContext(AdminContext);
   const [data, setData] = useState(null);
@@ -225,10 +249,10 @@ export const OdonataHeatMap = () => {
   const [month, setMonth] = useState(0);
 
   useEffect(() => {
-    loadOdonataSightings()
+    loadSightings(file)
       .then(setData)
-      .catch(error => console.error("Error loading Odonata sightings:", error));
-  }, []);
+      .catch(error => console.error("Error loading sightings:", error));
+  }, [file]);
 
   useEffect(() => {
     Promise.all([apiService.getHomeDatasets(), loadParks()])
@@ -283,10 +307,18 @@ export const OdonataHeatMap = () => {
       .sort((a, b) => a - b)
       .map(m => [m, `${MONTHS[m - 1]} ${fmt(monthCounts[m])}`])
   ];
-  const groupOptions = GROUPS.map(([k, l]) => [k, `${l} ${fmt(k === "all" ? all.length : all.filter(s => s[GROUP] === k).length)}`]);
+  const groupOptions = groups
+    .map(([k, l]) => [k, l, k === "all" ? all.length : all.filter(s => s[GROUP] === k).length])
+    .filter(([, , count]) => count > 0)
+    .map(([k, l, count]) => [k, `${l} ${fmt(count)}`]);
   const highShare = Math.round((100 * shown.filter(s => s[FT] >= 6000).length) / Math.max(1, shown.length));
+  // A small group may have no sightings in the chosen month; show all its months.
+  const changeGroup = g => {
+    setGroup(g);
+    if (month && !all.some(s => s[MONTH] === month && (g === "all" || s[GROUP] === g))) setMonth(0);
+  };
   const topCount = Math.max(1, ...nearParks.map(p => p.count));
-  const filterName = [group !== "all" && GROUPS.find(g => g[0] === group)[1].toLowerCase(), month && MONTHS[month - 1]]
+  const filterName = [group !== "all" && groups.find(g => g[0] === group)[1].toLowerCase(), month && MONTHS[month - 1]]
     .filter(Boolean)
     .join(", ");
 
@@ -294,7 +326,7 @@ export const OdonataHeatMap = () => {
     <section className="pt-12 mt-16 border-t border-sand-200">
       <h2 className="mb-2 font-serif text-3xl font-bold text-sand-700">Where and when they're seen</h2>
       <p className="max-w-2xl mb-5 text-sand-600">
-        Every dragonfly and damselfly sighting in Boulder County on iNaturalist, with the parks from our Parks page.
+        Every {noun} sighting in Boulder County on iNaturalist, with the parks from our Parks page.
         Brighter colors mean more sightings close together.
       </p>
 
@@ -308,7 +340,7 @@ export const OdonataHeatMap = () => {
       </div>
 
       <div className="grid gap-2 mb-4">
-        <Chips label="Group" options={groupOptions} value={group} onChange={setGroup} />
+        <Chips label="Group" options={groupOptions} value={group} onChange={changeGroup} />
         <Chips label="Month" options={monthOptions} value={month} onChange={setMonth} />
       </div>
 

@@ -1,11 +1,12 @@
 // Dragonfly and damselfly sightings near Boulder County parks, shared by the
-// Dragonflies Science page's heat map (components/OdonataHeatMap.jsx) and the
+// Dragonflies Science page's heat map (components/SightingsHeatMap.jsx, which
+// also uses these helpers for butterflies) and the
 // dragonfly and damselfly grids' "Expected on a date" filter
 // (pages/WildlifeDBs/WildlifeDB.jsx).
 //
 // The sightings are every iNaturalist record in Boulder County, from
 // public/data/odonata-sightings.json (built by
-// backend/scripts/build_odonata_heatmap.py). A park's species are the ones
+// backend/scripts/build_heatmaps.py). A park's species are the ones
 // seen within NEAR_KM of its pin (see utils/parkLocation.js), and the parks
 // come live from the parks dataset, so new parks join the filter on their own.
 import { loadParks } from "./parkLocation";
@@ -30,8 +31,8 @@ export function kmBetween(lat1, lng1, lat2, lng2) {
   return Math.sqrt(dx * dx + dy * dy);
 }
 
-export const loadOdonataSightings = () =>
-  fetch("/data/odonata-sightings.json").then(r => (r.ok ? r.json() : Promise.reject(r.status)));
+export const loadSightings = file =>
+  fetch(`/data/${file}`).then(r => (r.ok ? r.json() : Promise.reject(r.status)));
 
 const median = values => {
   const sorted = [...values].sort((a, b) => a - b);
@@ -47,7 +48,7 @@ export const MAX_SITES = 6;
 // taxon IDs seen within NEAR_KM of the park, and zone is the life zone of the
 // median elevation of those sightings (whose flight calendar the park uses).
 export async function loadParkSites() {
-  const [data, parks] = await Promise.all([loadOdonataSightings(), loadParks()]);
+  const [data, parks] = await Promise.all([loadSightings("odonata-sightings.json"), loadParks()]);
   const counted = parks
     .filter(park => park.latitude != null)
     .map(park => ({

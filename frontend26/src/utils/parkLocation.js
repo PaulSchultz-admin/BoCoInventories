@@ -1,7 +1,7 @@
 // Helpers for a park's sign photo and map location, shared by the Parks page's
 // cards and map (components/ParkCards.jsx), a park's own page
-// (components/ParkDetails.jsx), and the Dragonflies Science page's heat map
-// (components/OdonataHeatMap.jsx).
+// (components/ParkDetails.jsx), and the Science pages' heat maps
+// (components/SightingsHeatMap.jsx).
 import L from "leaflet";
 import markerIcon2x from "leaflet/dist/images/marker-icon-2x.png";
 import apiService from "../services/apiService";
