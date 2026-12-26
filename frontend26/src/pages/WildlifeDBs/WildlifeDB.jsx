@@ -419,7 +419,7 @@ const SEARCH_CONFIG = {
   },
   mammals: {
     baseFields: ["name", "scientific_name"],
-    speciesFields: ["Description", "Habitat", "Diet", "Behavior", "Signs & Tracks", "Did you know?"],
+    speciesFields: ["Description", "Habitat", "Behavior", "Signs & Tracks", "Did you know?"],
     imageFields: ["locations", "copyrights", "comments"]
   }
 };
@@ -511,11 +511,13 @@ export function WildlifeDB({
   // common. Each page then keeps its own filters and search stays on it.
   // Named "More" lists that carry their own families (e.g. mammals' Squirrels)
   // are a family split into several pages, linked by the row of page selectors.
+  // Their search covers the whole dataset, so a marmot can be found from the
+  // main page without knowing it's kept with the squirrels.
   const familyLists = moreLists.some(l => l.families);
   const familySplit = familyLists || (Array.isArray(moreFamilies) && moreFamilies.length > 0);
   const splitPage = familyLists ? moreList : moreView ? "more" : null;
   const filterKey = familySplit && splitPage ? `${type}:${splitPage}` : type;
-  const splitLabel = familyLists ? moreLists.find(l => l.key === moreList)?.label : moreView ? moreLabel : null;
+  const splitSearch = familySplit && !familyLists; // search stays on this page's species
   const savedFilters = loadFilterState(filterKey);
   const [search, setSearch] = useState(savedFilters?.search ?? "");
   const [allWildlife, setAllWildlife] = useState([]);
@@ -791,9 +793,10 @@ export function WildlifeDB({
   // the "More" page). Once any filter is active, it operates over the
   // *entire* dataset instead, so a species can be found/filtered regardless
   // of which page it normally lives on. A family split always stays on its
-  // own page's species.
+  // own page's species, except when searching named family lists.
   const filtered = useMemo(() => {
-    let base = (search.trim() || hasFilters) && !familySplit ? wildlife : visibleWildlife;
+    const useAll = search.trim() ? !splitSearch : hasFilters && !familySplit;
+    let base = useAll ? wildlife : visibleWildlife;
 
     if (search.trim() && indexRef.current) {
       // Search across all three indexed fields and union the matching IDs.
@@ -814,7 +817,7 @@ export function WildlifeDB({
     }
 
     return [...base].sort((a, b) => (a.name || "").localeCompare(b.name || ""));
-  }, [search, wildlife, visibleWildlife, hasFilters, familySplit, selectedGenera, flightFilterEnabled, expectedIds]);
+  }, [search, wildlife, visibleWildlife, hasFilters, familySplit, splitSearch, selectedGenera, flightFilterEnabled, expectedIds]);
 
   // Persist the current result order so the species detail page can offer
   // next/previous navigation through this same filtered list.
@@ -996,8 +999,8 @@ export function WildlifeDB({
               type="text"
               value={search}
               onChange={e => setSearch(e.target.value)}
-              placeholder={`Search ${(familySplit ? visibleWildlife : wildlife).length.toLocaleString()} ${
-                familySplit && splitLabel ? splitLabel.toLowerCase() : type
+              placeholder={`Search ${familyLists ? "all " : ""}${(splitSearch ? visibleWildlife : wildlife).length.toLocaleString()} ${
+                splitSearch && moreView ? moreLabel.toLowerCase() : type
               }…`}
               className="w-full font-serif bg-white px-3 py-2.5 text-xl rounded border border-sand-200 placeholder:text-sand-200 placeholder:italic outline-none focus:ring-2 focus:ring-sand-400 focus:ring-opacity-30"
             />
